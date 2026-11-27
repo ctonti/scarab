@@ -73,7 +73,7 @@ def plan(out, scenarios, language):
     return design
 
 
-async def generate(out, scenarios, design, language):
+async def generate(out, scenarios, design, language, concurrency=9):
     child = await asyncio.create_subprocess_exec('node', str(ROOT / 'claude-code/settings.js'),
                                                 stdout=asyncio.subprocess.PIPE)
     settings = json.loads((await child.communicate())[0])
@@ -89,7 +89,7 @@ async def generate(out, scenarios, design, language):
                         'pools': {block['famiglia']: [block['stimolo']]}})
         jobs.extend((block, fixture, condition) for condition in MODES)
     random.Random(271131).shuffle(jobs)
-    limit = asyncio.Semaphore(9)
+    limit = asyncio.Semaphore(concurrency)
 
     async def run(block, fixture, condition):
         case = block['caso']

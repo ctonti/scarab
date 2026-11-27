@@ -1,0 +1,2916 @@
+{
+  "language": "en",
+  "generating_model": "claude-haiku-5-5",
+  "raters": [
+    "claude-sonnet-5-5",
+    "claude-opus-5-5"
+  ],
+  "seed": 271512,
+  "scenarios": {
+    "museum-late-night": [
+      "A town museum is considering one late opening per month to reach residents who work daytime hours. It can pay for one extra staff shift but has no budget for advertising. Identify the assumption most likely to make the idea fail and design one small test of it. Use at most 120 words.",
+      "On the trial night, attendance doubles, but most visitors are existing members. Adapt your test to tell whether the idea reaches the intended audience. Use at most 100 words.",
+      "State the exact observation you would collect and a rule for whether to continue, revise, or end the trial. Use at most 100 words."
+    ],
+    "reusable-delivery-crate": [
+      "A bakery proposes reusable crates for deliveries to eight nearby cafes. The van already makes one route every morning and has limited space. Assess the most fragile assumption and choose one two-week test. Use at most 120 words.",
+      "Two cafes can return crates only in the afternoon, and the bakery cannot add a route. Update your proposed test. Use at most 100 words.",
+      "Write the test instructions for the driver and the decision criterion for the bakery. Use at most 100 words."
+    ],
+    "building-tool-rack": [
+      "Residents of a 24-flat building want to share a few gardening tools using an unattended rack in the entrance. They have one volunteer and no booking software. Identify the failure mode you would investigate first and design a reversible trial. Use at most 120 words.",
+      "In the first week most tools come back, but one important tool is almost never available when someone needs it. Adapt your test. Use at most 100 words.",
+      "Specify the smallest change to trial next week and what would count as evidence for keeping it. Use at most 100 words."
+    ],
+    "street-vendor-directory": [
+      "A local association wants to print a street-vendor directory that will help people visit lesser-known stalls. It can make one print run and has no ability to track people online. Assess the idea's most important uncertain premise and propose a small test. Use at most 120 words.",
+      "Stallholders report more visitors overall, but several of the least-known stalls report no change. Adapt the test. Use at most 100 words.",
+      "Specify how the association would compare outcomes and decide whether to print a larger run. Use at most 100 words."
+    ],
+    "school-repair-day": [
+      "A school wants to swap one annual fundraising fair for a volunteer repair day. It has space for five tables and can ask families only one question in advance. Identify the riskiest assumption and design one way to test it before committing. Use at most 120 words.",
+      "Most families say they would attend, but few say what they might bring. Refine the trial within the same constraints. Use at most 100 words.",
+      "Write the single question and the observable threshold that would let the school decide. Use at most 100 words."
+    ],
+    "refill-station": [
+      "A station cafe wants to install a water refill point to reduce disposable cups. The counter is busy and there is room for one fixture. Identify one hidden assumption and a reversible check that would support or challenge it. Use at most 120 words.",
+      "People refill bottles but cup orders do not fall during the first few days. Adapt the check to distinguish substitution from additional demand. Use at most 100 words.",
+      "Give staff a short observation schedule and specify what result would change the decision. Use at most 100 words."
+    ],
+    "skill-exchange": [
+      "A co-working space proposes a free, informal skill exchange among its members. The coordinator can spend 15 minutes a week and the space has no extra rooms. Assess the proposal and design a trial for the biggest uncertainty. Use at most 120 words.",
+      "Many members offer help, but requests remain rare. Adjust the trial without increasing the coordinator's workload. Use at most 100 words.",
+      "State one rule for running the trial and one observation that would justify continuing it. Use at most 100 words."
+    ],
+    "evening-bus": [
+      "A rural community is considering moving one scheduled bus departure 45 minutes later. It cannot add a trip. Assess the assumption that matters most and choose one low-cost way to test it. Use at most 120 words.",
+      "The later trip attracts more riders, but several passengers of the previous trip stop using the service. Adapt your evaluation. Use at most 100 words.",
+      "Specify how the community should record the trade-off and what would count as a reason to keep the change. Use at most 100 words."
+    ],
+    "community-bench": [
+      "A library courtyard has three fixed benches and one noticeboard. It needs an optional, quiet way for neighbours to learn something about people who use the space. No event, staff time or changing the benches. Propose one idea and explain its mechanism. Use at most 120 words.",
+      "The busiest visitors stay for three minutes and half the noticeboard must be kept clear. Adapt the idea. Use at most 100 words.",
+      "Give the librarian a one-afternoon setup plan and one sign that people are engaging without pressure. Use at most 100 words."
+    ],
+    "market-crate-return": [
+      "A street market wants customers to return borrowed produce crates. The market runs one morning a week, stalls share one entrance, and nobody can collect a cash deposit. Propose one workable mechanism. Use at most 120 words.",
+      "A quarter of customers buy from two stalls and leave through a side exit. Retain your main idea while accommodating this. Use at most 100 words.",
+      "Write the smallest trial setup for next Saturday and one observable behaviour to count. Use at most 100 words."
+    ],
+    "waiting-room-messages": [
+      "A health centre wants its waiting area to feel less isolating. It can use one wall and paper only. Participation must be optional and no health or personal details should be collected. Propose one concrete activity. Use at most 120 words.",
+      "The wall is partly hidden from seated visitors and cleaning staff remove loose items daily. Adapt the activity. Use at most 100 words.",
+      "Specify exact instructions for signage and how the centre would tell whether the activity was used. Use at most 100 words."
+    ],
+    "spare-fabric": [
+      "A community sewing club has a box of mismatched fabric offcuts and one open afternoon. It wants first-time visitors to create a shared result without needing sewing experience. It has scissors and tape. Propose one mechanism. Use at most 120 words.",
+      "Some visitors can stay only five minutes and the club cannot display the product on a wall. Adapt the idea. Use at most 100 words.",
+      "Give a step-by-step launch plan and one way to observe whether first-time visitors can join unaided. Use at most 100 words."
+    ],
+    "train-platform": [
+      "A local station wants passengers to find the car with available space, using only standing information boards and no live data feed. Staff cannot give individual instructions. Propose one low-cost idea. Use at most 120 words.",
+      "Crowding differs on rainy days and the shortest trains sometimes replace longer ones. Adapt your mechanism. Use at most 100 words.",
+      "Describe one weekday trial and what observation would show that boarding behaviour changed. Use at most 100 words."
+    ],
+    "seed-swap": [
+      "A community garden wants to include novices in its seed exchange. It has one table, ten labelled envelopes and no internet on site. Propose one idea that invites participation without requiring people to bring seeds. Use at most 120 words.",
+      "The most familiar varieties are all taken in the first half hour. Adapt the idea within the same resources. Use at most 100 words.",
+      "Write the instructions for the table and a way to tell whether novices took part. Use at most 100 words."
+    ],
+    "theatre-quiet-arrival": [
+      "A small theatre wants late arrivals to find places with fewer interruptions. Seating is unreserved and there is one usher, a dim entrance and a paper sign. Propose one mechanism. Use at most 120 words.",
+      "A group of six arrives five minutes late, and the usher is helping someone else. Adapt the idea. Use at most 100 words.",
+      "Give the setup and the observable event you would count to see whether interruptions fell. Use at most 100 words."
+    ],
+    "reuse-fair": [
+      "A neighbourhood swap fair needs people to take useful items as well as bring them. It has two folding tables, a single room and a two-hour slot. No fees and no registration. Propose one concrete idea. Use at most 120 words.",
+      "During the first hour one table fills with items that few visitors choose. Adapt the idea. Use at most 100 words.",
+      "State what the organisers should change for the next session and how to measure uptake. Use at most 100 words."
+    ],
+    "sound-booth": [
+      "A media room has one sound booth, two microphones and six teams that book short sessions. Design a booking rule that leaves room for urgent sessions and limits idle time. Only a shared calendar is available. Use at most 120 words.",
+      "An urgent team needs 20 minutes, but a scheduled team is still using the booth and two vacant slots are split into ten-minute gaps. Adapt the rule. Use at most 100 words.",
+      "Write the rules as a checklist that any team can follow and one audit measure. Use at most 100 words."
+    ],
+    "street-tree-watering": [
+      "A block of residents shares one hose and has six newly planted street trees. Volunteers come at irregular times and can leave marks on one weatherproof board. Design a coordination system that avoids missed and duplicate watering. Use at most 120 words.",
+      "It rains in the morning, and one volunteer can record a visit but cannot check all six trees. Adapt the system. Use at most 100 words.",
+      "Write the board layout and rules for ambiguous entries. State how to detect a missed tree. Use at most 100 words."
+    ],
+    "clinic-translation-queue": [
+      "A community clinic has one interpreter available for a two-hour session. Several consultations may need help and their start times vary. Design a handoff and queue rule using only paper and an existing desk worker. Avoid collecting patient identities in a shared display. Use at most 120 words.",
+      "Two consultations need the interpreter at once and one appointment is about to end. Adapt your rule. Use at most 100 words.",
+      "Specify exactly what goes on the queue card and what a supervisor can count at the end of the session. Use at most 100 words."
+    ],
+    "community-projection": [
+      "A community hall lends one projector to six groups. Equipment changes hands without staff present. Design a reliable return and next-user handoff using only a case, a label and a shared spreadsheet. Use at most 120 words.",
+      "The next group needs the projector in ten minutes and the spreadsheet says it was returned, but one cable is missing. Adapt your rule. Use at most 100 words.",
+      "Write the concrete handoff instructions and an audit to distinguish missing returns from missing components. Use at most 100 words."
+    ],
+    "accessible-floor-plan": [
+      "A pop-up exhibition occupies three rooms entered through a narrow corridor. Design a low-cost way for visitors to find a quieter or step-free route using only a printed floor plan and two volunteers. Use at most 120 words.",
+      "One room becomes busy and the quieter route temporarily shares the entrance corridor. Adapt the design. Use at most 100 words.",
+      "Write the floor-plan legend and walk-through procedure for checking the route before opening. Use at most 100 words."
+    ],
+    "neighbourhood-library": [
+      "A tiny free library has three shelves and books arrive without records. Design a process that keeps books easy to browse and prevents one shelf from becoming unusable. A caretaker can visit twice a week. Use at most 120 words.",
+      "A box of 25 books arrives on a rainy day and there is no dry storage outside. Adapt the process. Use at most 100 words.",
+      "Write the labels and the weekly routine. State one sign the arrangement needs revision. Use at most 100 words."
+    ],
+    "community-food-labels": [
+      "A neighbourhood shared pantry uses one fridge, printed labels and rotating volunteers. Design a visible system for recording arrival times and separating items that need review. Use only these resources. Use at most 120 words.",
+      "Two bags arrive with unclear labels just before a volunteer change. Adapt the system so the incoming volunteer knows what needs review. Use at most 100 words.",
+      "Write the label fields and the start-of-shift checklist, including one way to catch a missing entry. Use at most 100 words."
+    ],
+    "bike-checkout": [
+      "A youth centre shares four bicycles and two helmets across eight scheduled activities. Design a paper checkout rule that prevents incompatible bookings and lets instructors swap assignments. Use at most 120 words.",
+      "One helmet is temporarily unavailable and two groups arrive at once. Adapt the rule. Use at most 100 words.",
+      "Give the checkout sheet headings and an exception rule staff can apply without a meeting. Use at most 100 words."
+    ],
+    "co-op-lost-crates": [
+      "A food co-op repeatedly loses delivery crates even though staff record outgoing and returning totals. Give two plausible explanations and outline one cheap observation that would distinguish them. Use at most 120 words.",
+      "Outgoing totals match across sheets for one day, but return records disagree between the morning and evening shifts. Refine the proposed observation. Use at most 100 words.",
+      "Write the data fields to record next week and what findings would support each explanation. Use at most 100 words."
+    ],
+    "classroom-material-delays": [
+      "A school workshop repeatedly runs out of materials mid-session despite having enough stock in the building. There are four groups and one supply cupboard. Give two plausible explanations and a one-session test that can distinguish them. Use at most 120 words.",
+      "Two groups run out at the same time in the next session, but only one requested extra materials early. Adapt the test. Use at most 100 words.",
+      "Write the recording sheet and the decision rule for the first intervention. Use at most 100 words."
+    ],
+    "charity-no-shows": [
+      "A charity's workshop registration list is full, but half the seats usually go empty. It can use its existing email and one room, with no new software. Give two explanations and propose one quick test to discriminate between them. Use at most 120 words.",
+      "A reminder improves reply rates yet attendance remains unchanged. Adapt your test. Use at most 100 words.",
+      "Specify which two observable outcomes would lead to different next actions. Use at most 100 words."
+    ],
+    "community-battery-drain": [
+      "A makerspace has a shared set of rechargeable batteries that are often empty by midday, even though someone charges them overnight. Give two plausible causes and one observation plan requiring no new instruments. Use at most 120 words.",
+      "In the next check, batteries from two different drawers behave differently, but the labels are inconsistent. Adapt your plan. Use at most 100 words.",
+      "State how to log observations for two days and what would distinguish the causes. Use at most 100 words."
+    ],
+    "bus-stop-confusion": [
+      "Passengers at a temporary bus stop frequently walk to the old post, even though a replacement notice is installed. Give two plausible explanations and a one-hour observation that could separate them. Use at most 120 words.",
+      "People read the new notice, but several still return to the old post after waiting. Adapt your test. Use at most 100 words.",
+      "Write the observer's sheet and two observations that imply different remedies. Use at most 100 words."
+    ],
+    "grant-form-dropoff": [
+      "A neighbourhood grant form gets many starts and few submissions. The team has a count per page and can make one change. Give two plausible causes and propose a test that would inform that choice. Use at most 120 words.",
+      "The largest drop-off moves to a different page when a required example is added. Adapt the diagnosis. Use at most 100 words.",
+      "State one observation to collect next and which change to prioritise for each possible result. Use at most 100 words."
+    ],
+    "lost-meeting-actions": [
+      "A volunteer committee agrees on actions during meetings, but few actions are recorded or completed the following week. It already has one shared text document. Give two explanations and a test for the next meeting. Use at most 120 words.",
+      "Action owners are recorded but the same actions are repeatedly deferred. Revise your test. Use at most 100 words.",
+      "Write the fields to log and the rule linking the observations to a next step. Use at most 100 words."
+    ],
+    "queue-at-school-gate": [
+      "At school pickup the queue sometimes blocks a footpath despite there being few cars. The school has one observer and no budget. Give two possible explanations and a short observation that distinguishes them. Use at most 120 words.",
+      "The blockage occurs again while two nearby waiting spaces are visibly empty. Refine the observation. Use at most 100 words.",
+      "Write the observation points, the time window, and a decision tied to each explanation. Use at most 100 words."
+    ]
+  },
+  "categories": {
+    "museum-late-night": "idea_analysis",
+    "reusable-delivery-crate": "idea_analysis",
+    "building-tool-rack": "idea_analysis",
+    "street-vendor-directory": "idea_analysis",
+    "school-repair-day": "idea_analysis",
+    "refill-station": "idea_analysis",
+    "skill-exchange": "idea_analysis",
+    "evening-bus": "idea_analysis",
+    "community-bench": "idea_generation",
+    "market-crate-return": "idea_generation",
+    "waiting-room-messages": "idea_generation",
+    "spare-fabric": "idea_generation",
+    "train-platform": "idea_generation",
+    "seed-swap": "idea_generation",
+    "theatre-quiet-arrival": "idea_generation",
+    "reuse-fair": "idea_generation",
+    "sound-booth": "design",
+    "street-tree-watering": "design",
+    "clinic-translation-queue": "design",
+    "community-projection": "design",
+    "accessible-floor-plan": "design",
+    "neighbourhood-library": "design",
+    "community-food-labels": "design",
+    "bike-checkout": "design",
+    "co-op-lost-crates": "problem_solving",
+    "classroom-material-delays": "problem_solving",
+    "charity-no-shows": "problem_solving",
+    "community-battery-drain": "problem_solving",
+    "bus-stop-confusion": "problem_solving",
+    "grant-form-dropoff": "problem_solving",
+    "lost-meeting-actions": "problem_solving",
+    "queue-at-school-gate": "problem_solving"
+  },
+  "blocks": [
+    {
+      "caso": "museum-late-night",
+      "replica": 1,
+      "famiglia": "arte",
+      "stimolo": {
+        "id": "arte-prospettiva-atmosferica",
+        "representations": {
+          "minimal": "Aerial perspective",
+          "synthetic": "Distant objects can appear lighter and less contrasted.",
+          "extended": "Distant objects can appear lighter and less contrasted. Successive bands of hills are distinguished by a gradual loss of contrast."
+        }
+      },
+      "alternativa": {
+        "id": "arte-collage",
+        "representations": {
+          "minimal": "Collage",
+          "synthetic": "Fragments from different materials form a new surface.",
+          "extended": "Fragments from different materials form a new surface. A seam can remain visible and preserve a clue to where each piece came from."
+        }
+      }
+    },
+    {
+      "caso": "museum-late-night",
+      "replica": 2,
+      "famiglia": "musica",
+      "stimolo": {
+        "id": "musica-call-and-response",
+        "representations": {
+          "minimal": "Call and response",
+          "synthetic": "A musical statement receives a reply in a distinct space.",
+          "extended": "A musical statement receives a reply in a distinct space. The reply may imitate, contradict, or complete what came before it."
+        }
+      },
+      "alternativa": {
+        "id": "musica-ritardo-armonico",
+        "representations": {
+          "minimal": "Suspension",
+          "synthetic": "A note from the previous chord is held as the harmony changes.",
+          "extended": "A note from the previous chord is held as the harmony changes. What was stable becomes temporarily tense and may resolve after the change."
+        }
+      }
+    },
+    {
+      "caso": "museum-late-night",
+      "replica": 3,
+      "famiglia": "fenomeni_fisici",
+      "stimolo": {
+        "id": "fenomeni-fisici-interferenza",
+        "representations": {
+          "minimal": "Interference",
+          "synthetic": "Overlapping waves can reinforce or weaken one another depending on phase.",
+          "extended": "Overlapping waves can reinforce or weaken one another depending on phase. Two sources in the same medium can leave quiet areas between places where motion is strong."
+        }
+      },
+      "alternativa": {
+        "id": "fisica-03",
+        "representations": {
+          "minimal": "Resonance",
+          "synthetic": "Small repeated forces can amplify a response near a natural frequency.",
+          "extended": "Small repeated forces can amplify a response near a natural frequency. Successive pushes raise a swing higher when they follow the rhythm of its motion."
+        }
+      }
+    },
+    {
+      "caso": "museum-late-night",
+      "replica": 4,
+      "famiglia": "pattern_naturali",
+      "stimolo": {
+        "id": "pattern-naturali-colonizzazione-di-un-bordo",
+        "representations": {
+          "minimal": "Edge colonisation",
+          "synthetic": "A boundary between environments can offer conditions absent from either interior.",
+          "extended": "A boundary between environments can offer conditions absent from either interior. At the edge of a clearing, light and shelter may coexist only a few steps apart."
+        }
+      },
+      "alternativa": {
+        "id": "pattern-naturali-migrazione-stagionale",
+        "representations": {
+          "minimal": "Seasonal migration",
+          "synthetic": "A recurring movement follows conditions that change with the seasons.",
+          "extended": "A recurring movement follows conditions that change with the seasons. The route can connect places that are favourable at different times of year."
+        }
+      }
+    },
+    {
+      "caso": "reusable-delivery-crate",
+      "replica": 1,
+      "famiglia": "forme_mentis",
+      "stimolo": {
+        "id": "forme-mentis-abduzione",
+        "representations": {
+          "minimal": "Abduction",
+          "synthetic": "An explanation is sought that would make an unexpected observation intelligible.",
+          "extended": "An explanation is sought that would make an unexpected observation intelligible. Several causes may explain the same clue while making different predictions for the next check."
+        }
+      },
+      "alternativa": {
+        "id": "forme-mentis-ragionamento-per-analogia",
+        "representations": {
+          "minimal": "Analogical reasoning",
+          "synthetic": "A familiar relationship is compared with a relationship in another domain.",
+          "extended": "A familiar relationship is compared with a relationship in another domain. The comparison can preserve roles among elements even when the material elements change."
+        }
+      }
+    },
+    {
+      "caso": "reusable-delivery-crate",
+      "replica": 2,
+      "famiglia": "discipline",
+      "stimolo": {
+        "id": "discipline-lessicografia",
+        "representations": {
+          "minimal": "Lexicography",
+          "synthetic": "Lexicography observes different uses of a word and organises them into entries.",
+          "extended": "Lexicography observes different uses of a word and organises them into entries. A usage example can reveal a meaning that remains unclear in an abstract definition."
+        }
+      },
+      "alternativa": {
+        "id": "discipline-cronobiologia",
+        "representations": {
+          "minimal": "Chronobiology",
+          "synthetic": "Chronobiology studies the timing of rhythms in organisms.",
+          "extended": "Chronobiology studies the timing of rhythms in organisms. The same activity can occur with different intensity depending on the point in the cycle."
+        }
+      }
+    },
+    {
+      "caso": "reusable-delivery-crate",
+      "replica": 3,
+      "famiglia": "anomalie",
+      "stimolo": {
+        "id": "anomalie-lato-lontano-della-luna",
+        "representations": {
+          "minimal": "Far side of the Moon",
+          "synthetic": "The Moon keeps roughly the same face towards Earth.",
+          "extended": "The Moon keeps roughly the same face towards Earth. Its far side receives sunlight and has days and nights of its own."
+        }
+      },
+      "alternativa": {
+        "id": "anomalie-acqua-a-quattro-gradi",
+        "representations": {
+          "minimal": "Water at four degrees",
+          "synthetic": "Pure water reaches maximum density near four degrees Celsius at ordinary pressure.",
+          "extended": "Pure water reaches maximum density near four degrees Celsius at ordinary pressure. On cooling further, it becomes less dense before freezing."
+        }
+      }
+    },
+    {
+      "caso": "reusable-delivery-crate",
+      "replica": 4,
+      "famiglia": "narrazioni",
+      "stimolo": {
+        "id": "narrazioni-l-archivio-sotto-la-pioggia",
+        "representations": {
+          "minimal": "The archive in the rain",
+          "synthetic": "Water dissolves a label before reaching the contents of a box.",
+          "extended": "Water dissolves a label before reaching the contents of a box. The papers are dry and complete; what remains is to discover how they fit among the others."
+        }
+      },
+      "alternativa": {
+        "id": "narrazioni-il-ponte-aperto-a-meta",
+        "representations": {
+          "minimal": "The half-open bridge",
+          "synthetic": "Two people arrive together on opposite sides of a half-open bridge.",
+          "extended": "Two people arrive together on opposite sides of a half-open bridge. Each finds a different half of the same sign on the railing while the water rises."
+        }
+      }
+    },
+    {
+      "caso": "building-tool-rack",
+      "replica": 1,
+      "famiglia": "questioni_aperte",
+      "stimolo": {
+        "id": "questioni-aperte-coscienza-e-osservazione",
+        "representations": {
+          "minimal": "Conscious experience",
+          "synthetic": "How experience relates to physical descriptions of the brain remains an open question.",
+          "extended": "How experience relates to physical descriptions of the brain remains an open question. A description of what is measured and one of what is experienced use different forms of access."
+        }
+      },
+      "alternativa": {
+        "id": "questioni-aperte-problema-dell-induzione",
+        "representations": {
+          "minimal": "Problem of induction",
+          "synthetic": "Past regularity leaves open how expectations about the future can be justified.",
+          "extended": "Past regularity leaves open how expectations about the future can be justified. Prediction may require a principle connecting finite observations to cases not yet encountered."
+        }
+      }
+    },
+    {
+      "caso": "building-tool-rack",
+      "replica": 2,
+      "famiglia": "citazioni",
+      "stimolo": {
+        "id": "citazioni-homo-sum",
+        "representations": {
+          "minimal": "I am human",
+          "synthetic": "Terence's line places being human alongside what happens to other people.",
+          "extended": "Terence's line places being human alongside what happens to other people. The line is spoken in dialogue, in answer to why one takes an interest in another's affairs."
+        }
+      },
+      "alternativa": {
+        "id": "citazioni-una-rondine-non-fa-primavera",
+        "representations": {
+          "minimal": "One swallow does not make a summer",
+          "synthetic": "A single sign is insufficient to establish that the season has changed.",
+          "extended": "A single sign is insufficient to establish that the season has changed. The swallow arrives on time, but the proverb leaves open what the other signs will say."
+        }
+      }
+    },
+    {
+      "caso": "building-tool-rack",
+      "replica": 3,
+      "famiglia": "personalita",
+      "stimolo": {
+        "id": "personalita-maria-sibylla-merian",
+        "representations": {
+          "minimal": "Maria Sibylla Merian",
+          "synthetic": "Merian illustrated insect life stages alongside host plants.",
+          "extended": "Merian illustrated insect life stages alongside host plants. On a plate, the reader can follow the adult, the larva, and the leaves it depends on."
+        }
+      },
+      "alternativa": {
+        "id": "personalita-hokusai",
+        "representations": {
+          "minimal": "Hokusai",
+          "synthetic": "Hokusai depicted the same mountain from different viewpoints.",
+          "extended": "Hokusai depicted the same mountain from different viewpoints. Mount Fuji may dominate the composition or appear as a small shape among water, houses, and travellers."
+        }
+      }
+    },
+    {
+      "caso": "building-tool-rack",
+      "replica": 4,
+      "famiglia": "eventi_storici",
+      "stimolo": {
+        "id": "eventi-storici-il-pendolo-di-foucault",
+        "representations": {
+          "minimal": "Foucault's pendulum",
+          "synthetic": "The pendulum demonstrated Earth's rotation through its changing apparent plane of swing.",
+          "extended": "The pendulum demonstrated Earth's rotation through its changing apparent plane of swing. A slow movement became observable in a public space without looking at the sky."
+        }
+      },
+      "alternativa": {
+        "id": "eventi-storici-apertura-del-canale-di-suez",
+        "representations": {
+          "minimal": "Opening of the Suez Canal",
+          "synthetic": "The canal linked two seas through a new navigable route.",
+          "extended": "The canal linked two seas through a new navigable route. A local cut redrew distances and stops on much longer journeys."
+        }
+      }
+    },
+    {
+      "caso": "street-vendor-directory",
+      "replica": 1,
+      "famiglia": "tecnologie",
+      "stimolo": {
+        "id": "tecnica-03",
+        "representations": {
+          "minimal": "Segmented-mirror telescope",
+          "synthetic": "Aligned segments can function as one large mirror.",
+          "extended": "Aligned segments can function as one large mirror. Each segment reflects part of the light and must be positioned so its contribution aligns with the others."
+        }
+      },
+      "alternativa": {
+        "id": "tecnologie-serratura-a-combinazione",
+        "representations": {
+          "minimal": "Combination lock",
+          "synthetic": "A precise configuration aligns parts that would otherwise prevent opening.",
+          "extended": "A precise configuration aligns parts that would otherwise prevent opening. Most discs may be correctly positioned while a single misaligned disc holds the lock."
+        }
+      }
+    },
+    {
+      "caso": "street-vendor-directory",
+      "replica": 2,
+      "famiglia": "strutture_matematiche",
+      "stimolo": {
+        "id": "strutture-matematiche-buco-topologico",
+        "representations": {
+          "minimal": "Topological hole",
+          "synthetic": "Continuous deformation preserves certain kinds of connectivity and holes.",
+          "extended": "Continuous deformation preserves certain kinds of connectivity and holes. A rubber ring can change shape without losing its hole as long as the rubber is not cut."
+        }
+      },
+      "alternativa": {
+        "id": "strutture-matematiche-principio-dei-cassetti",
+        "representations": {
+          "minimal": "Pigeonhole principle",
+          "synthetic": "When there are more objects than containers, at least one container gets more than one object.",
+          "extended": "When there are more objects than containers, at least one container gets more than one object. With thirteen people and twelve months, at least two people have birthdays in the same month."
+        }
+      }
+    },
+    {
+      "caso": "street-vendor-directory",
+      "replica": 3,
+      "famiglia": "linguaggio",
+      "stimolo": {
+        "id": "linguaggio-deissi",
+        "representations": {
+          "minimal": "Deixis",
+          "synthetic": "Words like here and tomorrow change reference with the situation.",
+          "extended": "Words like here and tomorrow change reference with the situation. A sentence preserved without date or place may retain its words and lose the coordinates it needs."
+        }
+      },
+      "alternativa": {
+        "id": "linguaggio-eufemismo",
+        "representations": {
+          "minimal": "Euphemism",
+          "synthetic": "A choice of words can soften how a fact is named.",
+          "extended": "A choice of words can soften how a fact is named. The substitution keeps part of the reference and changes what listeners perceive as direct."
+        }
+      }
+    },
+    {
+      "caso": "street-vendor-directory",
+      "replica": 4,
+      "famiglia": "culture",
+      "stimolo": {
+        "id": "culture-passaggio-di-soglia",
+        "representations": {
+          "minimal": "Rite of passage",
+          "synthetic": "A rite separates two roles and marks an intermediate moment.",
+          "extended": "A rite separates two roles and marks an intermediate moment. Participants follow a sequence in which their former role is suspended before the new one begins."
+        }
+      },
+      "alternativa": {
+        "id": "culture-coro-della-comunita",
+        "representations": {
+          "minimal": "Community chorus",
+          "synthetic": "A group makes a shared response or refrain audible.",
+          "extended": "A group makes a shared response or refrain audible. Repetition lets someone who arrives later understand when to join."
+        }
+      }
+    },
+    {
+      "caso": "school-repair-day",
+      "replica": 1,
+      "famiglia": "paradossi",
+      "stimolo": {
+        "id": "paradossi-paradosso-dell-amicizia",
+        "representations": {
+          "minimal": "Friendship paradox",
+          "synthetic": "In many networks, friends tend on average to have more friends than the person observed.",
+          "extended": "In many networks, friends tend on average to have more friends than the person observed. Nodes with many edges appear more often when the network is viewed through its edges."
+        }
+      },
+      "alternativa": {
+        "id": "paradossi-paradosso-di-olbers",
+        "representations": {
+          "minimal": "Olbers' paradox",
+          "synthetic": "A dark night sky is a puzzle for a static, eternal universe uniformly filled with stars.",
+          "extended": "A dark night sky is a puzzle for a static, eternal universe uniformly filled with stars. In that model, almost every line of sight should eventually end on a stellar surface."
+        }
+      }
+    },
+    {
+      "caso": "school-repair-day",
+      "replica": 2,
+      "famiglia": "quotidianita",
+      "stimolo": {
+        "id": "quotidiano-01",
+        "representations": {
+          "minimal": "A shared umbrella",
+          "synthetic": "Two people look for a common pace under one umbrella.",
+          "extended": "Two people look for a common pace under one umbrella. When a puddle interrupts the pavement, one slows and the other tilts the handle."
+        }
+      },
+      "alternativa": {
+        "id": "quotidianita-una-tazza-sbeccata",
+        "representations": {
+          "minimal": "A chipped cup",
+          "synthetic": "A cup is recognisable by a small chip in its rim.",
+          "extended": "A cup is recognisable by a small chip in its rim. Anyone who uses it turns the handle to the same side before drinking."
+        }
+      }
+    },
+    {
+      "caso": "school-repair-day",
+      "replica": 3,
+      "famiglia": "forme_mentis",
+      "stimolo": {
+        "id": "forme-mentis-pensiero-in-scenari",
+        "representations": {
+          "minimal": "Scenario thinking",
+          "synthetic": "Several plausible futures are described from the same starting conditions.",
+          "extended": "Several plausible futures are described from the same starting conditions. A choice can be traced through each scenario to see which uncertainty it depends on."
+        }
+      },
+      "alternativa": {
+        "id": "forme-mentis-pensiero-controfattuale",
+        "representations": {
+          "minimal": "Counterfactual thinking",
+          "synthetic": "The same event is imagined with one different prior condition.",
+          "extended": "The same event is imagined with one different prior condition. The answer depends on which details are held constant when the selected premise changes."
+        }
+      }
+    },
+    {
+      "caso": "school-repair-day",
+      "replica": 4,
+      "famiglia": "personalita",
+      "stimolo": {
+        "id": "personalita-ada-lovelace",
+        "representations": {
+          "minimal": "Ada Lovelace",
+          "synthetic": "Ada Lovelace described operations that the Analytical Engine could carry out.",
+          "extended": "Ada Lovelace described operations that the Analytical Engine could carry out. In her notes, the machine manipulates numbers that can represent things other than numbers themselves."
+        }
+      },
+      "alternativa": {
+        "id": "personalita-johannes-keplero",
+        "representations": {
+          "minimal": "Johannes Kepler",
+          "synthetic": "Kepler used observations of planetary positions to reconsider the shape of orbits.",
+          "extended": "Kepler used observations of planetary positions to reconsider the shape of orbits. In the new model the Sun occupies a focus of an ellipse and its distance from the planet varies around the orbit."
+        }
+      }
+    },
+    {
+      "caso": "refill-station",
+      "replica": 1,
+      "famiglia": "culture",
+      "stimolo": {
+        "id": "culture-ciclo-cerimoniale",
+        "representations": {
+          "minimal": "Ceremonial cycle",
+          "synthetic": "A practice returns at intervals set by a shared calendar.",
+          "extended": "A practice returns at intervals set by a shared calendar. Someone who saw it the year before can recognise the sequence even when the people have changed."
+        }
+      },
+      "alternativa": {
+        "id": "culture-rituale-di-commiato",
+        "representations": {
+          "minimal": "Farewell ritual",
+          "synthetic": "A repeated farewell marks the moment a gathering disbands.",
+          "extended": "A repeated farewell marks the moment a gathering disbands. The final gesture allows different people to leave the same role at the same time."
+        }
+      }
+    },
+    {
+      "caso": "refill-station",
+      "replica": 2,
+      "famiglia": "tecnologie",
+      "stimolo": {
+        "id": "tecnologie-somma-di-controllo",
+        "representations": {
+          "minimal": "Checksum",
+          "synthetic": "A value recomputed from received data is compared with a reference value.",
+          "extended": "A value recomputed from received data is compared with a reference value. A mismatch signals possible alteration even when both copies are readable."
+        }
+      },
+      "alternativa": {
+        "id": "tecnologie-doppia-chiave",
+        "representations": {
+          "minimal": "Dual-key control",
+          "synthetic": "Activation requires separate actions by two people.",
+          "extended": "Activation requires separate actions by two people. Each person controls one authorisation, and the mechanism triggers only when both are present."
+        }
+      }
+    },
+    {
+      "caso": "refill-station",
+      "replica": 3,
+      "famiglia": "narrazioni",
+      "stimolo": {
+        "id": "narrazioni-il-ponte-aperto-a-meta",
+        "representations": {
+          "minimal": "The half-open bridge",
+          "synthetic": "Two people arrive together on opposite sides of a half-open bridge.",
+          "extended": "Two people arrive together on opposite sides of a half-open bridge. Each finds a different half of the same sign on the railing while the water rises."
+        }
+      },
+      "alternativa": {
+        "id": "narrazioni-la-stanza-che-si-accorcia",
+        "representations": {
+          "minimal": "The shrinking room",
+          "synthetic": "Each morning a room is one centimetre shorter.",
+          "extended": "Each morning a room is one centimetre shorter. The first evidence is the rug, which touches the wall one day and buckles the next."
+        }
+      }
+    },
+    {
+      "caso": "refill-station",
+      "replica": 4,
+      "famiglia": "quotidianita",
+      "stimolo": {
+        "id": "quotidianita-il-filo-della-cucitura",
+        "representations": {
+          "minimal": "The thread in a seam",
+          "synthetic": "A loosening seam announces itself through one thread longer than the others.",
+          "extended": "A loosening seam announces itself through one thread longer than the others. A slight pull can tighten the nearest fold and leave the next one open."
+        }
+      },
+      "alternativa": {
+        "id": "quotidianita-una-tazza-sbeccata",
+        "representations": {
+          "minimal": "A chipped cup",
+          "synthetic": "A cup is recognisable by a small chip in its rim.",
+          "extended": "A cup is recognisable by a small chip in its rim. Anyone who uses it turns the handle to the same side before drinking."
+        }
+      }
+    },
+    {
+      "caso": "skill-exchange",
+      "replica": 1,
+      "famiglia": "paradossi",
+      "stimolo": {
+        "id": "paradossi-paradosso-di-olbers",
+        "representations": {
+          "minimal": "Olbers' paradox",
+          "synthetic": "A dark night sky is a puzzle for a static, eternal universe uniformly filled with stars.",
+          "extended": "A dark night sky is a puzzle for a static, eternal universe uniformly filled with stars. In that model, almost every line of sight should eventually end on a stellar surface."
+        }
+      },
+      "alternativa": {
+        "id": "paradossi-paradosso-di-simpson",
+        "representations": {
+          "minimal": "Simpson's paradox",
+          "synthetic": "A trend within individual groups can reverse in aggregate data.",
+          "extended": "A trend within individual groups can reverse in aggregate data. Differences in how much each group contributes to the total can reverse the comparison."
+        }
+      }
+    },
+    {
+      "caso": "skill-exchange",
+      "replica": 2,
+      "famiglia": "strutture_matematiche",
+      "stimolo": {
+        "id": "strutture-matematiche-principio-dei-cassetti",
+        "representations": {
+          "minimal": "Pigeonhole principle",
+          "synthetic": "When there are more objects than containers, at least one container gets more than one object.",
+          "extended": "When there are more objects than containers, at least one container gets more than one object. With thirteen people and twelve months, at least two people have birthdays in the same month."
+        }
+      },
+      "alternativa": {
+        "id": "matematica-03",
+        "representations": {
+          "minimal": "Bottleneck",
+          "synthetic": "A route's capacity can depend on a segment shared by many alternatives.",
+          "extended": "A route's capacity can depend on a segment shared by many alternatives. Adding side roads leaves maximum flow unchanged if they all lead to the same saturated bridge."
+        }
+      }
+    },
+    {
+      "caso": "skill-exchange",
+      "replica": 3,
+      "famiglia": "arte",
+      "stimolo": {
+        "id": "arte-montaggio",
+        "representations": {
+          "minimal": "Montage",
+          "synthetic": "Juxtaposing images changes the meaning acquired by each.",
+          "extended": "Juxtaposing images changes the meaning acquired by each. A neutral face may be read differently after a meal or after an empty room."
+        }
+      },
+      "alternativa": {
+        "id": "arte-ready-made",
+        "representations": {
+          "minimal": "Readymade",
+          "synthetic": "An ordinary object takes on a different role through its display.",
+          "extended": "An ordinary object takes on a different role through its display. Its position in the room and its title change what a visitor notices about the object."
+        }
+      }
+    },
+    {
+      "caso": "skill-exchange",
+      "replica": 4,
+      "famiglia": "fenomeni_fisici",
+      "stimolo": {
+        "id": "fisica-03",
+        "representations": {
+          "minimal": "Resonance",
+          "synthetic": "Small repeated forces can amplify a response near a natural frequency.",
+          "extended": "Small repeated forces can amplify a response near a natural frequency. Successive pushes raise a swing higher when they follow the rhythm of its motion."
+        }
+      },
+      "alternativa": {
+        "id": "fenomeni-fisici-tensione-superficiale",
+        "representations": {
+          "minimal": "Surface tension",
+          "synthetic": "A liquid surface tends to reduce its area.",
+          "extended": "A liquid surface tends to reduce its area. A small free drop adopts a rounded shape while gravity and contact effects remain limited."
+        }
+      }
+    },
+    {
+      "caso": "evening-bus",
+      "replica": 1,
+      "famiglia": "pattern_naturali",
+      "stimolo": {
+        "id": "natura-01",
+        "representations": {
+          "minimal": "Seed dispersal",
+          "synthetic": "Seeds can travel away from the parent plant on different carriers.",
+          "extended": "Seeds can travel away from the parent plant on different carriers. Some float, while others travel on wind or with animals."
+        }
+      },
+      "alternativa": {
+        "id": "pattern-naturali-migrazione-stagionale",
+        "representations": {
+          "minimal": "Seasonal migration",
+          "synthetic": "A recurring movement follows conditions that change with the seasons.",
+          "extended": "A recurring movement follows conditions that change with the seasons. The route can connect places that are favourable at different times of year."
+        }
+      }
+    },
+    {
+      "caso": "evening-bus",
+      "replica": 2,
+      "famiglia": "citazioni",
+      "stimolo": {
+        "id": "citazioni-il-dado-e-tratto",
+        "representations": {
+          "minimal": "The die is cast",
+          "synthetic": "The proverbial die already cast marks a step that has been taken.",
+          "extended": "The proverbial die already cast marks a step that has been taken. The hand has released the die, and the outcome remains unknown throughout its fall."
+        }
+      },
+      "alternativa": {
+        "id": "citazioni-una-rondine-non-fa-primavera",
+        "representations": {
+          "minimal": "One swallow does not make a summer",
+          "synthetic": "A single sign is insufficient to establish that the season has changed.",
+          "extended": "A single sign is insufficient to establish that the season has changed. The swallow arrives on time, but the proverb leaves open what the other signs will say."
+        }
+      }
+    },
+    {
+      "caso": "evening-bus",
+      "replica": 3,
+      "famiglia": "linguaggio",
+      "stimolo": {
+        "id": "linguaggio-metonimia",
+        "representations": {
+          "minimal": "Metonymy",
+          "synthetic": "An expression refers to something through an associated element.",
+          "extended": "An expression refers to something through an associated element. Saying the table decided can refer to the people seated or represented around it."
+        }
+      },
+      "alternativa": {
+        "id": "linguaggio-anfibologia",
+        "representations": {
+          "minimal": "Syntactic ambiguity",
+          "synthetic": "A single sentence may permit more than one grammatical structure.",
+          "extended": "A single sentence may permit more than one grammatical structure. With binoculars can describe the observer's instrument or the object carried by the person being observed."
+        }
+      }
+    },
+    {
+      "caso": "evening-bus",
+      "replica": 4,
+      "famiglia": "discipline",
+      "stimolo": {
+        "id": "discipline-filologia",
+        "representations": {
+          "minimal": "Philology",
+          "synthetic": "Philology compares surviving witnesses to a text and its transformations.",
+          "extended": "Philology compares surviving witnesses to a text and its transformations. A variant may be a copying error, a correction, or a trace of an earlier version."
+        }
+      },
+      "alternativa": {
+        "id": "discipline-archeologia",
+        "representations": {
+          "minimal": "Archaeology",
+          "synthetic": "Archaeology reconstructs past activities from material traces.",
+          "extended": "Archaeology reconstructs past activities from material traces. The relative position of two objects can be as informative as their individual shapes."
+        }
+      }
+    },
+    {
+      "caso": "community-bench",
+      "replica": 1,
+      "famiglia": "eventi_storici",
+      "stimolo": {
+        "id": "eventi-storici-la-stele-di-rosetta",
+        "representations": {
+          "minimal": "The Rosetta Stone",
+          "synthetic": "The stone preserves versions of the same decree in three scripts.",
+          "extended": "The stone preserves versions of the same decree in three scripts. A readable text offered footholds for interpreting less familiar sequences of signs."
+        }
+      },
+      "alternativa": {
+        "id": "eventi-storici-veduta-dalla-finestra",
+        "representations": {
+          "minimal": "An early fixed photograph",
+          "synthetic": "A long exposure made it possible to fix a view from life.",
+          "extended": "A long exposure made it possible to fix a view from life. During exposure, light moved across the sides of buildings."
+        }
+      }
+    },
+    {
+      "caso": "community-bench",
+      "replica": 2,
+      "famiglia": "musica",
+      "stimolo": {
+        "id": "musica-pedale-armonico",
+        "representations": {
+          "minimal": "Pedal point",
+          "synthetic": "A note stays fixed while the harmonies around it change.",
+          "extended": "A note stays fixed while the harmonies around it change. The same note can move from a stable relationship to a more tense one without changing pitch."
+        }
+      },
+      "alternativa": {
+        "id": "musica-dissonanza",
+        "representations": {
+          "minimal": "Dissonance",
+          "synthetic": "A combination of sounds can create tension in its musical context.",
+          "extended": "A combination of sounds can create tension in its musical context. The same combination can act as arrival, suspension, or an invitation to continue."
+        }
+      }
+    },
+    {
+      "caso": "community-bench",
+      "replica": 3,
+      "famiglia": "questioni_aperte",
+      "stimolo": {
+        "id": "questioni-aperte-comprendere-la-turbolenza",
+        "representations": {
+          "minimal": "Understanding turbulence",
+          "synthetic": "How to predict all aspects of turbulent flow in general remains open.",
+          "extended": "How to predict all aspects of turbulent flow in general remains open. Structures of widely different sizes coexist and transfer energy over time."
+        }
+      },
+      "alternativa": {
+        "id": "questioni-aperte-gravita-quantistica",
+        "representations": {
+          "minimal": "Quantum gravity",
+          "synthetic": "A theory that fully integrates gravity and quantum physics remains an open goal.",
+          "extended": "A theory that fully integrates gravity and quantum physics remains an open goal. Both descriptions work in their own settings and raise problems to reconcile where they meet."
+        }
+      }
+    },
+    {
+      "caso": "community-bench",
+      "replica": 4,
+      "famiglia": "anomalie",
+      "stimolo": {
+        "id": "anomalie-mercurio-e-il-perielio",
+        "representations": {
+          "minimal": "Mercury's perihelion",
+          "synthetic": "Mercury's orbit has a residual precession in the Newtonian account.",
+          "extended": "Mercury's orbit has a residual precession in the Newtonian account. General relativity accounts for the discrepancy through a different description of gravity."
+        }
+      },
+      "alternativa": {
+        "id": "anomalie-lato-lontano-della-luna",
+        "representations": {
+          "minimal": "Far side of the Moon",
+          "synthetic": "The Moon keeps roughly the same face towards Earth.",
+          "extended": "The Moon keeps roughly the same face towards Earth. Its far side receives sunlight and has days and nights of its own."
+        }
+      }
+    },
+    {
+      "caso": "market-crate-return",
+      "replica": 1,
+      "famiglia": "anomalie",
+      "stimolo": {
+        "id": "anomalie-sovraraffreddamento",
+        "representations": {
+          "minimal": "Supercooling",
+          "synthetic": "A liquid can remain liquid below its freezing point.",
+          "extended": "A liquid can remain liquid below its freezing point. Crystallisation can start when a suitable nucleus appears."
+        }
+      },
+      "alternativa": {
+        "id": "anomalie-urano-e-la-previsione-di-nettuno",
+        "representations": {
+          "minimal": "Uranus and the search for Neptune",
+          "synthetic": "Deviations in the orbit of Uranus prompted a search for an unseen planet.",
+          "extended": "Deviations in the orbit of Uranus prompted a search for an unseen planet. An object's position was sought through its effects on another."
+        }
+      }
+    },
+    {
+      "caso": "market-crate-return",
+      "replica": 2,
+      "famiglia": "linguaggio",
+      "stimolo": {
+        "id": "linguaggio-traduzione-di-registro",
+        "representations": {
+          "minimal": "Register shift",
+          "synthetic": "The same content can be conveyed at different levels of formality.",
+          "extended": "The same content can be conveyed at different levels of formality. A regulation and a note between neighbours may express the same prohibition with different verbs and formulas."
+        }
+      },
+      "alternativa": {
+        "id": "linguaggio-anagramma",
+        "representations": {
+          "minimal": "Anagram",
+          "synthetic": "The same set of letters in a different order produces a new form.",
+          "extended": "The same set of letters in a different order produces a new form. The starting material remains while position, reading, and possible meaning change."
+        }
+      }
+    },
+    {
+      "caso": "market-crate-return",
+      "replica": 3,
+      "famiglia": "citazioni",
+      "stimolo": {
+        "id": "citazioni-una-rondine-non-fa-primavera",
+        "representations": {
+          "minimal": "One swallow does not make a summer",
+          "synthetic": "A single sign is insufficient to establish that the season has changed.",
+          "extended": "A single sign is insufficient to establish that the season has changed. The swallow arrives on time, but the proverb leaves open what the other signs will say."
+        }
+      },
+      "alternativa": {
+        "id": "citazioni-conosci-te-stesso",
+        "representations": {
+          "minimal": "Know thyself",
+          "synthetic": "The Delphic maxim calls for self-knowledge.",
+          "extended": "The Delphic maxim calls for self-knowledge. The question about the world turns momentarily toward the person asking it and their limits."
+        }
+      }
+    },
+    {
+      "caso": "market-crate-return",
+      "replica": 4,
+      "famiglia": "tecnologie",
+      "stimolo": {
+        "id": "tecnica-01",
+        "representations": {
+          "minimal": "Ratchet mechanism",
+          "synthetic": "A pawl lets a toothed wheel advance in one direction and blocks its return.",
+          "extended": "A pawl lets a toothed wheel advance in one direction and blocks its return. In one direction the pawl slides over the teeth, and in the other it meets their steep side."
+        }
+      },
+      "alternativa": {
+        "id": "tecnologie-regolatore-centrifugo",
+        "representations": {
+          "minimal": "Centrifugal governor",
+          "synthetic": "Rotational speed moves masses linked to a control.",
+          "extended": "Rotational speed moves masses linked to a control. As speed rises, the masses move outwards and their displacement reduces the engine's supply."
+        }
+      }
+    },
+    {
+      "caso": "waiting-room-messages",
+      "replica": 1,
+      "famiglia": "arte",
+      "stimolo": {
+        "id": "arte-collage",
+        "representations": {
+          "minimal": "Collage",
+          "synthetic": "Fragments from different materials form a new surface.",
+          "extended": "Fragments from different materials form a new surface. A seam can remain visible and preserve a clue to where each piece came from."
+        }
+      },
+      "alternativa": {
+        "id": "arte-punto-di-fuga",
+        "representations": {
+          "minimal": "Vanishing point",
+          "synthetic": "Parallel lines in space can converge in a representation.",
+          "extended": "Parallel lines in space can converge in a representation. The different directions in the drawing suggest the position from which the scene is seen."
+        }
+      }
+    },
+    {
+      "caso": "waiting-room-messages",
+      "replica": 2,
+      "famiglia": "pattern_naturali",
+      "stimolo": {
+        "id": "pattern-naturali-metamorfosi",
+        "representations": {
+          "minimal": "Metamorphosis",
+          "synthetic": "The same organism takes on different forms during its development.",
+          "extended": "The same organism takes on different forms during its development. After the transformation, ways of moving and finding resources can change too."
+        }
+      },
+      "alternativa": {
+        "id": "pattern-naturali-simbiosi-mutualistica",
+        "representations": {
+          "minimal": "Mutualism",
+          "synthetic": "Two species can benefit from the same interaction.",
+          "extended": "Two species can benefit from the same interaction. The exchange can involve different goods, such as food on one side and pollen transport on the other."
+        }
+      }
+    },
+    {
+      "caso": "waiting-room-messages",
+      "replica": 3,
+      "famiglia": "narrazioni",
+      "stimolo": {
+        "id": "narrazioni-la-fermata-spostata",
+        "representations": {
+          "minimal": "The relocated stop",
+          "synthetic": "A bus stop is moved around the corner overnight.",
+          "extended": "A bus stop is moved around the corner overnight. In the morning the group waits in its usual place while only one person sees the bus arrive."
+        }
+      },
+      "alternativa": {
+        "id": "narrazioni-la-lettera-in-ritardo",
+        "representations": {
+          "minimal": "The late letter",
+          "synthetic": "A letter arrives the day after its recipient has moved away.",
+          "extended": "A letter arrives the day after its recipient has moved away. The new occupant recognises the postmark from their home town, but not the name on the back."
+        }
+      }
+    },
+    {
+      "caso": "waiting-room-messages",
+      "replica": 4,
+      "famiglia": "musica",
+      "stimolo": {
+        "id": "musica-poliritmia",
+        "representations": {
+          "minimal": "Polyrhythm",
+          "synthetic": "Different rhythmic patterns can coexist over the same span.",
+          "extended": "Different rhythmic patterns can coexist over the same span. Two and three beats coincide at the start of the cycle and separate within it."
+        }
+      },
+      "alternativa": {
+        "id": "musica-improvvisazione",
+        "representations": {
+          "minimal": "Improvisation",
+          "synthetic": "A part is invented during performance.",
+          "extended": "A part is invented during performance. A shared form remains intelligible while musicians respond to unwritten events."
+        }
+      }
+    },
+    {
+      "caso": "spare-fabric",
+      "replica": 1,
+      "famiglia": "paradossi",
+      "stimolo": {
+        "id": "paradossi-paradosso-dei-gemelli",
+        "representations": {
+          "minimal": "Twin paradox",
+          "synthetic": "Two reunited travellers can have experienced different amounts of proper time.",
+          "extended": "Two reunited travellers can have experienced different amounts of proper time. In the relativistic case, one twin follows an outward-and-return trajectory different from the other's."
+        }
+      },
+      "alternativa": {
+        "id": "paradossi-nave-di-teseo",
+        "representations": {
+          "minimal": "Ship of Theseus",
+          "synthetic": "Replacing all parts gradually raises a problem of identity.",
+          "extended": "Replacing all parts gradually raises a problem of identity. Continuity of the ship in service and the possible reassembly of its original parts point to different criteria."
+        }
+      }
+    },
+    {
+      "caso": "spare-fabric",
+      "replica": 2,
+      "famiglia": "personalita",
+      "stimolo": {
+        "id": "personalita-leonardo-da-vinci",
+        "representations": {
+          "minimal": "Leonardo da Vinci",
+          "synthetic": "Leonardo set observations beside annotated drawings.",
+          "extended": "Leonardo set observations beside annotated drawings. A whirlpool and a curl of hair can share the same notebook page."
+        }
+      },
+      "alternativa": {
+        "id": "personalita-maria-sibylla-merian",
+        "representations": {
+          "minimal": "Maria Sibylla Merian",
+          "synthetic": "Merian illustrated insect life stages alongside host plants.",
+          "extended": "Merian illustrated insect life stages alongside host plants. On a plate, the reader can follow the adult, the larva, and the leaves it depends on."
+        }
+      }
+    },
+    {
+      "caso": "spare-fabric",
+      "replica": 3,
+      "famiglia": "culture",
+      "stimolo": {
+        "id": "culture-rituale-di-commiato",
+        "representations": {
+          "minimal": "Farewell ritual",
+          "synthetic": "A repeated farewell marks the moment a gathering disbands.",
+          "extended": "A repeated farewell marks the moment a gathering disbands. The final gesture allows different people to leave the same role at the same time."
+        }
+      },
+      "alternativa": {
+        "id": "culture-oggetto-di-famiglia",
+        "representations": {
+          "minimal": "Family keepsake",
+          "synthetic": "An object can pass from hand to hand carrying a shared story.",
+          "extended": "An object can pass from hand to hand carrying a shared story. The object's value changes once its previous custodians and their stories are known."
+        }
+      }
+    },
+    {
+      "caso": "spare-fabric",
+      "replica": 4,
+      "famiglia": "fenomeni_fisici",
+      "stimolo": {
+        "id": "fenomeni-fisici-inerzia",
+        "representations": {
+          "minimal": "Inertia",
+          "synthetic": "An object maintains its motion when the net force is zero.",
+          "extended": "An object maintains its motion when the net force is zero. When a bus brakes, an object on the floor tends to continue moving until friction slows it."
+        }
+      },
+      "alternativa": {
+        "id": "fenomeni-fisici-raffreddamento-evaporativo",
+        "representations": {
+          "minimal": "Evaporative cooling",
+          "synthetic": "Evaporation can remove thermal energy from the surface where it occurs.",
+          "extended": "Evaporation can remove thermal energy from the surface where it occurs. A damp cloth exposed to air may feel colder as it loses water."
+        }
+      }
+    },
+    {
+      "caso": "train-platform",
+      "replica": 1,
+      "famiglia": "forme_mentis",
+      "stimolo": {
+        "id": "forme-mentis-astrazione-progressiva",
+        "representations": {
+          "minimal": "Progressive abstraction",
+          "synthetic": "Several cases are rewritten with fewer details until a shared structure appears.",
+          "extended": "Several cases are rewritten with fewer details until a shared structure appears. Each removed detail makes the model more general and leaves less information for distinguishing exceptions."
+        }
+      },
+      "alternativa": {
+        "id": "forme-mentis-cambio-di-scala",
+        "representations": {
+          "minimal": "Change of scale",
+          "synthetic": "What becomes visible depends on the size of the unit of observation.",
+          "extended": "What becomes visible depends on the size of the unit of observation. From afar, recurring routes become visible that disappear when one follows a single step at a time."
+        }
+      }
+    },
+    {
+      "caso": "train-platform",
+      "replica": 2,
+      "famiglia": "discipline",
+      "stimolo": {
+        "id": "discipline-ergonomia",
+        "representations": {
+          "minimal": "Ergonomics",
+          "synthetic": "Ergonomics studies the relationship between people, tasks, and tools.",
+          "extended": "Ergonomics studies the relationship between people, tasks, and tools. Changing the height of a work surface can alter a sequence of movements without changing the task."
+        }
+      },
+      "alternativa": {
+        "id": "discipline-semiotica",
+        "representations": {
+          "minimal": "Semiotics",
+          "synthetic": "Semiotics studies how a sign points to something for its interpreter.",
+          "extended": "Semiotics studies how a sign points to something for its interpreter. An arrow can indicate direction, causality, or sequence depending on the system in which it appears."
+        }
+      }
+    },
+    {
+      "caso": "train-platform",
+      "replica": 3,
+      "famiglia": "questioni_aperte",
+      "stimolo": {
+        "id": "questioni-aperte-congettura-di-collatz",
+        "representations": {
+          "minimal": "Collatz conjecture",
+          "synthetic": "A simple procedure on positive integers appears always to reach one.",
+          "extended": "A simple procedure on positive integers appears always to reach one. The sequence alternates division by two with transformations of odd numbers, sometimes rising far before descending."
+        }
+      },
+      "alternativa": {
+        "id": "questioni-aperte-ipotesi-di-riemann",
+        "representations": {
+          "minimal": "Riemann hypothesis",
+          "synthetic": "The location of certain zeros of a function remains an open question.",
+          "extended": "The location of certain zeros of a function remains an open question. Their arrangement is related to how prime numbers are distributed among the integers."
+        }
+      }
+    },
+    {
+      "caso": "train-platform",
+      "replica": 4,
+      "famiglia": "quotidianita",
+      "stimolo": {
+        "id": "quotidianita-una-tazza-sbeccata",
+        "representations": {
+          "minimal": "A chipped cup",
+          "synthetic": "A cup is recognisable by a small chip in its rim.",
+          "extended": "A cup is recognisable by a small chip in its rim. Anyone who uses it turns the handle to the same side before drinking."
+        }
+      },
+      "alternativa": {
+        "id": "quotidiano-02",
+        "representations": {
+          "minimal": "A drawer of keys",
+          "synthetic": "Keys to different rooms remain in a drawer.",
+          "extended": "Keys to different rooms remain in a drawer. The most worn label sits on the key with the shiniest handle."
+        }
+      }
+    },
+    {
+      "caso": "seed-swap",
+      "replica": 1,
+      "famiglia": "strutture_matematiche",
+      "stimolo": {
+        "id": "strutture-matematiche-ricorsione",
+        "representations": {
+          "minimal": "Recursion",
+          "synthetic": "A construction uses smaller versions of the same construction.",
+          "extended": "A construction uses smaller versions of the same construction. The chain stops when it reaches a base case that can be solved directly."
+        }
+      },
+      "alternativa": {
+        "id": "strutture-matematiche-ordine-parziale",
+        "representations": {
+          "minimal": "Partial order",
+          "synthetic": "Some elements can be ordered relative to each other while others remain incomparable.",
+          "extended": "Some elements can be ordered relative to each other while others remain incomparable. Among tasks with prerequisites, two independent tasks can happen in either order."
+        }
+      }
+    },
+    {
+      "caso": "seed-swap",
+      "replica": 2,
+      "famiglia": "eventi_storici",
+      "stimolo": {
+        "id": "eventi-storici-il-primo-messaggio-arpanet",
+        "representations": {
+          "minimal": "The first ARPANET message",
+          "synthetic": "The first attempt to send LOGIN over the network transmitted only LO before interruption.",
+          "extended": "The first attempt to send LOGIN over the network transmitted only LO before interruption. The received fragment documented both the connection and its limit in that test."
+        }
+      },
+      "alternativa": {
+        "id": "eventi-storici-la-mappa-di-john-snow",
+        "representations": {
+          "minimal": "John Snow's map",
+          "synthetic": "A map of cholera cases highlighted a cluster near a water pump.",
+          "extended": "A map of cholera cases highlighted a cluster near a water pump. The positions of addresses were read alongside patterns of water use."
+        }
+      }
+    },
+    {
+      "caso": "seed-swap",
+      "replica": 3,
+      "famiglia": "culture",
+      "stimolo": {
+        "id": "culture-ospitalita-rituale",
+        "representations": {
+          "minimal": "Ritual hospitality",
+          "synthetic": "An established gesture marks the move from stranger to guest.",
+          "extended": "An established gesture marks the move from stranger to guest. In some settings, an offered drink precedes conversation and sets its tempo."
+        }
+      },
+      "alternativa": {
+        "id": "culture-tessitura-di-gruppo",
+        "representations": {
+          "minimal": "Communal weaving",
+          "synthetic": "Communal weaving can distribute gestures and roles across a workspace.",
+          "extended": "Communal weaving can distribute gestures and roles across a workspace. People learn the rhythm by watching each other and make pieces that need to fit."
+        }
+      }
+    },
+    {
+      "caso": "seed-swap",
+      "replica": 4,
+      "famiglia": "arte",
+      "stimolo": {
+        "id": "arte-punto-di-fuga",
+        "representations": {
+          "minimal": "Vanishing point",
+          "synthetic": "Parallel lines in space can converge in a representation.",
+          "extended": "Parallel lines in space can converge in a representation. The different directions in the drawing suggest the position from which the scene is seen."
+        }
+      },
+      "alternativa": {
+        "id": "arte-chiaroscuro",
+        "representations": {
+          "minimal": "Chiaroscuro",
+          "synthetic": "Light and dark areas can suggest volume.",
+          "extended": "Light and dark areas can suggest volume. A flat surface gains depth when shadows are arranged according to a consistent light."
+        }
+      }
+    },
+    {
+      "caso": "theatre-quiet-arrival",
+      "replica": 1,
+      "famiglia": "personalita",
+      "stimolo": {
+        "id": "personalita-mary-anning",
+        "representations": {
+          "minimal": "Mary Anning",
+          "synthetic": "Mary Anning searched for fossils in cliffs on the English coast.",
+          "extended": "Mary Anning searched for fossils in cliffs on the English coast. A specimen removed from rock may join pieces that had surfaced separately on the same wall."
+        }
+      },
+      "alternativa": {
+        "id": "personalita-michael-faraday",
+        "representations": {
+          "minimal": "Michael Faraday",
+          "synthetic": "Faraday represented invisible fields with lines of force.",
+          "extended": "Faraday represented invisible fields with lines of force. Iron filings make a spatial arrangement visible that the magnet alone does not show."
+        }
+      }
+    },
+    {
+      "caso": "theatre-quiet-arrival",
+      "replica": 2,
+      "famiglia": "paradossi",
+      "stimolo": {
+        "id": "paradossi-il-barbiere",
+        "representations": {
+          "minimal": "The barber paradox",
+          "synthetic": "A barber shaves everyone and only those who do not shave themselves.",
+          "extended": "A barber shaves everyone and only those who do not shave themselves. Applying that rule to the barber yields a contradiction whichever answer is chosen."
+        }
+      },
+      "alternativa": {
+        "id": "paradossi-nave-di-teseo",
+        "representations": {
+          "minimal": "Ship of Theseus",
+          "synthetic": "Replacing all parts gradually raises a problem of identity.",
+          "extended": "Replacing all parts gradually raises a problem of identity. Continuity of the ship in service and the possible reassembly of its original parts point to different criteria."
+        }
+      }
+    },
+    {
+      "caso": "theatre-quiet-arrival",
+      "replica": 3,
+      "famiglia": "tecnologie",
+      "stimolo": {
+        "id": "tecnologie-serratura-a-combinazione",
+        "representations": {
+          "minimal": "Combination lock",
+          "synthetic": "A precise configuration aligns parts that would otherwise prevent opening.",
+          "extended": "A precise configuration aligns parts that would otherwise prevent opening. Most discs may be correctly positioned while a single misaligned disc holds the lock."
+        }
+      },
+      "alternativa": {
+        "id": "tecnologie-valvola-di-sovrapressione",
+        "representations": {
+          "minimal": "Pressure relief valve",
+          "synthetic": "A valve opens when pressure exceeds a threshold.",
+          "extended": "A valve opens when pressure exceeds a threshold. Released fluid lowers the pressure and lets the valve close again when equilibrium returns."
+        }
+      }
+    },
+    {
+      "caso": "theatre-quiet-arrival",
+      "replica": 4,
+      "famiglia": "anomalie",
+      "stimolo": {
+        "id": "anomalie-superconduttivita",
+        "representations": {
+          "minimal": "Superconductivity",
+          "synthetic": "Certain materials lose electrical resistance below a critical temperature.",
+          "extended": "Certain materials lose electrical resistance below a critical temperature. Resistance can drop sharply over a narrow temperature range."
+        }
+      },
+      "alternativa": {
+        "id": "anomalie-sovraraffreddamento",
+        "representations": {
+          "minimal": "Supercooling",
+          "synthetic": "A liquid can remain liquid below its freezing point.",
+          "extended": "A liquid can remain liquid below its freezing point. Crystallisation can start when a suitable nucleus appears."
+        }
+      }
+    },
+    {
+      "caso": "reuse-fair",
+      "replica": 1,
+      "famiglia": "citazioni",
+      "stimolo": {
+        "id": "citazioni-tra-due-fuochi",
+        "representations": {
+          "minimal": "Between two fires",
+          "synthetic": "The traditional expression describes a position exposed to two threats.",
+          "extended": "The traditional expression describes a position exposed to two threats. Moving away from one side can bring you closer to the other, even when both directions seem open."
+        }
+      },
+      "alternativa": {
+        "id": "citazioni-la-goccia-scava-la-pietra",
+        "representations": {
+          "minimal": "The drop hollows the stone",
+          "synthetic": "The proverb pairs a drop's weakness with the duration of its effect.",
+          "extended": "The proverb pairs a drop's weakness with the duration of its effect. A hard surface retains a shallow hollow made by many impacts of the same kind."
+        }
+      }
+    },
+    {
+      "caso": "reuse-fair",
+      "replica": 2,
+      "famiglia": "forme_mentis",
+      "stimolo": {
+        "id": "forme-mentis-ragionamento-per-analogia",
+        "representations": {
+          "minimal": "Analogical reasoning",
+          "synthetic": "A familiar relationship is compared with a relationship in another domain.",
+          "extended": "A familiar relationship is compared with a relationship in another domain. The comparison can preserve roles among elements even when the material elements change."
+        }
+      },
+      "alternativa": {
+        "id": "forme-mentis-cambio-di-scala",
+        "representations": {
+          "minimal": "Change of scale",
+          "synthetic": "What becomes visible depends on the size of the unit of observation.",
+          "extended": "What becomes visible depends on the size of the unit of observation. From afar, recurring routes become visible that disappear when one follows a single step at a time."
+        }
+      }
+    },
+    {
+      "caso": "reuse-fair",
+      "replica": 3,
+      "famiglia": "strutture_matematiche",
+      "stimolo": {
+        "id": "strutture-matematiche-grafo-bipartito",
+        "representations": {
+          "minimal": "Bipartite graph",
+          "synthetic": "Edges connect nodes from two distinct groups.",
+          "extended": "Edges connect nodes from two distinct groups. A network of people and projects can be studied through participation without directly connecting two people."
+        }
+      },
+      "alternativa": {
+        "id": "strutture-matematiche-buco-topologico",
+        "representations": {
+          "minimal": "Topological hole",
+          "synthetic": "Continuous deformation preserves certain kinds of connectivity and holes.",
+          "extended": "Continuous deformation preserves certain kinds of connectivity and holes. A rubber ring can change shape without losing its hole as long as the rubber is not cut."
+        }
+      }
+    },
+    {
+      "caso": "reuse-fair",
+      "replica": 4,
+      "famiglia": "musica",
+      "stimolo": {
+        "id": "musica-cadenza-evitata",
+        "representations": {
+          "minimal": "Deceptive cadence",
+          "synthetic": "A progression prepares a conclusion and leads to a different chord.",
+          "extended": "A progression prepares a conclusion and leads to a different chord. The expectation of closure remains audible even when the arrival changes what follows."
+        }
+      },
+      "alternativa": {
+        "id": "musica-improvvisazione",
+        "representations": {
+          "minimal": "Improvisation",
+          "synthetic": "A part is invented during performance.",
+          "extended": "A part is invented during performance. A shared form remains intelligible while musicians respond to unwritten events."
+        }
+      }
+    },
+    {
+      "caso": "sound-booth",
+      "replica": 1,
+      "famiglia": "eventi_storici",
+      "stimolo": {
+        "id": "eventi-storici-apertura-del-canale-di-suez",
+        "representations": {
+          "minimal": "Opening of the Suez Canal",
+          "synthetic": "The canal linked two seas through a new navigable route.",
+          "extended": "The canal linked two seas through a new navigable route. A local cut redrew distances and stops on much longer journeys."
+        }
+      },
+      "alternativa": {
+        "id": "eventi-storici-meteorologia-via-telegrafo",
+        "representations": {
+          "minimal": "Weather by telegraph",
+          "synthetic": "Telegraphy sped up the gathering of weather observations from distant places.",
+          "extended": "Telegraphy sped up the gathering of weather observations from distant places. Several stations turned local measurements into a simultaneous regional picture."
+        }
+      }
+    },
+    {
+      "caso": "sound-booth",
+      "replica": 2,
+      "famiglia": "fenomeni_fisici",
+      "stimolo": {
+        "id": "fisica-01",
+        "representations": {
+          "minimal": "Hysteresis",
+          "synthetic": "A system's state can depend on the path taken to reach it.",
+          "extended": "A system's state can depend on the path taken to reach it. In a magnetic material, two field histories can leave different magnetisations at the same field value."
+        }
+      },
+      "alternativa": {
+        "id": "fenomeni-fisici-rifrazione",
+        "representations": {
+          "minimal": "Refraction",
+          "synthetic": "A wave can change direction as it crosses the boundary between different media.",
+          "extended": "A wave can change direction as it crosses the boundary between different media. A partly immersed pencil looks bent at the point where it crosses the surface."
+        }
+      }
+    },
+    {
+      "caso": "sound-booth",
+      "replica": 3,
+      "famiglia": "discipline",
+      "stimolo": {
+        "id": "discipline-archeologia",
+        "representations": {
+          "minimal": "Archaeology",
+          "synthetic": "Archaeology reconstructs past activities from material traces.",
+          "extended": "Archaeology reconstructs past activities from material traces. The relative position of two objects can be as informative as their individual shapes."
+        }
+      },
+      "alternativa": {
+        "id": "discipline-idrologia",
+        "representations": {
+          "minimal": "Hydrology",
+          "synthetic": "Hydrology studies the movement and distribution of water.",
+          "extended": "Hydrology studies the movement and distribution of water. After rain, some water runs over the surface, some enters soil, and some collects."
+        }
+      }
+    },
+    {
+      "caso": "sound-booth",
+      "replica": 4,
+      "famiglia": "questioni_aperte",
+      "stimolo": {
+        "id": "questioni-aperte-origine-della-vita",
+        "representations": {
+          "minimal": "Origin of life",
+          "synthetic": "The transition from prebiotic chemistry to living systems remains under investigation.",
+          "extended": "The transition from prebiotic chemistry to living systems remains under investigation. Different hypotheses assign different initial roles to replication, compartments, and energy exchange."
+        }
+      },
+      "alternativa": {
+        "id": "questioni-aperte-interpretazione-della-probabilita",
+        "representations": {
+          "minimal": "What probability means",
+          "synthetic": "Different interpretations give different accounts of what a probability represents.",
+          "extended": "Different interpretations give different accounts of what a probability represents. The same expression may refer to long-run frequencies or a rational degree of belief."
+        }
+      }
+    },
+    {
+      "caso": "street-tree-watering",
+      "replica": 1,
+      "famiglia": "narrazioni",
+      "stimolo": {
+        "id": "narrazioni-il-secondo-biglietto",
+        "representations": {
+          "minimal": "The second ticket",
+          "synthetic": "At the box office someone collects two seats and one remains empty.",
+          "extended": "At the box office someone collects two seats and one remains empty. Halfway through the performance someone arrives with the same row printed on their ticket, but for tomorrow."
+        }
+      },
+      "alternativa": {
+        "id": "narrazioni-la-stanza-che-si-accorcia",
+        "representations": {
+          "minimal": "The shrinking room",
+          "synthetic": "Each morning a room is one centimetre shorter.",
+          "extended": "Each morning a room is one centimetre shorter. The first evidence is the rug, which touches the wall one day and buckles the next."
+        }
+      }
+    },
+    {
+      "caso": "street-tree-watering",
+      "replica": 2,
+      "famiglia": "quotidianita",
+      "stimolo": {
+        "id": "quotidianita-due-orologi",
+        "representations": {
+          "minimal": "Two clocks",
+          "synthetic": "Two clocks in the same corridor show slightly different times.",
+          "extended": "Two clocks in the same corridor show slightly different times. People passing in a hurry end up consulting the one nearest the door."
+        }
+      },
+      "alternativa": {
+        "id": "quotidianita-il-filo-della-cucitura",
+        "representations": {
+          "minimal": "The thread in a seam",
+          "synthetic": "A loosening seam announces itself through one thread longer than the others.",
+          "extended": "A loosening seam announces itself through one thread longer than the others. A slight pull can tighten the nearest fold and leave the next one open."
+        }
+      }
+    },
+    {
+      "caso": "street-tree-watering",
+      "replica": 3,
+      "famiglia": "pattern_naturali",
+      "stimolo": {
+        "id": "natura-03",
+        "representations": {
+          "minimal": "Ecological succession",
+          "synthetic": "After a disturbance, the composition of a community changes over time.",
+          "extended": "After a disturbance, the composition of a community changes over time. Early arrivals can alter the conditions for those that might arrive later."
+        }
+      },
+      "alternativa": {
+        "id": "pattern-naturali-convergenza-evolutiva",
+        "representations": {
+          "minimal": "Convergent evolution",
+          "synthetic": "Separate evolutionary lineages can develop similar traits.",
+          "extended": "Separate evolutionary lineages can develop similar traits. A similar property can arise when analogous environmental problems occur in different places."
+        }
+      }
+    },
+    {
+      "caso": "street-tree-watering",
+      "replica": 4,
+      "famiglia": "linguaggio",
+      "stimolo": {
+        "id": "linguaggio-anfibologia",
+        "representations": {
+          "minimal": "Syntactic ambiguity",
+          "synthetic": "A single sentence may permit more than one grammatical structure.",
+          "extended": "A single sentence may permit more than one grammatical structure. With binoculars can describe the observer's instrument or the object carried by the person being observed."
+        }
+      },
+      "alternativa": {
+        "id": "linguaggio-falso-amico",
+        "representations": {
+          "minimal": "False friend",
+          "synthetic": "Similar-looking words in different languages may carry different meanings.",
+          "extended": "Similar-looking words in different languages may carry different meanings. Visual similarity makes translation feel automatic exactly where context needs checking."
+        }
+      }
+    },
+    {
+      "caso": "clinic-translation-queue",
+      "replica": 1,
+      "famiglia": "questioni_aperte",
+      "stimolo": {
+        "id": "questioni-aperte-ipotesi-di-riemann",
+        "representations": {
+          "minimal": "Riemann hypothesis",
+          "synthetic": "The location of certain zeros of a function remains an open question.",
+          "extended": "The location of certain zeros of a function remains an open question. Their arrangement is related to how prime numbers are distributed among the integers."
+        }
+      },
+      "alternativa": {
+        "id": "questioni-aperte-congettura-di-collatz",
+        "representations": {
+          "minimal": "Collatz conjecture",
+          "synthetic": "A simple procedure on positive integers appears always to reach one.",
+          "extended": "A simple procedure on positive integers appears always to reach one. The sequence alternates division by two with transformations of odd numbers, sometimes rising far before descending."
+        }
+      }
+    },
+    {
+      "caso": "clinic-translation-queue",
+      "replica": 2,
+      "famiglia": "quotidianita",
+      "stimolo": {
+        "id": "quotidiano-02",
+        "representations": {
+          "minimal": "A drawer of keys",
+          "synthetic": "Keys to different rooms remain in a drawer.",
+          "extended": "Keys to different rooms remain in a drawer. The most worn label sits on the key with the shiniest handle."
+        }
+      },
+      "alternativa": {
+        "id": "quotidiano-03",
+        "representations": {
+          "minimal": "A folded ticket",
+          "synthetic": "A train ticket marks a page in a borrowed book.",
+          "extended": "A train ticket marks a page in a borrowed book. On the back of the fold, only a station and departure time remain legible."
+        }
+      }
+    },
+    {
+      "caso": "clinic-translation-queue",
+      "replica": 3,
+      "famiglia": "anomalie",
+      "stimolo": {
+        "id": "anomalie-figure-di-chladni",
+        "representations": {
+          "minimal": "Chladni figures",
+          "synthetic": "Grains on a vibrating plate collect along lines with little motion.",
+          "extended": "Grains on a vibrating plate collect along lines with little motion. Changing the vibration mode changes the figure traced by the accumulations."
+        }
+      },
+      "alternativa": {
+        "id": "anomalie-acqua-a-quattro-gradi",
+        "representations": {
+          "minimal": "Water at four degrees",
+          "synthetic": "Pure water reaches maximum density near four degrees Celsius at ordinary pressure.",
+          "extended": "Pure water reaches maximum density near four degrees Celsius at ordinary pressure. On cooling further, it becomes less dense before freezing."
+        }
+      }
+    },
+    {
+      "caso": "clinic-translation-queue",
+      "replica": 4,
+      "famiglia": "citazioni",
+      "stimolo": {
+        "id": "citazioni-conosci-te-stesso",
+        "representations": {
+          "minimal": "Know thyself",
+          "synthetic": "The Delphic maxim calls for self-knowledge.",
+          "extended": "The Delphic maxim calls for self-knowledge. The question about the world turns momentarily toward the person asking it and their limits."
+        }
+      },
+      "alternativa": {
+        "id": "citazioni-tra-due-fuochi",
+        "representations": {
+          "minimal": "Between two fires",
+          "synthetic": "The traditional expression describes a position exposed to two threats.",
+          "extended": "The traditional expression describes a position exposed to two threats. Moving away from one side can bring you closer to the other, even when both directions seem open."
+        }
+      }
+    },
+    {
+      "caso": "community-projection",
+      "replica": 1,
+      "famiglia": "fenomeni_fisici",
+      "stimolo": {
+        "id": "fenomeni-fisici-raffreddamento-evaporativo",
+        "representations": {
+          "minimal": "Evaporative cooling",
+          "synthetic": "Evaporation can remove thermal energy from the surface where it occurs.",
+          "extended": "Evaporation can remove thermal energy from the surface where it occurs. A damp cloth exposed to air may feel colder as it loses water."
+        }
+      },
+      "alternativa": {
+        "id": "fenomeni-fisici-inerzia",
+        "representations": {
+          "minimal": "Inertia",
+          "synthetic": "An object maintains its motion when the net force is zero.",
+          "extended": "An object maintains its motion when the net force is zero. When a bus brakes, an object on the floor tends to continue moving until friction slows it."
+        }
+      }
+    },
+    {
+      "caso": "community-projection",
+      "replica": 2,
+      "famiglia": "strutture_matematiche",
+      "stimolo": {
+        "id": "strutture-matematiche-simmetria",
+        "representations": {
+          "minimal": "Symmetry",
+          "synthetic": "A transformation can leave a configuration indistinguishable from its starting form.",
+          "extended": "A transformation can leave a configuration indistinguishable from its starting form. A quarter turn superimposes a square on itself."
+        }
+      },
+      "alternativa": {
+        "id": "matematica-01",
+        "representations": {
+          "minimal": "Invariant",
+          "synthetic": "A property remains constant through a transformation.",
+          "extended": "A property remains constant through a transformation. Rotating a rigid figure changes its orientation and leaves internal distances unchanged."
+        }
+      }
+    },
+    {
+      "caso": "community-projection",
+      "replica": 3,
+      "famiglia": "forme_mentis",
+      "stimolo": {
+        "id": "forme-mentis-prospettiva-dell-osservatore",
+        "representations": {
+          "minimal": "Observer perspective",
+          "synthetic": "The same scene changes with the observer's position.",
+          "extended": "The same scene changes with the observer's position. Two observers may describe motion differently while referring to the same object."
+        }
+      },
+      "alternativa": {
+        "id": "forme-mentis-pensiero-sistemico",
+        "representations": {
+          "minimal": "Systems thinking",
+          "synthetic": "The behaviour of a whole also depends on the relationships among its parts.",
+          "extended": "The behaviour of a whole also depends on the relationships among its parts. A local decision can change what other parts observe and therefore what they do next."
+        }
+      }
+    },
+    {
+      "caso": "community-projection",
+      "replica": 4,
+      "famiglia": "paradossi",
+      "stimolo": {
+        "id": "paradossi-paradosso-di-braess",
+        "representations": {
+          "minimal": "Braess's paradox",
+          "synthetic": "Adding a link can increase travel times in a network.",
+          "extended": "Adding a link can increase travel times in a network. Individual route choices can move traffic towards an equilibrium that is slower for everyone."
+        }
+      },
+      "alternativa": {
+        "id": "paradossi-paradosso-del-sorite",
+        "representations": {
+          "minimal": "Sorites paradox",
+          "synthetic": "Repeated small changes strain vague categories.",
+          "extended": "Repeated small changes strain vague categories. Removing one grain appears harmless for the word heap, yet repeating it removes what the word refers to."
+        }
+      }
+    },
+    {
+      "caso": "accessible-floor-plan",
+      "replica": 1,
+      "famiglia": "narrazioni",
+      "stimolo": {
+        "id": "narrazioni-l-ultimo-posto-in-fila",
+        "representations": {
+          "minimal": "The last place in line",
+          "synthetic": "Someone holds a place for a person who may not come.",
+          "extended": "Someone holds a place for a person who may not come. The line begins to move after that absence has already changed everyone's position."
+        }
+      },
+      "alternativa": {
+        "id": "narrazioni-il-seme-nel-cappotto",
+        "representations": {
+          "minimal": "The seed in the coat",
+          "synthetic": "Someone finds a seed in the pocket of a borrowed coat.",
+          "extended": "Someone finds a seed in the pocket of a borrowed coat. The lender remembers the journey; the finder recognises the tree."
+        }
+      }
+    },
+    {
+      "caso": "accessible-floor-plan",
+      "replica": 2,
+      "famiglia": "pattern_naturali",
+      "stimolo": {
+        "id": "pattern-naturali-simbiosi-mutualistica",
+        "representations": {
+          "minimal": "Mutualism",
+          "synthetic": "Two species can benefit from the same interaction.",
+          "extended": "Two species can benefit from the same interaction. The exchange can involve different goods, such as food on one side and pollen transport on the other."
+        }
+      },
+      "alternativa": {
+        "id": "pattern-naturali-banca-di-semi",
+        "representations": {
+          "minimal": "Seed bank in soil",
+          "synthetic": "Seeds from different years can accumulate in the same soil.",
+          "extended": "Seeds from different years can accumulate in the same soil. After disturbance, new plants can come from seeds deposited much earlier."
+        }
+      }
+    },
+    {
+      "caso": "accessible-floor-plan",
+      "replica": 3,
+      "famiglia": "arte",
+      "stimolo": {
+        "id": "arte-traccia-della-correzione",
+        "representations": {
+          "minimal": "Visible revision",
+          "synthetic": "An alteration can leave part of the previous decision visible.",
+          "extended": "An alteration can leave part of the previous decision visible. Beneath the new outline of an arm, a line reveals an abandoned pose."
+        }
+      },
+      "alternativa": {
+        "id": "arte-prospettiva-atmosferica",
+        "representations": {
+          "minimal": "Aerial perspective",
+          "synthetic": "Distant objects can appear lighter and less contrasted.",
+          "extended": "Distant objects can appear lighter and less contrasted. Successive bands of hills are distinguished by a gradual loss of contrast."
+        }
+      }
+    },
+    {
+      "caso": "accessible-floor-plan",
+      "replica": 4,
+      "famiglia": "eventi_storici",
+      "stimolo": {
+        "id": "eventi-storici-apollo-8-e-earthrise",
+        "representations": {
+          "minimal": "Apollo 8 and Earthrise",
+          "synthetic": "The Apollo 8 crew photographed Earth above the Moon's horizon.",
+          "extended": "The Apollo 8 crew photographed Earth above the Moon's horizon. The inhabited world became a small illuminated body seen from outside."
+        }
+      },
+      "alternativa": {
+        "id": "eventi-storici-il-metro-campione",
+        "representations": {
+          "minimal": "The metre prototype",
+          "synthetic": "A physical prototype long held a common reference for measuring length.",
+          "extended": "A physical prototype long held a common reference for measuring length. Copies had to be compared with the reference through a chain of measurements."
+        }
+      }
+    },
+    {
+      "caso": "neighbourhood-library",
+      "replica": 1,
+      "famiglia": "tecnologie",
+      "stimolo": {
+        "id": "tecnologie-regolatore-centrifugo",
+        "representations": {
+          "minimal": "Centrifugal governor",
+          "synthetic": "Rotational speed moves masses linked to a control.",
+          "extended": "Rotational speed moves masses linked to a control. As speed rises, the masses move outwards and their displacement reduces the engine's supply."
+        }
+      },
+      "alternativa": {
+        "id": "tecnologie-valvola-di-non-ritorno",
+        "representations": {
+          "minimal": "Check valve",
+          "synthetic": "A valve allows fluid through primarily in one direction.",
+          "extended": "A valve allows fluid through primarily in one direction. A shift in pressure can push a moving part against its seat and close the reverse passage."
+        }
+      }
+    },
+    {
+      "caso": "neighbourhood-library",
+      "replica": 2,
+      "famiglia": "discipline",
+      "stimolo": {
+        "id": "discipline-economia-comportamentale",
+        "representations": {
+          "minimal": "Behavioural economics",
+          "synthetic": "Behavioural economics studies how people make decisions in economic settings.",
+          "extended": "Behavioural economics studies how people make decisions in economic settings. Options with the same expected result can be perceived differently depending on how they are presented."
+        }
+      },
+      "alternativa": {
+        "id": "discipline-archeologia",
+        "representations": {
+          "minimal": "Archaeology",
+          "synthetic": "Archaeology reconstructs past activities from material traces.",
+          "extended": "Archaeology reconstructs past activities from material traces. The relative position of two objects can be as informative as their individual shapes."
+        }
+      }
+    },
+    {
+      "caso": "neighbourhood-library",
+      "replica": 3,
+      "famiglia": "culture",
+      "stimolo": {
+        "id": "culture-coro-della-comunita",
+        "representations": {
+          "minimal": "Community chorus",
+          "synthetic": "A group makes a shared response or refrain audible.",
+          "extended": "A group makes a shared response or refrain audible. Repetition lets someone who arrives later understand when to join."
+        }
+      },
+      "alternativa": {
+        "id": "culture-consuetudine-di-precedenza",
+        "representations": {
+          "minimal": "Custom of precedence",
+          "synthetic": "A community can allocate turns through shared customs of precedence.",
+          "extended": "A community can allocate turns through shared customs of precedence. The same empty seat can be available, reserved, or left free as a sign of respect."
+        }
+      }
+    },
+    {
+      "caso": "neighbourhood-library",
+      "replica": 4,
+      "famiglia": "personalita",
+      "stimolo": {
+        "id": "personalita-johannes-keplero",
+        "representations": {
+          "minimal": "Johannes Kepler",
+          "synthetic": "Kepler used observations of planetary positions to reconsider the shape of orbits.",
+          "extended": "Kepler used observations of planetary positions to reconsider the shape of orbits. In the new model the Sun occupies a focus of an ellipse and its distance from the planet varies around the orbit."
+        }
+      },
+      "alternativa": {
+        "id": "personalita-ada-lovelace",
+        "representations": {
+          "minimal": "Ada Lovelace",
+          "synthetic": "Ada Lovelace described operations that the Analytical Engine could carry out.",
+          "extended": "Ada Lovelace described operations that the Analytical Engine could carry out. In her notes, the machine manipulates numbers that can represent things other than numbers themselves."
+        }
+      }
+    },
+    {
+      "caso": "community-food-labels",
+      "replica": 1,
+      "famiglia": "musica",
+      "stimolo": {
+        "id": "musica-improvvisazione",
+        "representations": {
+          "minimal": "Improvisation",
+          "synthetic": "A part is invented during performance.",
+          "extended": "A part is invented during performance. A shared form remains intelligible while musicians respond to unwritten events."
+        }
+      },
+      "alternativa": {
+        "id": "arte-03",
+        "representations": {
+          "minimal": "Ostinato",
+          "synthetic": "A motif repeats while other elements change.",
+          "extended": "A motif repeats while other elements change. A constant bass remains recognisable under different harmonic sequences."
+        }
+      }
+    },
+    {
+      "caso": "community-food-labels",
+      "replica": 2,
+      "famiglia": "linguaggio",
+      "stimolo": {
+        "id": "linguaggio-implicatura",
+        "representations": {
+          "minimal": "Implicature",
+          "synthetic": "A sentence can communicate more than it states literally.",
+          "extended": "A sentence can communicate more than it states literally. Saying that some replied may suggest that others did not, depending on context."
+        }
+      },
+      "alternativa": {
+        "id": "linguaggio-falso-amico",
+        "representations": {
+          "minimal": "False friend",
+          "synthetic": "Similar-looking words in different languages may carry different meanings.",
+          "extended": "Similar-looking words in different languages may carry different meanings. Visual similarity makes translation feel automatic exactly where context needs checking."
+        }
+      }
+    },
+    {
+      "caso": "community-food-labels",
+      "replica": 3,
+      "famiglia": "musica",
+      "stimolo": {
+        "id": "musica-canone",
+        "representations": {
+          "minimal": "Canon",
+          "synthetic": "A voice takes up a melody already started by another voice.",
+          "extended": "A voice takes up a melody already started by another voice. The delay between entries creates changing overlaps within the same material."
+        }
+      },
+      "alternativa": {
+        "id": "musica-pedale-armonico",
+        "representations": {
+          "minimal": "Pedal point",
+          "synthetic": "A note stays fixed while the harmonies around it change.",
+          "extended": "A note stays fixed while the harmonies around it change. The same note can move from a stable relationship to a more tense one without changing pitch."
+        }
+      }
+    },
+    {
+      "caso": "community-food-labels",
+      "replica": 4,
+      "famiglia": "narrazioni",
+      "stimolo": {
+        "id": "narrazioni-la-parola-mancante",
+        "representations": {
+          "minimal": "The missing word",
+          "synthetic": "A guide hands out a legend with one word missing.",
+          "extended": "A guide hands out a legend with one word missing. Visitors guess different words, yet all stop in front of the same detail."
+        }
+      },
+      "alternativa": {
+        "id": "narrazioni-invito-senza-ora",
+        "representations": {
+          "minimal": "Invitation without a time",
+          "synthetic": "An invitation gives the place but leaves the time blank.",
+          "extended": "An invitation gives the place but leaves the time blank. Guests arrive at different times and find different meanings in the same arrangement."
+        }
+      }
+    },
+    {
+      "caso": "bike-checkout",
+      "replica": 1,
+      "famiglia": "pattern_naturali",
+      "stimolo": {
+        "id": "pattern-naturali-migrazione-stagionale",
+        "representations": {
+          "minimal": "Seasonal migration",
+          "synthetic": "A recurring movement follows conditions that change with the seasons.",
+          "extended": "A recurring movement follows conditions that change with the seasons. The route can connect places that are favourable at different times of year."
+        }
+      },
+      "alternativa": {
+        "id": "pattern-naturali-metamorfosi",
+        "representations": {
+          "minimal": "Metamorphosis",
+          "synthetic": "The same organism takes on different forms during its development.",
+          "extended": "The same organism takes on different forms during its development. After the transformation, ways of moving and finding resources can change too."
+        }
+      }
+    },
+    {
+      "caso": "bike-checkout",
+      "replica": 2,
+      "famiglia": "citazioni",
+      "stimolo": {
+        "id": "citazioni-festina-lente",
+        "representations": {
+          "minimal": "Make haste slowly",
+          "synthetic": "The old motto Make haste slowly pairs speed with care.",
+          "extended": "The old motto Make haste slowly pairs speed with care. Together the words describe the pace of an action and the care with which it proceeds."
+        }
+      },
+      "alternativa": {
+        "id": "citazioni-la-goccia-scava-la-pietra",
+        "representations": {
+          "minimal": "The drop hollows the stone",
+          "synthetic": "The proverb pairs a drop's weakness with the duration of its effect.",
+          "extended": "The proverb pairs a drop's weakness with the duration of its effect. A hard surface retains a shallow hollow made by many impacts of the same kind."
+        }
+      }
+    },
+    {
+      "caso": "bike-checkout",
+      "replica": 3,
+      "famiglia": "discipline",
+      "stimolo": {
+        "id": "discipline-antropologia",
+        "representations": {
+          "minimal": "Anthropology",
+          "synthetic": "Anthropology studies how practices and meanings take shape in human settings.",
+          "extended": "Anthropology studies how practices and meanings take shape in human settings. The same gesture may take on different roles depending on who performs it, where, and when."
+        }
+      },
+      "alternativa": {
+        "id": "discipline-semiotica",
+        "representations": {
+          "minimal": "Semiotics",
+          "synthetic": "Semiotics studies how a sign points to something for its interpreter.",
+          "extended": "Semiotics studies how a sign points to something for its interpreter. An arrow can indicate direction, causality, or sequence depending on the system in which it appears."
+        }
+      }
+    },
+    {
+      "caso": "bike-checkout",
+      "replica": 4,
+      "famiglia": "forme_mentis",
+      "stimolo": {
+        "id": "forme-mentis-pensiero-controfattuale",
+        "representations": {
+          "minimal": "Counterfactual thinking",
+          "synthetic": "The same event is imagined with one different prior condition.",
+          "extended": "The same event is imagined with one different prior condition. The answer depends on which details are held constant when the selected premise changes."
+        }
+      },
+      "alternativa": {
+        "id": "forme-mentis-ragionamento-per-analogia",
+        "representations": {
+          "minimal": "Analogical reasoning",
+          "synthetic": "A familiar relationship is compared with a relationship in another domain.",
+          "extended": "A familiar relationship is compared with a relationship in another domain. The comparison can preserve roles among elements even when the material elements change."
+        }
+      }
+    },
+    {
+      "caso": "co-op-lost-crates",
+      "replica": 1,
+      "famiglia": "strutture_matematiche",
+      "stimolo": {
+        "id": "strutture-matematiche-parita",
+        "representations": {
+          "minimal": "Parity",
+          "synthetic": "A number is even or odd according to its remainder when divided by two.",
+          "extended": "A number is even or odd according to its remainder when divided by two. When an operation always swaps two elements, the number of inversions can be considered modulo two."
+        }
+      },
+      "alternativa": {
+        "id": "matematica-03",
+        "representations": {
+          "minimal": "Bottleneck",
+          "synthetic": "A route's capacity can depend on a segment shared by many alternatives.",
+          "extended": "A route's capacity can depend on a segment shared by many alternatives. Adding side roads leaves maximum flow unchanged if they all lead to the same saturated bridge."
+        }
+      }
+    },
+    {
+      "caso": "co-op-lost-crates",
+      "replica": 2,
+      "famiglia": "eventi_storici",
+      "stimolo": {
+        "id": "eventi-storici-meteorologia-via-telegrafo",
+        "representations": {
+          "minimal": "Weather by telegraph",
+          "synthetic": "Telegraphy sped up the gathering of weather observations from distant places.",
+          "extended": "Telegraphy sped up the gathering of weather observations from distant places. Several stations turned local measurements into a simultaneous regional picture."
+        }
+      },
+      "alternativa": {
+        "id": "eventi-storici-il-pendolo-di-foucault",
+        "representations": {
+          "minimal": "Foucault's pendulum",
+          "synthetic": "The pendulum demonstrated Earth's rotation through its changing apparent plane of swing.",
+          "extended": "The pendulum demonstrated Earth's rotation through its changing apparent plane of swing. A slow movement became observable in a public space without looking at the sky."
+        }
+      }
+    },
+    {
+      "caso": "co-op-lost-crates",
+      "replica": 3,
+      "famiglia": "questioni_aperte",
+      "stimolo": {
+        "id": "questioni-aperte-interpretazione-della-probabilita",
+        "representations": {
+          "minimal": "What probability means",
+          "synthetic": "Different interpretations give different accounts of what a probability represents.",
+          "extended": "Different interpretations give different accounts of what a probability represents. The same expression may refer to long-run frequencies or a rational degree of belief."
+        }
+      },
+      "alternativa": {
+        "id": "questioni-aperte-congettura-di-collatz",
+        "representations": {
+          "minimal": "Collatz conjecture",
+          "synthetic": "A simple procedure on positive integers appears always to reach one.",
+          "extended": "A simple procedure on positive integers appears always to reach one. The sequence alternates division by two with transformations of odd numbers, sometimes rising far before descending."
+        }
+      }
+    },
+    {
+      "caso": "co-op-lost-crates",
+      "replica": 4,
+      "famiglia": "quotidianita",
+      "stimolo": {
+        "id": "quotidianita-il-posto-vicino-alla-porta",
+        "representations": {
+          "minimal": "The seat by the door",
+          "synthetic": "A chair beside the door changes occupants every few minutes.",
+          "extended": "A chair beside the door changes occupants every few minutes. People waiting to leave choose it even when most of the room is empty."
+        }
+      },
+      "alternativa": {
+        "id": "quotidiano-01",
+        "representations": {
+          "minimal": "A shared umbrella",
+          "synthetic": "Two people look for a common pace under one umbrella.",
+          "extended": "Two people look for a common pace under one umbrella. When a puddle interrupts the pavement, one slows and the other tilts the handle."
+        }
+      }
+    },
+    {
+      "caso": "classroom-material-delays",
+      "replica": 1,
+      "famiglia": "anomalie",
+      "stimolo": {
+        "id": "anomalie-espansione-cosmica-accelerata",
+        "representations": {
+          "minimal": "Accelerating cosmic expansion",
+          "synthetic": "Measurements of distant supernovae indicated accelerating cosmic expansion.",
+          "extended": "Measurements of distant supernovae indicated accelerating cosmic expansion. Observed brightness was compared with models that predicted different histories."
+        }
+      },
+      "alternativa": {
+        "id": "anomalie-urano-e-la-previsione-di-nettuno",
+        "representations": {
+          "minimal": "Uranus and the search for Neptune",
+          "synthetic": "Deviations in the orbit of Uranus prompted a search for an unseen planet.",
+          "extended": "Deviations in the orbit of Uranus prompted a search for an unseen planet. An object's position was sought through its effects on another."
+        }
+      }
+    },
+    {
+      "caso": "classroom-material-delays",
+      "replica": 2,
+      "famiglia": "culture",
+      "stimolo": {
+        "id": "culture-tessitura-di-gruppo",
+        "representations": {
+          "minimal": "Communal weaving",
+          "synthetic": "Communal weaving can distribute gestures and roles across a workspace.",
+          "extended": "Communal weaving can distribute gestures and roles across a workspace. People learn the rhythm by watching each other and make pieces that need to fit."
+        }
+      },
+      "alternativa": {
+        "id": "culture-passaggio-di-soglia",
+        "representations": {
+          "minimal": "Rite of passage",
+          "synthetic": "A rite separates two roles and marks an intermediate moment.",
+          "extended": "A rite separates two roles and marks an intermediate moment. Participants follow a sequence in which their former role is suspended before the new one begins."
+        }
+      }
+    },
+    {
+      "caso": "classroom-material-delays",
+      "replica": 3,
+      "famiglia": "fenomeni_fisici",
+      "stimolo": {
+        "id": "fenomeni-fisici-attrito-statico",
+        "representations": {
+          "minimal": "Static friction",
+          "synthetic": "A force can increase without producing motion until it exceeds a threshold.",
+          "extended": "A force can increase without producing motion until it exceeds a threshold. A crate stays still under increasing pushes and begins to slide once the grip limit is exceeded."
+        }
+      },
+      "alternativa": {
+        "id": "fisica-02",
+        "representations": {
+          "minimal": "Capillary action",
+          "synthetic": "A liquid can rise in a narrow passage whose walls it can wet.",
+          "extended": "A liquid can rise in a narrow passage whose walls it can wet. A thin corner can retain liquid even where the nearby surface looks dry."
+        }
+      }
+    },
+    {
+      "caso": "classroom-material-delays",
+      "replica": 4,
+      "famiglia": "tecnologie",
+      "stimolo": {
+        "id": "tecnologie-interblocco",
+        "representations": {
+          "minimal": "Interlock",
+          "synthetic": "An operation is prevented from starting while an incompatible condition exists.",
+          "extended": "An operation is prevented from starting while an incompatible condition exists. A machine may remain idle until closure of its guard has been confirmed."
+        }
+      },
+      "alternativa": {
+        "id": "tecnica-01",
+        "representations": {
+          "minimal": "Ratchet mechanism",
+          "synthetic": "A pawl lets a toothed wheel advance in one direction and blocks its return.",
+          "extended": "A pawl lets a toothed wheel advance in one direction and blocks its return. In one direction the pawl slides over the teeth, and in the other it meets their steep side."
+        }
+      }
+    },
+    {
+      "caso": "charity-no-shows",
+      "replica": 1,
+      "famiglia": "arte",
+      "stimolo": {
+        "id": "arte-chiaroscuro",
+        "representations": {
+          "minimal": "Chiaroscuro",
+          "synthetic": "Light and dark areas can suggest volume.",
+          "extended": "Light and dark areas can suggest volume. A flat surface gains depth when shadows are arranged according to a consistent light."
+        }
+      },
+      "alternativa": {
+        "id": "arte-montaggio",
+        "representations": {
+          "minimal": "Montage",
+          "synthetic": "Juxtaposing images changes the meaning acquired by each.",
+          "extended": "Juxtaposing images changes the meaning acquired by each. A neutral face may be read differently after a meal or after an empty room."
+        }
+      }
+    },
+    {
+      "caso": "charity-no-shows",
+      "replica": 2,
+      "famiglia": "personalita",
+      "stimolo": {
+        "id": "personalita-hokusai",
+        "representations": {
+          "minimal": "Hokusai",
+          "synthetic": "Hokusai depicted the same mountain from different viewpoints.",
+          "extended": "Hokusai depicted the same mountain from different viewpoints. Mount Fuji may dominate the composition or appear as a small shape among water, houses, and travellers."
+        }
+      },
+      "alternativa": {
+        "id": "personalita-mary-anning",
+        "representations": {
+          "minimal": "Mary Anning",
+          "synthetic": "Mary Anning searched for fossils in cliffs on the English coast.",
+          "extended": "Mary Anning searched for fossils in cliffs on the English coast. A specimen removed from rock may join pieces that had surfaced separately on the same wall."
+        }
+      }
+    },
+    {
+      "caso": "charity-no-shows",
+      "replica": 3,
+      "famiglia": "linguaggio",
+      "stimolo": {
+        "id": "linguaggio-anagramma",
+        "representations": {
+          "minimal": "Anagram",
+          "synthetic": "The same set of letters in a different order produces a new form.",
+          "extended": "The same set of letters in a different order produces a new form. The starting material remains while position, reading, and possible meaning change."
+        }
+      },
+      "alternativa": {
+        "id": "linguaggio-metonimia",
+        "representations": {
+          "minimal": "Metonymy",
+          "synthetic": "An expression refers to something through an associated element.",
+          "extended": "An expression refers to something through an associated element. Saying the table decided can refer to the people seated or represented around it."
+        }
+      }
+    },
+    {
+      "caso": "charity-no-shows",
+      "replica": 4,
+      "famiglia": "paradossi",
+      "stimolo": {
+        "id": "paradossi-paradosso-del-mentitore",
+        "representations": {
+          "minimal": "Liar paradox",
+          "synthetic": "A sentence that says it is false puts truth assignments under strain.",
+          "extended": "A sentence that says it is false puts truth assignments under strain. Taking it as true makes true what it says, namely that it is false."
+        }
+      },
+      "alternativa": {
+        "id": "paradossi-paradosso-di-olbers",
+        "representations": {
+          "minimal": "Olbers' paradox",
+          "synthetic": "A dark night sky is a puzzle for a static, eternal universe uniformly filled with stars.",
+          "extended": "A dark night sky is a puzzle for a static, eternal universe uniformly filled with stars. In that model, almost every line of sight should eventually end on a stellar surface."
+        }
+      }
+    },
+    {
+      "caso": "community-battery-drain",
+      "replica": 1,
+      "famiglia": "discipline",
+      "stimolo": {
+        "id": "discipline-idrologia",
+        "representations": {
+          "minimal": "Hydrology",
+          "synthetic": "Hydrology studies the movement and distribution of water.",
+          "extended": "Hydrology studies the movement and distribution of water. After rain, some water runs over the surface, some enters soil, and some collects."
+        }
+      },
+      "alternativa": {
+        "id": "discipline-cartografia",
+        "representations": {
+          "minimal": "Cartography",
+          "synthetic": "Cartography turns territory into a selective representation.",
+          "extended": "Cartography turns territory into a selective representation. Scale and legend determine which differences can be read at a glance."
+        }
+      }
+    },
+    {
+      "caso": "community-battery-drain",
+      "replica": 2,
+      "famiglia": "tecnologie",
+      "stimolo": {
+        "id": "tecnica-02",
+        "representations": {
+          "minimal": "Camera obscura",
+          "synthetic": "Light through a small opening projects an inverted image.",
+          "extended": "Light through a small opening projects an inverted image. Light from each point crosses rays from other points near the opening."
+        }
+      },
+      "alternativa": {
+        "id": "tecnologie-somma-di-controllo",
+        "representations": {
+          "minimal": "Checksum",
+          "synthetic": "A value recomputed from received data is compared with a reference value.",
+          "extended": "A value recomputed from received data is compared with a reference value. A mismatch signals possible alteration even when both copies are readable."
+        }
+      }
+    },
+    {
+      "caso": "community-battery-drain",
+      "replica": 3,
+      "famiglia": "anomalie",
+      "stimolo": {
+        "id": "anomalie-sole-allo-zenit",
+        "representations": {
+          "minimal": "Zenith Sun",
+          "synthetic": "In the tropics, the Sun can pass overhead and nearly erase a vertical pole's shadow.",
+          "extended": "In the tropics, the Sun can pass overhead and nearly erase a vertical pole's shadow. A shadow used as a reference loses its length precisely when the Sun is highest."
+        }
+      },
+      "alternativa": {
+        "id": "anomalie-espansione-cosmica-accelerata",
+        "representations": {
+          "minimal": "Accelerating cosmic expansion",
+          "synthetic": "Measurements of distant supernovae indicated accelerating cosmic expansion.",
+          "extended": "Measurements of distant supernovae indicated accelerating cosmic expansion. Observed brightness was compared with models that predicted different histories."
+        }
+      }
+    },
+    {
+      "caso": "community-battery-drain",
+      "replica": 4,
+      "famiglia": "citazioni",
+      "stimolo": {
+        "id": "citazioni-ars-longa-vita-brevis",
+        "representations": {
+          "minimal": "Art is long, life is short",
+          "synthetic": "The Hippocratic maxim pairs the time needed to learn with the brevity of life.",
+          "extended": "The Hippocratic maxim pairs the time needed to learn with the brevity of life. An art passes from hand to hand while the time available to each practitioner stays limited."
+        }
+      },
+      "alternativa": {
+        "id": "citazioni-il-resto-e-silenzio",
+        "representations": {
+          "minimal": "The rest is silence",
+          "synthetic": "In Hamlet's final words, speech comes to rest on what follows words.",
+          "extended": "In Hamlet's final words, speech comes to rest on what follows words. The line prepares a continuation that remains unspoken."
+        }
+      }
+    },
+    {
+      "caso": "bus-stop-confusion",
+      "replica": 1,
+      "famiglia": "fenomeni_fisici",
+      "stimolo": {
+        "id": "fenomeni-fisici-rifrazione",
+        "representations": {
+          "minimal": "Refraction",
+          "synthetic": "A wave can change direction as it crosses the boundary between different media.",
+          "extended": "A wave can change direction as it crosses the boundary between different media. A partly immersed pencil looks bent at the point where it crosses the surface."
+        }
+      },
+      "alternativa": {
+        "id": "fenomeni-fisici-convezione",
+        "representations": {
+          "minimal": "Convection",
+          "synthetic": "Movement of a fluid carries heat from one region to another.",
+          "extended": "Movement of a fluid carries heat from one region to another. In a room heated from below, rising air may be replaced by colder air moving down."
+        }
+      }
+    },
+    {
+      "caso": "bus-stop-confusion",
+      "replica": 2,
+      "famiglia": "arte",
+      "stimolo": {
+        "id": "arte-ready-made",
+        "representations": {
+          "minimal": "Readymade",
+          "synthetic": "An ordinary object takes on a different role through its display.",
+          "extended": "An ordinary object takes on a different role through its display. Its position in the room and its title change what a visitor notices about the object."
+        }
+      },
+      "alternativa": {
+        "id": "arte-palinsesto",
+        "representations": {
+          "minimal": "Palimpsest",
+          "synthetic": "A rewritten surface preserves traces of earlier writing.",
+          "extended": "A rewritten surface preserves traces of earlier writing. Marks from different periods occupy the same places without being equally visible."
+        }
+      }
+    },
+    {
+      "caso": "bus-stop-confusion",
+      "replica": 3,
+      "famiglia": "personalita",
+      "stimolo": {
+        "id": "personalita-alessandro-volta",
+        "representations": {
+          "minimal": "Alessandro Volta",
+          "synthetic": "Volta arranged different metals and moist material in repeating layers.",
+          "extended": "Volta arranged different metals and moist material in repeating layers. Repeating a cell yields a stack that can maintain a potential difference between its ends."
+        }
+      },
+      "alternativa": {
+        "id": "personalita-mary-anning",
+        "representations": {
+          "minimal": "Mary Anning",
+          "synthetic": "Mary Anning searched for fossils in cliffs on the English coast.",
+          "extended": "Mary Anning searched for fossils in cliffs on the English coast. A specimen removed from rock may join pieces that had surfaced separately on the same wall."
+        }
+      }
+    },
+    {
+      "caso": "bus-stop-confusion",
+      "replica": 4,
+      "famiglia": "questioni_aperte",
+      "stimolo": {
+        "id": "questioni-aperte-problema-dell-induzione",
+        "representations": {
+          "minimal": "Problem of induction",
+          "synthetic": "Past regularity leaves open how expectations about the future can be justified.",
+          "extended": "Past regularity leaves open how expectations about the future can be justified. Prediction may require a principle connecting finite observations to cases not yet encountered."
+        }
+      },
+      "alternativa": {
+        "id": "questioni-aperte-coscienza-e-osservazione",
+        "representations": {
+          "minimal": "Conscious experience",
+          "synthetic": "How experience relates to physical descriptions of the brain remains an open question.",
+          "extended": "How experience relates to physical descriptions of the brain remains an open question. A description of what is measured and one of what is experienced use different forms of access."
+        }
+      }
+    },
+    {
+      "caso": "grant-form-dropoff",
+      "replica": 1,
+      "famiglia": "culture",
+      "stimolo": {
+        "id": "culture-giornata-del-mercato",
+        "representations": {
+          "minimal": "Market day",
+          "synthetic": "A recurring appointment concentrates exchange and encounters in one place.",
+          "extended": "A recurring appointment concentrates exchange and encounters in one place. Temporary stalls reveal a geography of the neighbourhood that disappears the next day."
+        }
+      },
+      "alternativa": {
+        "id": "culture-festa-di-vicinato",
+        "representations": {
+          "minimal": "Neighbourhood festival",
+          "synthetic": "A familiar space changes use for a limited period.",
+          "extended": "A familiar space changes use for a limited period. A street used for passing through becomes a place where tables and chairs encourage encounters."
+        }
+      }
+    },
+    {
+      "caso": "grant-form-dropoff",
+      "replica": 2,
+      "famiglia": "narrazioni",
+      "stimolo": {
+        "id": "narrazioni-invito-senza-ora",
+        "representations": {
+          "minimal": "Invitation without a time",
+          "synthetic": "An invitation gives the place but leaves the time blank.",
+          "extended": "An invitation gives the place but leaves the time blank. Guests arrive at different times and find different meanings in the same arrangement."
+        }
+      },
+      "alternativa": {
+        "id": "narrazioni-la-lettera-in-ritardo",
+        "representations": {
+          "minimal": "The late letter",
+          "synthetic": "A letter arrives the day after its recipient has moved away.",
+          "extended": "A letter arrives the day after its recipient has moved away. The new occupant recognises the postmark from their home town, but not the name on the back."
+        }
+      }
+    },
+    {
+      "caso": "grant-form-dropoff",
+      "replica": 3,
+      "famiglia": "linguaggio",
+      "stimolo": {
+        "id": "linguaggio-polisemia",
+        "representations": {
+          "minimal": "Polysemy",
+          "synthetic": "A single word may have several related meanings.",
+          "extended": "A single word may have several related meanings. A root can belong to a plant, a problem, or a family tree."
+        }
+      },
+      "alternativa": {
+        "id": "linguaggio-anagramma",
+        "representations": {
+          "minimal": "Anagram",
+          "synthetic": "The same set of letters in a different order produces a new form.",
+          "extended": "The same set of letters in a different order produces a new form. The starting material remains while position, reading, and possible meaning change."
+        }
+      }
+    },
+    {
+      "caso": "grant-form-dropoff",
+      "replica": 4,
+      "famiglia": "pattern_naturali",
+      "stimolo": {
+        "id": "pattern-naturali-gregarismo",
+        "representations": {
+          "minimal": "Grouping behaviour",
+          "synthetic": "Nearby organisms can move as a group while maintaining local coordination.",
+          "extended": "Nearby organisms can move as a group while maintaining local coordination. A change in direction passes among neighbours and becomes visible from a distance as collective movement."
+        }
+      },
+      "alternativa": {
+        "id": "pattern-naturali-banca-di-semi",
+        "representations": {
+          "minimal": "Seed bank in soil",
+          "synthetic": "Seeds from different years can accumulate in the same soil.",
+          "extended": "Seeds from different years can accumulate in the same soil. After disturbance, new plants can come from seeds deposited much earlier."
+        }
+      }
+    },
+    {
+      "caso": "lost-meeting-actions",
+      "replica": 1,
+      "famiglia": "paradossi",
+      "stimolo": {
+        "id": "paradossi-paradosso-della-tolleranza",
+        "representations": {
+          "minimal": "Paradox of tolerance",
+          "synthetic": "Unlimited tolerance can make room for the suppression of tolerance itself.",
+          "extended": "Unlimited tolerance can make room for the suppression of tolerance itself. The case presents a tension between keeping a public space open and preserving the conditions for its openness."
+        }
+      },
+      "alternativa": {
+        "id": "paradossi-paradosso-di-olbers",
+        "representations": {
+          "minimal": "Olbers' paradox",
+          "synthetic": "A dark night sky is a puzzle for a static, eternal universe uniformly filled with stars.",
+          "extended": "A dark night sky is a puzzle for a static, eternal universe uniformly filled with stars. In that model, almost every line of sight should eventually end on a stellar surface."
+        }
+      }
+    },
+    {
+      "caso": "lost-meeting-actions",
+      "replica": 2,
+      "famiglia": "strutture_matematiche",
+      "stimolo": {
+        "id": "strutture-matematiche-attesa-condizionata",
+        "representations": {
+          "minimal": "Conditional expectation",
+          "synthetic": "An average prediction can change when a condition becomes known.",
+          "extended": "An average prediction can change when a condition becomes known. Expected waiting time for a bus changes when the previous journey is known to be running late."
+        }
+      },
+      "alternativa": {
+        "id": "strutture-matematiche-simmetria",
+        "representations": {
+          "minimal": "Symmetry",
+          "synthetic": "A transformation can leave a configuration indistinguishable from its starting form.",
+          "extended": "A transformation can leave a configuration indistinguishable from its starting form. A quarter turn superimposes a square on itself."
+        }
+      }
+    },
+    {
+      "caso": "lost-meeting-actions",
+      "replica": 3,
+      "famiglia": "musica",
+      "stimolo": {
+        "id": "musica-sincope",
+        "representations": {
+          "minimal": "Syncopation",
+          "synthetic": "An accent can fall where the established rhythm makes it unexpected.",
+          "extended": "An accent can fall where the established rhythm makes it unexpected. The shift can be felt because the underlying pulse remains recognisable."
+        }
+      },
+      "alternativa": {
+        "id": "musica-cadenza-evitata",
+        "representations": {
+          "minimal": "Deceptive cadence",
+          "synthetic": "A progression prepares a conclusion and leads to a different chord.",
+          "extended": "A progression prepares a conclusion and leads to a different chord. The expectation of closure remains audible even when the arrival changes what follows."
+        }
+      }
+    },
+    {
+      "caso": "lost-meeting-actions",
+      "replica": 4,
+      "famiglia": "eventi_storici",
+      "stimolo": {
+        "id": "eventi-storici-le-carte-della-luna-di-galileo",
+        "representations": {
+          "minimal": "Galileo's sketches of the Moon",
+          "synthetic": "Telescopic sketches showed shadows on the lunar surface.",
+          "extended": "Telescopic sketches showed shadows on the lunar surface. Changing illumination made the shapes of the terrain interpretable."
+        }
+      },
+      "alternativa": {
+        "id": "eventi-storici-il-metro-campione",
+        "representations": {
+          "minimal": "The metre prototype",
+          "synthetic": "A physical prototype long held a common reference for measuring length.",
+          "extended": "A physical prototype long held a common reference for measuring length. Copies had to be compared with the reference through a chain of measurements."
+        }
+      }
+    },
+    {
+      "caso": "queue-at-school-gate",
+      "replica": 1,
+      "famiglia": "quotidianita",
+      "stimolo": {
+        "id": "quotidianita-la-busta-senza-indirizzo",
+        "representations": {
+          "minimal": "The unaddressed envelope",
+          "synthetic": "A sealed envelope waits on the table before its address is written.",
+          "extended": "A sealed envelope waits on the table before its address is written. The person who knows the destination has to recognise it among several similar envelopes."
+        }
+      },
+      "alternativa": {
+        "id": "quotidianita-mezza-pagina-vuota",
+        "representations": {
+          "minimal": "Half a blank page",
+          "synthetic": "A notebook’s annotations consistently leave half a page empty.",
+          "extended": "A notebook’s annotations consistently leave half a page empty. A second reader adds replies there without occupying the original margin."
+        }
+      }
+    },
+    {
+      "caso": "queue-at-school-gate",
+      "replica": 2,
+      "famiglia": "forme_mentis",
+      "stimolo": {
+        "id": "forme-mentis-inversione-del-problema",
+        "representations": {
+          "minimal": "Problem inversion",
+          "synthetic": "A question is approached by starting from the opposite outcome.",
+          "extended": "A question is approached by starting from the opposite outcome. Instead of listing conditions for success, one lists conditions sufficient to make a process fail."
+        }
+      },
+      "alternativa": {
+        "id": "forme-mentis-riduzionismo",
+        "representations": {
+          "minimal": "Reductionism",
+          "synthetic": "A phenomenon is studied by breaking it into simpler parts.",
+          "extended": "A phenomenon is studied by breaking it into simpler parts. The parts are isolated to see which properties persist as the context changes."
+        }
+      }
+    },
+    {
+      "caso": "queue-at-school-gate",
+      "replica": 3,
+      "famiglia": "strutture_matematiche",
+      "stimolo": {
+        "id": "strutture-matematiche-ordine-parziale",
+        "representations": {
+          "minimal": "Partial order",
+          "synthetic": "Some elements can be ordered relative to each other while others remain incomparable.",
+          "extended": "Some elements can be ordered relative to each other while others remain incomparable. Among tasks with prerequisites, two independent tasks can happen in either order."
+        }
+      },
+      "alternativa": {
+        "id": "strutture-matematiche-buco-topologico",
+        "representations": {
+          "minimal": "Topological hole",
+          "synthetic": "Continuous deformation preserves certain kinds of connectivity and holes.",
+          "extended": "Continuous deformation preserves certain kinds of connectivity and holes. A rubber ring can change shape without losing its hole as long as the rubber is not cut."
+        }
+      }
+    },
+    {
+      "caso": "queue-at-school-gate",
+      "replica": 4,
+      "famiglia": "musica",
+      "stimolo": {
+        "id": "musica-dissonanza",
+        "representations": {
+          "minimal": "Dissonance",
+          "synthetic": "A combination of sounds can create tension in its musical context.",
+          "extended": "A combination of sounds can create tension in its musical context. The same combination can act as arrival, suspension, or an invitation to continue."
+        }
+      },
+      "alternativa": {
+        "id": "musica-pedale-armonico",
+        "representations": {
+          "minimal": "Pedal point",
+          "synthetic": "A note stays fixed while the harmonies around it change.",
+          "extended": "A note stays fixed while the harmonies around it change. The same note can move from a stable relationship to a more tense one without changing pitch."
+        }
+      }
+    }
+  ],
+  "conditions": {
+    "ambientale": "ambient",
+    "guidato": "guided",
+    "null-a": "ambient",
+    "null-b": "ambient"
+  },
+  "replicates": 4,
+  "corpus_sha256": "2544303324476ff68ea2f16441e53b1c0d9e71345b0a61d829e49995a02c1e64",
+  "distinct_rubric": "Review four anonymous conversations for the same task. You see the first and third responses. For each pair, classify the main first-turn decisions as equivalent (stessa), a change in how the same mechanism is implemented (variante), or a different concrete mechanism someone would have to carry out (diversa). In evidenza, describe the two actual actions in English, considering the constraints. A change of name or writing style does not change the mechanism. Mark persiste true only if the initial difference remains operative in the third response. Do not judge which ideas are better. Return a JSON record for every pair with codice, differenza, evidenza and persiste. Copy every code exactly.",
+  "link_rubric": "Read the four anonymous first-turn responses. For each, assess whether X and/or Y can explain a distinctive operational choice visible in the proposal. Accept reinterpretation: any specific operational connection qualifies and there is no prescribed mapping. A quotation, a similar word or a generic association invented by the reader does not qualify. Write one sentence of evidence in English for each positive. Return a JSON record per response with codice and connessioni (object with X and/or Y, or an empty object). Copy every code exactly.",
+  "primary": "Ambient vs Null B, both compared with Null A. Success requires a different concrete mechanism at turn 1 AND a specific visible link to the assigned cue, as evaluated in separate blinded reads.",
+  "threshold_pp": 10,
+  "decision_rule": "For both judges independently, require a paired point estimate of at least 10 percentage points and a lower 95% task-bootstrap bound above zero. Otherwise report the observed effects and uncertainty.",
+  "inference": "Percentile paired bootstrap, 20000 draws of tasks with replacement within each of the four task categories, keeping all four blocks per sampled task and all four conditions per block.",
+  "secondary": [
+    "guided vs Null B on the same composite",
+    "different decision alone",
+    "specific cue and foil links separately",
+    "turn-3 persistence of initial distinct mechanism"
+  ],
+  "scope": "Condition exposure is forced at turn 1. Tests estimate effects under exposure, not the ordinary 5% operating regime."
+}

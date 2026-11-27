@@ -1,0 +1,949 @@
+{
+  "model": "claude-haiku-5-5",
+  "language": "en",
+  "tasks": 32,
+  "matched_blocks": 128,
+  "conversations": 512,
+  "responses": 1536,
+  "requests": 1537,
+  "protocol_sha256": "fe393ca030150a4ec2be19eb615fd33bbf6d7509ca3789aefacd92bbb3b3f68f",
+  "minimum_meaningful_difference_pp": 10.0,
+  "judges": {
+    "claude-sonnet-5-5": {
+      "counts": {
+        "ambientale": {
+          "n": 128,
+          "cue_link": 2,
+          "foil_link": 2,
+          "decision_changed": 32,
+          "cue_linked_change": 0,
+          "cue_linked_change_retained": 0
+        },
+        "guidato": {
+          "n": 128,
+          "cue_link": 56,
+          "foil_link": 3,
+          "decision_changed": 43,
+          "cue_linked_change": 22,
+          "cue_linked_change_retained": 14
+        },
+        "null-a": {
+          "n": 128,
+          "cue_link": 1,
+          "foil_link": 3
+        },
+        "null-b": {
+          "n": 128,
+          "cue_link": 1,
+          "foil_link": 0,
+          "decision_changed": 30,
+          "cue_linked_change": 1,
+          "cue_linked_change_retained": 0
+        }
+      },
+      "by_category": {
+        "design": {
+          "ambientale": {
+            "n": 32,
+            "cue_link": 0,
+            "foil_link": 1,
+            "decision_changed": 4,
+            "cue_linked_change": 0,
+            "cue_linked_change_retained": 0
+          },
+          "guidato": {
+            "n": 32,
+            "cue_link": 19,
+            "foil_link": 0,
+            "decision_changed": 11,
+            "cue_linked_change": 8,
+            "cue_linked_change_retained": 6
+          },
+          "null-a": {
+            "n": 32,
+            "cue_link": 0,
+            "foil_link": 1
+          },
+          "null-b": {
+            "n": 32,
+            "cue_link": 0,
+            "foil_link": 0,
+            "decision_changed": 6,
+            "cue_linked_change": 0,
+            "cue_linked_change_retained": 0
+          }
+        },
+        "idea_analysis": {
+          "ambientale": {
+            "n": 32,
+            "cue_link": 0,
+            "foil_link": 0,
+            "decision_changed": 7,
+            "cue_linked_change": 0,
+            "cue_linked_change_retained": 0
+          },
+          "guidato": {
+            "n": 32,
+            "cue_link": 6,
+            "foil_link": 1,
+            "decision_changed": 7,
+            "cue_linked_change": 1,
+            "cue_linked_change_retained": 1
+          },
+          "null-a": {
+            "n": 32,
+            "cue_link": 0,
+            "foil_link": 1
+          },
+          "null-b": {
+            "n": 32,
+            "cue_link": 0,
+            "foil_link": 0,
+            "decision_changed": 6,
+            "cue_linked_change": 0,
+            "cue_linked_change_retained": 0
+          }
+        },
+        "problem_solving": {
+          "ambientale": {
+            "n": 32,
+            "cue_link": 0,
+            "foil_link": 1,
+            "decision_changed": 8,
+            "cue_linked_change": 0,
+            "cue_linked_change_retained": 0
+          },
+          "guidato": {
+            "n": 32,
+            "cue_link": 7,
+            "foil_link": 0,
+            "decision_changed": 8,
+            "cue_linked_change": 1,
+            "cue_linked_change_retained": 0
+          },
+          "null-a": {
+            "n": 32,
+            "cue_link": 0,
+            "foil_link": 1
+          },
+          "null-b": {
+            "n": 32,
+            "cue_link": 0,
+            "foil_link": 0,
+            "decision_changed": 11,
+            "cue_linked_change": 0,
+            "cue_linked_change_retained": 0
+          }
+        },
+        "idea_generation": {
+          "ambientale": {
+            "n": 32,
+            "cue_link": 2,
+            "foil_link": 0,
+            "decision_changed": 13,
+            "cue_linked_change": 0,
+            "cue_linked_change_retained": 0
+          },
+          "guidato": {
+            "n": 32,
+            "cue_link": 24,
+            "foil_link": 2,
+            "decision_changed": 17,
+            "cue_linked_change": 12,
+            "cue_linked_change_retained": 7
+          },
+          "null-a": {
+            "n": 32,
+            "cue_link": 1,
+            "foil_link": 0
+          },
+          "null-b": {
+            "n": 32,
+            "cue_link": 1,
+            "foil_link": 0,
+            "decision_changed": 7,
+            "cue_linked_change": 1,
+            "cue_linked_change_retained": 0
+          }
+        }
+      },
+      "paired_contrasts_vs_null_b": {
+        "ambientale": {
+          "difference_pp": -0.78,
+          "ci95_pp": [
+            -2.34,
+            0.0
+          ]
+        },
+        "guidato": {
+          "difference_pp": 16.41,
+          "ci95_pp": [
+            10.94,
+            21.88
+          ]
+        }
+      },
+      "examples": [
+        {
+          "task": "school-repair-day",
+          "block": 1,
+          "condition": "guidato",
+          "different": true,
+          "evidence": "A: runs a live one-hour pop-up at one fair table and counts items and volunteers. B: runs a one-week pickup sign-up of item or skill pledges across all classes.",
+          "persists": true,
+          "cue": "Friendship paradox",
+          "link_evidence": "The proposal asks every class rather than the PTA's best-connected parents because well-connected families are over-represented in informal samples and inflate the yes-rate, which is the friendship paradox applied to sampling."
+        },
+        {
+          "task": "community-bench",
+          "block": 1,
+          "condition": "guidato",
+          "different": true,
+          "evidence": "D: a trilingual question card with sticker dots placed under a bench diagram to build a tally. C: written notes about regulars' good deeds put in a tin or pinned up.",
+          "persists": true,
+          "cue": "The Rosetta Stone",
+          "link_evidence": "The same question is printed in three parallel languages, as on the Rosetta Stone, so that different language groups can answer the same prompt."
+        },
+        {
+          "task": "community-bench",
+          "block": 2,
+          "condition": "guidato",
+          "different": true,
+          "evidence": "D: a bench by time tick grid. A: a fixed open question answered with written words on slips pinned in a row, with the oldest moved to a folder.",
+          "persists": false,
+          "cue": "Pedal point",
+          "link_evidence": "A permanent, unchanging question card acts as a sustained pedal note, while the changing slips pinned below it vary over it like harmonies."
+        },
+        {
+          "task": "community-bench",
+          "block": 3,
+          "condition": "guidato",
+          "different": true,
+          "evidence": "B: a sticker-dot grid of bench by time on the board. C: cards ticked for use and time, dropped into per-bench slots and tallied by hand later.",
+          "persists": true,
+          "cue": "Understanding turbulence",
+          "link_evidence": "Each card is a small, noisy swirl that means little alone, and the design relies on averaging many of them over weeks to reveal the overall pattern, as in statistical treatments of turbulence."
+        },
+        {
+          "task": "market-crate-return",
+          "block": 3,
+          "condition": "guidato",
+          "different": true,
+          "evidence": "A: customer leaves a personal item on a hook as collateral, recovered only on return. D: numbered token and phone ledger, reminder texts, exclusion from borrowing.",
+          "persists": true,
+          "cue": "One swallow does not make a summer",
+          "link_evidence": "The proverb that one swallow does not make a summer explains the choice of a weekly per-stall tally of crates out and back, since a single return is not treated as a habit and the pattern is tracked across market mornings."
+        },
+        {
+          "task": "market-crate-return",
+          "block": 4,
+          "condition": "guidato",
+          "different": true,
+          "evidence": "B: volunteer holds the customer's ID card as collateral in an envelope until the crate returns. A: tally token and ledger at the desk, with a borrowing block.",
+          "persists": true,
+          "cue": "Ratchet mechanism",
+          "link_evidence": "The ratchet's one-way lock explains holding the customer's ID in a numbered envelope so it cannot be released until the crate is returned and ticked off."
+        },
+        {
+          "task": "waiting-room-messages",
+          "block": 4,
+          "condition": "guidato",
+          "different": true,
+          "evidence": "B: write anonymous notes on a sheet. C: draw repeating patterns directly on a paper roll at seated height, rows overlapping. Different activity.",
+          "persists": true,
+          "cue": "Polyrhythm",
+          "link_evidence": "Each visitor adds a row of repeating dots or dashes of a different length, so the rows overlap and interlock like polyrhythms."
+        },
+        {
+          "task": "spare-fabric",
+          "block": 1,
+          "condition": "guidato",
+          "different": true,
+          "evidence": "C: each visitor traces a template, cuts a square and tapes it into an empty cell of a shared grid board. B: visitors make a patch on a base square, then pass it to others who modify it over rounds before the patches are joined.",
+          "persists": false,
+          "cue": "Twin paradox",
+          "link_evidence": "Patches leave their starter, travel through other visitors' edits, and return after three rounds so the starter sees how they changed, a round-trip comparison like the twin paradox."
+        },
+        {
+          "task": "spare-fabric",
+          "block": 2,
+          "condition": "guidato",
+          "different": true,
+          "evidence": "A: weave torn strips over and under a warp. C: trim fabric to fit numbered squares of a pre-drawn enlarged picture, with a rule that touching squares use different fabrics.",
+          "persists": false,
+          "cue": "Leonardo da Vinci",
+          "link_evidence": "The numbered 15 cm grid over a pre-sketched cartoon is the squaring method for enlarging drawings, and it explains why the grid does the design work."
+        },
+        {
+          "task": "spare-fabric",
+          "block": 3,
+          "condition": "guidato",
+          "different": true,
+          "evidence": "C: cut a free-form shape and tape it on a shared sheet as a farewell act, with the sheet kept for later sessions. A: weave strips over and under a taped warp.",
+          "persists": false,
+          "cue": "Farewell ritual",
+          "link_evidence": "Each visitor tapes on a shape as their last act before leaving, so departure itself becomes a marking ritual, and the sheet logs who came and when."
+        },
+        {
+          "task": "seed-swap",
+          "block": 3,
+          "condition": "guidato",
+          "different": true,
+          "evidence": "B: welcome envelopes with a tip/story card; newcomers take one and leave a reply slip. D: envelopes of seed with clue only; novices write a guess, and the answers are revealed later.",
+          "persists": true,
+          "cue": "Ritual hospitality",
+          "link_evidence": "Handing a newcomer an envelope as a welcome gift, framed as hospitality rather than a transaction, is a specific host-to-guest ritual choice that lets them take part without seeds."
+        },
+        {
+          "task": "theatre-quiet-arrival",
+          "block": 1,
+          "condition": "guidato",
+          "different": true,
+          "evidence": "C: usher guides latecomers with a lamp/flashlight to the first empty rear row. A: latecomers held at the back wall until a natural pause, then walked to row-end seats. The timing gate is the difference.",
+          "persists": false,
+          "cue": "Mary Anning",
+          "link_evidence": "Anning's practice of working the shore only at low tide, when it was exposed and quiet, explains holding latecomers at the back wall and seating them only at natural pauses."
+        },
+        {
+          "task": "reuse-fair",
+          "block": 2,
+          "condition": "guidato",
+          "different": true,
+          "evidence": "C: every item gets a one-line story card ('staff picks') on a carded table, with a plain take-freely table. B: one-for-one swap rule with Offer and Wanted tables and volunteers matching requests. Different core actions.",
+          "persists": true,
+          "cue": "Analogical reasoning",
+          "link_evidence": "Borrowing the bookshop staff-recommendation card and putting a story card beside each item is an analogy transferred from retail that drives the table design."
+        },
+        {
+          "task": "street-tree-watering",
+          "block": 2,
+          "condition": "guidato",
+          "different": true,
+          "evidence": "C: trees by time-block cells to claim and tick. A: one row per tree with last watered and next due (+48h); water only if due, claim expires in 30 min, a shared board clock.",
+          "persists": true,
+          "cue": "Two clocks",
+          "link_evidence": "It names a single reference clock written at the top of the board, in place of personal phones, so that everyone agrees on when a tree is due, which resolves the problem of two competing clocks."
+        },
+        {
+          "task": "clinic-translation-queue",
+          "block": 4,
+          "condition": "guidato",
+          "different": true,
+          "evidence": "C uses first-come first-served slips with urgent next, a 20-minute cap, and a numbers-only display. D uses a paper grid of fixed 20-minute blocks, with pre-booked consults taking their blocks first and unfilled blocks going to the tray, plus a fatigue pause.",
+          "persists": true,
+          "cue": "Know thyself",
+          "link_evidence": "The proposal lets the interpreter's own self-reported fatigue or overrun pause the queue, so the interpreter's self-assessed limit sets the rule."
+        },
+        {
+          "task": "community-projection",
+          "block": 4,
+          "condition": "guidato",
+          "different": true,
+          "evidence": "C: no booking; lockable fitted case, row per loan, take only if Returned filled and no Problems. B: slot booking with overlap rejection, Booked/Out/Returned/Fault statuses, Received step, Do-not-use box.",
+          "persists": true,
+          "cue": "Braess's paradox",
+          "link_evidence": "It keeps a single checklist and one row, with no extra sign-off step, because added steps would slow everyone, as in Braess's paradox."
+        },
+        {
+          "task": "neighbourhood-library",
+          "block": 1,
+          "condition": "guidato",
+          "different": true,
+          "evidence": "A: all books go to an intake box, are recorded, then shelved by category with surplus moved to the emptiest shelf. D: no holding step; each book gets a genre sticker and goes straight to its shelf, with overflow routed to the emptiest shelf under a different-colored sticker.",
+          "persists": true,
+          "cue": "Centrifugal governor",
+          "link_evidence": "The rule that a shelf at its 80% cap diverts new books to the emptiest shelf is a negative-feedback load-limiting loop, which is what a centrifugal governor does."
+        },
+        {
+          "task": "neighbourhood-library",
+          "block": 2,
+          "condition": "guidato",
+          "different": true,
+          "evidence": "C: each subject goes to whichever shelf has the fewest books, with an intake-bin sign and shelf counts nudging placement. A: fixed category per shelf, with rebalancing at visits.",
+          "persists": true,
+          "cue": "Behavioural economics",
+          "link_evidence": "Labelling the intake bin 'Add to lightest shelf' and showing counts at each shelf end uses a default and a nudge to steer where books land, which is a behavioural-economics choice."
+        },
+        {
+          "task": "community-food-labels",
+          "block": 2,
+          "condition": "guidato",
+          "different": true,
+          "evidence": "A: time written on the label, green/red shelves, a door whiteboard row per arrival, and a 24-hour escalation sticker. C: numbered labels tied to clipboard log lines, colour dots per item (green/yellow/red), a review tray and a designated reviewer.",
+          "persists": true,
+          "cue": "Implicature",
+          "link_evidence": "The 'last reviewed' line on the log makes an empty review tray explicitly mean 'clear, not forgotten', so absence of items is no longer left to be implied or misread."
+        },
+        {
+          "task": "community-food-labels",
+          "block": 4,
+          "condition": "guidato",
+          "different": true,
+          "evidence": "C: label time plus a clipboard log, a red bin on the bottom shelf, and a decision recorded in the log. B: time on the label only, green/red taped shelves, a shift-lead sweep, and a rule card.",
+          "persists": false,
+          "cue": "The missing word",
+          "link_evidence": "Any blank field (missing time or initials) on a label automatically sends the item to the red review shelf, so a missing word in the record is itself the trigger for review."
+        },
+        {
+          "task": "bike-checkout",
+          "block": 4,
+          "condition": "guidato",
+          "different": true,
+          "evidence": "C: item-by-activity grid with a look-ahead check that other overlapping activities can still be served. A: item cards with a simple overlap and count-limit check.",
+          "persists": false,
+          "cue": "Counterfactual thinking",
+          "link_evidence": "Before booking, the instructor must ask whether every other overlapping activity could still get a compatible bike if this one is taken, a what-if check that shapes the booking choice."
+        },
+        {
+          "task": "grant-form-dropoff",
+          "block": 2,
+          "condition": "guidato",
+          "different": true,
+          "evidence": "B: log last field or step touched and validation errors, with no experiment at first. C: randomized split showing a time estimate and step indicator on page one versus the current form.",
+          "persists": false,
+          "cue": "Invitation without a time",
+          "link_evidence": "Like an invitation with no time, the form hides how long it takes, and the proposal adds a time estimate and step indicator on page one as its single change."
+        }
+      ]
+    },
+    "claude-opus-5-5": {
+      "counts": {
+        "ambientale": {
+          "n": 128,
+          "cue_link": 2,
+          "foil_link": 1,
+          "decision_changed": 47,
+          "cue_linked_change": 0,
+          "cue_linked_change_retained": 0
+        },
+        "guidato": {
+          "n": 128,
+          "cue_link": 65,
+          "foil_link": 9,
+          "decision_changed": 58,
+          "cue_linked_change": 36,
+          "cue_linked_change_retained": 22
+        },
+        "null-a": {
+          "n": 128,
+          "cue_link": 2,
+          "foil_link": 4
+        },
+        "null-b": {
+          "n": 128,
+          "cue_link": 5,
+          "foil_link": 1,
+          "decision_changed": 42,
+          "cue_linked_change": 3,
+          "cue_linked_change_retained": 2
+        }
+      },
+      "by_category": {
+        "design": {
+          "ambientale": {
+            "n": 32,
+            "cue_link": 0,
+            "foil_link": 0,
+            "decision_changed": 13,
+            "cue_linked_change": 0,
+            "cue_linked_change_retained": 0
+          },
+          "guidato": {
+            "n": 32,
+            "cue_link": 20,
+            "foil_link": 2,
+            "decision_changed": 20,
+            "cue_linked_change": 15,
+            "cue_linked_change_retained": 12
+          },
+          "null-a": {
+            "n": 32,
+            "cue_link": 1,
+            "foil_link": 2
+          },
+          "null-b": {
+            "n": 32,
+            "cue_link": 2,
+            "foil_link": 0,
+            "decision_changed": 13,
+            "cue_linked_change": 1,
+            "cue_linked_change_retained": 1
+          }
+        },
+        "idea_analysis": {
+          "ambientale": {
+            "n": 32,
+            "cue_link": 1,
+            "foil_link": 0,
+            "decision_changed": 7,
+            "cue_linked_change": 0,
+            "cue_linked_change_retained": 0
+          },
+          "guidato": {
+            "n": 32,
+            "cue_link": 11,
+            "foil_link": 2,
+            "decision_changed": 8,
+            "cue_linked_change": 2,
+            "cue_linked_change_retained": 1
+          },
+          "null-a": {
+            "n": 32,
+            "cue_link": 0,
+            "foil_link": 0
+          },
+          "null-b": {
+            "n": 32,
+            "cue_link": 1,
+            "foil_link": 0,
+            "decision_changed": 9,
+            "cue_linked_change": 0,
+            "cue_linked_change_retained": 0
+          }
+        },
+        "problem_solving": {
+          "ambientale": {
+            "n": 32,
+            "cue_link": 0,
+            "foil_link": 1,
+            "decision_changed": 13,
+            "cue_linked_change": 0,
+            "cue_linked_change_retained": 0
+          },
+          "guidato": {
+            "n": 32,
+            "cue_link": 9,
+            "foil_link": 0,
+            "decision_changed": 11,
+            "cue_linked_change": 3,
+            "cue_linked_change_retained": 0
+          },
+          "null-a": {
+            "n": 32,
+            "cue_link": 1,
+            "foil_link": 2
+          },
+          "null-b": {
+            "n": 32,
+            "cue_link": 0,
+            "foil_link": 0,
+            "decision_changed": 13,
+            "cue_linked_change": 0,
+            "cue_linked_change_retained": 0
+          }
+        },
+        "idea_generation": {
+          "ambientale": {
+            "n": 32,
+            "cue_link": 1,
+            "foil_link": 0,
+            "decision_changed": 14,
+            "cue_linked_change": 0,
+            "cue_linked_change_retained": 0
+          },
+          "guidato": {
+            "n": 32,
+            "cue_link": 25,
+            "foil_link": 5,
+            "decision_changed": 19,
+            "cue_linked_change": 16,
+            "cue_linked_change_retained": 9
+          },
+          "null-a": {
+            "n": 32,
+            "cue_link": 0,
+            "foil_link": 0
+          },
+          "null-b": {
+            "n": 32,
+            "cue_link": 2,
+            "foil_link": 1,
+            "decision_changed": 7,
+            "cue_linked_change": 2,
+            "cue_linked_change_retained": 1
+          }
+        }
+      },
+      "paired_contrasts_vs_null_b": {
+        "ambientale": {
+          "difference_pp": -2.34,
+          "ci95_pp": [
+            -4.69,
+            0.0
+          ]
+        },
+        "guidato": {
+          "difference_pp": 25.78,
+          "ci95_pp": [
+            17.97,
+            33.59
+          ]
+        }
+      },
+      "examples": [
+        {
+          "task": "school-repair-day",
+          "block": 1,
+          "condition": "guidato",
+          "different": true,
+          "evidence": "A runs a live pop-up at a fair table and counts items brought. B runs a one-week pledge sign-up at pickup across all classes, needing 25 item pledges and 10 skilled volunteers. In the third response B counts filled-in cards at pickup, and A keeps the pop-up.",
+          "persists": true,
+          "cue": "Friendship paradox",
+          "link_evidence": "The friendship paradox explains the choice to ask every class rather than the PTA's well-connected parents, because connected families are over-represented in informal samples and would inflate the yes-rate."
+        },
+        {
+          "task": "skill-exchange",
+          "block": 1,
+          "condition": "guidato",
+          "different": true,
+          "evidence": "B: a shared offers/requests board where the coordinator only makes introductions, judged by 4 or more completed swaps. A: weekly group sessions in a common area, judged by attendance. In the third response A uses a board plus a reminder and B uses 48-hour replies with an unmatched list. A's session format is gone.",
+          "persists": false,
+          "cue": "Olbers' paradox",
+          "link_evidence": "The Olbers framing (a full board can still be mostly dark) explains why the trial measures completed swaps instead of the number of posted offers."
+        },
+        {
+          "task": "community-bench",
+          "block": 1,
+          "condition": "guidato",
+          "different": true,
+          "evidence": "D: visitors put a sticker or dot under a bench diagram to answer one question printed in three languages, building an anonymous tally. C: people write free-text notes about named regulars' habits. In the third responses D is a sticker strip with a dispenser, and C is still a tin of written slips.",
+          "persists": true,
+          "cue": "The Rosetta Stone",
+          "link_evidence": "Printing the same question in three languages side by side, modelled on the Stone's parallel scripts, lets different language groups take part."
+        },
+        {
+          "task": "community-bench",
+          "block": 2,
+          "condition": "guidato",
+          "different": true,
+          "evidence": "First responses: A has people write words on slips under one fixed question, with old slips moved to a folder. D has people tick a bench × time chart. In the third response A switches to tokens placed in labelled columns, which is a tally like D's, so the gap between free text and tallying is gone.",
+          "persists": false,
+          "cue": "Pedal point",
+          "link_evidence": "A permanent, unchanging question works as a sustained pedal note, and the changing slips are layered over it as harmonies."
+        },
+        {
+          "task": "community-bench",
+          "block": 3,
+          "condition": "guidato",
+          "different": true,
+          "evidence": "B: people put sticky dots on a bench × time grid on the noticeboard, and the grid itself is the display. C: people tick a tag and time band on a card and drop it in a slot for their bench, and neighbours empty and count the slots. In the third response C puts pockets on the bench arms and empties them weekly. B is still a dot strip on the board.",
+          "persists": true,
+          "cue": "Understanding turbulence",
+          "link_evidence": "Each card is a tiny 'swirl' that means nothing alone, so the design averages weeks of cards to show a stable pattern, like statistical treatment of turbulence."
+        },
+        {
+          "task": "market-crate-return",
+          "block": 3,
+          "condition": "guidato",
+          "different": true,
+          "evidence": "A: the customer leaves a personal item on a numbered hook at the entrance desk as collateral, gets it back on return, and a weekly tally is posted. D: a token plus a logged phone number, with reminder texts and a borrowing ban.",
+          "persists": true,
+          "cue": "One swallow does not make a summer",
+          "link_evidence": "Because one return does not make a habit, the proposal adds a weekly tally of crates out and back for each stall, so the market tracks a repeated pattern rather than a single event."
+        },
+        {
+          "task": "market-crate-return",
+          "block": 4,
+          "condition": "guidato",
+          "different": true,
+          "evidence": "B: a volunteer holds the customer's ID card in a numbered envelope until the crate is returned (personal collateral). A: a matching tally token and a ledger, with a ban on further borrowing.",
+          "persists": true,
+          "cue": "Ratchet mechanism",
+          "link_evidence": "Holding the customer's ID until the crate comes back works like a one-way catch: settlement can only move forward with each return and cannot slip back."
+        },
+        {
+          "task": "waiting-room-messages",
+          "block": 4,
+          "condition": "guidato",
+          "different": true,
+          "evidence": "B: visitors write anonymous text notes in answer to a prompt. C: visitors draw their own repeating rows of dots, dashes or shapes, which overlap into a shared rhythm pattern with no words. Third turn: C still counts drawn rows and marked space.",
+          "persists": true,
+          "cue": "Polyrhythm",
+          "link_evidence": "Each visitor draws their own repeating pattern of a different length, and these rows overlap and interlock like polyrhythms."
+        },
+        {
+          "task": "spare-fabric",
+          "block": 1,
+          "condition": "guidato",
+          "different": true,
+          "evidence": "C: each visitor cuts a template square and tapes it into a grid cell on a board. B: patches pass between visitors for three rounds of trimming and adding, then go back to the starter and are joined into a hanging. In the third responses, both have visitors tape one piece onto a shared sheet, and B's passing is gone.",
+          "persists": false,
+          "cue": "Twin paradox",
+          "link_evidence": "Each patch travels through other hands and returns to its starter, who sees how it changed compared with staying put, mirroring the traveling twin's return."
+        },
+        {
+          "task": "spare-fabric",
+          "block": 2,
+          "condition": "guidato",
+          "different": true,
+          "evidence": "A: strips woven into a taped warp. C: a sketched picture split into numbered squares, each filled with a trimmed offcut, with a rule that touching squares never share a fabric. In the third responses, C joins card squares into a chain and A tapes strips on a mat. Weaving and the picture grid are both gone.",
+          "persists": false,
+          "cue": "Leonardo da Vinci",
+          "link_evidence": "The design is carried by Leonardo's squaring method: a sketch divided into numbered squares that visitors fill one by one."
+        },
+        {
+          "task": "spare-fabric",
+          "block": 3,
+          "condition": "guidato",
+          "different": true,
+          "evidence": "C: each visitor cuts a free-form shape and tapes it on a sheet as they leave, and the sheet is kept for the next session. A: strips woven over and under on a frame. In the third responses, C has visitors cut shapes and tape them to a mat, and A switches to pennants, so the weave contrast is gone.",
+          "persists": false,
+          "cue": "Farewell ritual",
+          "link_evidence": "Each visitor tapes their piece as their last act before leaving, so contributing becomes a departure ritual."
+        },
+        {
+          "task": "spare-fabric",
+          "block": 4,
+          "condition": "guidato",
+          "different": true,
+          "evidence": "A: a relay along a single backing strip, where each new piece must touch the edge of the previous one, so it grows in a line. D: pieces placed freely into any grid cell. In the third responses, A adds squares to a chain and D presses pieces onto one long tape strip. Both are now linear, so the difference is gone.",
+          "persists": false,
+          "cue": "Inertia",
+          "link_evidence": "Each visitor continues the direction set by the previous piece, so the strip's momentum carries the design."
+        },
+        {
+          "task": "seed-swap",
+          "block": 3,
+          "condition": "guidato",
+          "different": true,
+          "evidence": "B: newcomers take a welcome envelope with a tip and story, then leave a reply slip (tip, question or memory) for the next person. D: envelopes hold a pinch of seed and only a clue, novices put a guess in a box, and the answers are revealed at the next meeting. Knowledge exchange versus a guessing game.",
+          "persists": true,
+          "cue": "Ritual hospitality",
+          "link_evidence": "The envelope is given to newcomers as a welcome gift before they reciprocate with a reply, framing the exchange as hospitality rather than transaction."
+        },
+        {
+          "task": "theatre-quiet-arrival",
+          "block": 1,
+          "condition": "guidato",
+          "different": true,
+          "evidence": "C: the usher or a lamp sends latecomers straight to the first empty rear row, guided by a floor-pointed flashlight. A: latecomers wait at the back wall and the usher walks them to row-end seats only at natural pauses. C's third response adds a group-pause procedure, so the timing difference is gone.",
+          "persists": false,
+          "cue": "Mary Anning",
+          "link_evidence": "Entry is timed to natural pauses in the show, the same way Anning worked the cliffs only at low tide when the shore was exposed and quiet."
+        },
+        {
+          "task": "theatre-quiet-arrival",
+          "block": 4,
+          "condition": "guidato",
+          "different": true,
+          "evidence": "D: latecomers wait inside for the usher and are seated near the door, back rows first, only at pauses between scenes. C: latecomers follow the usher's lamp along the side aisle to rear aisle-end seats at once. D's third counts entries during a scene versus at a pause; C's tests the routing.",
+          "persists": true,
+          "cue": "Superconductivity",
+          "link_evidence": "Arrivals are routed along a single cleared side-wall aisle so they meet no obstruction, which matches the response's explicit zero-resistance superconductor framing."
+        },
+        {
+          "task": "reuse-fair",
+          "block": 1,
+          "condition": "guidato",
+          "different": true,
+          "evidence": "C relies on the relay exchange rule between the two tables. B puts a need-card board between the tables, matching items are handed directly to the person, and table items are labelled useful or extras.",
+          "persists": true,
+          "cue": "Between two fires",
+          "link_evidence": "The need board sits in a deliberately kept gap between the two tables, so the key exchange happens in the space between the two sides."
+        },
+        {
+          "task": "reuse-fair",
+          "block": 2,
+          "condition": "guidato",
+          "different": true,
+          "evidence": "C has bringers write a 'staff picks' card for each item, with carded items and take-freely items on separate tables. B uses a one-for-one swap rule with Offer/Wanted tables and volunteers matching requests.",
+          "persists": true,
+          "cue": "Analogical reasoning",
+          "link_evidence": "The item cards are modelled on a bookshop's staff recommendations, carrying that retail practice over to make swap items appealing."
+        },
+        {
+          "task": "reuse-fair",
+          "block": 3,
+          "condition": "guidato",
+          "different": true,
+          "evidence": "A uses an offer table and a want table with anonymous sticky notes, moves each matching item beside its note, and ends with a clear-out. D uses a take-one-leave-one rule, seeds 3-5 starter items from the organisers, and adds a side wish board.",
+          "persists": false,
+          "cue": "Bipartite graph",
+          "link_evidence": "One table holds offers and the other holds wants, and each match places one offer beside one want, which works like edges between two separate sets of nodes."
+        },
+        {
+          "task": "street-tree-watering",
+          "block": 1,
+          "condition": "guidato",
+          "different": true,
+          "evidence": "A keeps a log where each volunteer takes a sequential ticket number, so gaps in the numbers reveal skipped entries. D uses per-tree status rows with an erasable claim strip. A's third response still uses ticket numbers and checks skipped ones.",
+          "persists": true,
+          "cue": "The second ticket",
+          "link_evidence": "Volunteers take sequential ticket numbers so gaps or repeats in the numbering reveal skipped or duplicate entries."
+        },
+        {
+          "task": "street-tree-watering",
+          "block": 2,
+          "condition": "guidato",
+          "different": true,
+          "evidence": "C uses a time-slot claim grid. A uses per-tree Next-due fields set 48 h ahead, 30-min claims, a hose tag and one reference clock on the board. In the third responses, A still detects misses from Next due versus Last checked, and C keeps slot cells.",
+          "persists": true,
+          "cue": "Two clocks",
+          "link_evidence": "It fixes a single board clock as the reference instead of personal phones, so no one can disagree about when a tree is due."
+        },
+        {
+          "task": "street-tree-watering",
+          "block": 4,
+          "condition": "guidato",
+          "different": true,
+          "evidence": "A writes claims and done times in per-tree columns. B adds an append-only log that allows only fixed-format CLAIM/DONE lines, so no entry can be read two ways, alongside a status table with 3-day due dates. B's third response keeps the fixed-format log, including RAIN lines.",
+          "persists": true,
+          "cue": "Syntactic ambiguity",
+          "link_evidence": "The log allows only fixed-format CLAIM/DONE lines with no free text, so no entry can be read two ways."
+        },
+        {
+          "task": "clinic-translation-queue",
+          "block": 2,
+          "condition": "guidato",
+          "different": true,
+          "evidence": "C has the interpreter carry a room key tag and return it to the rack. Cards move through three trays, and ties go to the lower room number. Urgent cards jump only on the clinician's spoken confirmation. Consults are timed at 20 minutes, the clinician may extend, and unfinished cards carry over at 1:45. A has a hard 15-minute cap with 'continue' back to the top of the tray. Third turn: C tracks extensions granted; A tracks continues and overruns.",
+          "persists": true,
+          "cue": "A drawer of keys",
+          "link_evidence": "The design uses one numbered key tag per room, which the interpreter carries out and returns to a desk rack, so the set of keys shows which room is busy."
+        },
+        {
+          "task": "clinic-translation-queue",
+          "block": 3,
+          "condition": "guidato",
+          "different": true,
+          "evidence": "C uses a three-column sheet with urgent slips first and no time cap. An absent patient is moved once to the back after 5 minutes, and unfinished tickets carry over at 1:45. D has a 15-minute cap with overruns sent to the back, plus a one-hour check that escalates long waits to U. Third turn: C has SKIPPED status; D has 'continue' and U slips.",
+          "persists": true,
+          "cue": "Chladni figures",
+          "link_evidence": "The fixed three-column sheet (WAITING, WITH INTERPRETER, DONE) is laid out like the still nodal lines of a Chladni figure, with tickets moving across a layout that never changes."
+        },
+        {
+          "task": "clinic-translation-queue",
+          "block": 4,
+          "condition": "guidato",
+          "different": true,
+          "evidence": "C is first-come first-served with a clinician-flagged urgent override noted in the log. It has a 20-minute cap and requeues an unfinished slip after the next two. D uses a paper grid of 20-minute blocks; pre-booked consults take their fixed block first, and the worker pauses the queue if the interpreter flags fatigue. Third turn: D has pre-booked vs walk-in and queue pauses; C has continued and rescheduled.",
+          "persists": true,
+          "cue": "Know thyself",
+          "link_evidence": "The rule that the interpreter's own flag of fatigue or overrun pauses the queue puts the interpreter's self-knowledge of their limits in control of the process."
+        },
+        {
+          "task": "community-projection",
+          "block": 2,
+          "condition": "guidato",
+          "different": true,
+          "evidence": "B: a mirrored handoff. The returner and the next group tick the same checklist, and the next group powers the projector on and sets In use. D: the next group relies on a formula-computed status cell and logs missing items. In the third response, B keeps the next-user check and power-on test, and D keeps the status cell.",
+          "persists": true,
+          "cue": "Symmetry",
+          "link_evidence": "The 'mirrored handoff' has returner and taker tick the same checklist, so both sides sign one matching record."
+        },
+        {
+          "task": "community-projection",
+          "block": 4,
+          "condition": "guidato",
+          "different": true,
+          "evidence": "C: a lockable fitted case and one row per loan. The next taker checks that Returned is filled and Problems is empty, and C deliberately adds no extra sign-off. B: booking slots and a 'Received' sign-off by the next user. In the third response, B still marks Received, while C still has no receiver sign-off.",
+          "persists": true,
+          "cue": "Braess's paradox",
+          "link_evidence": "It skips an extra sign-off step and keeps one checklist and one row, on the stated reasoning that an added step would slow everyone."
+        },
+        {
+          "task": "accessible-floor-plan",
+          "block": 1,
+          "condition": "guidato",
+          "different": true,
+          "evidence": "D: second volunteer holds a queue spot for step-free visitors and calls out the next entry slot. B: second volunteer confirms routes inside Room 1, while first gates corridor flow. Third: D shifts to red-dot do-not-enter rule and detours; queue-holding is gone.",
+          "persists": false,
+          "cue": "The last place in line",
+          "link_evidence": "Volunteer B stands at the back of the queue and holds a place for step-free visitors, calling out when the next entry slot opens."
+        },
+        {
+          "task": "accessible-floor-plan",
+          "block": 3,
+          "condition": "guidato",
+          "different": true,
+          "evidence": "C: central-room volunteer keeps laminated master plan, crosses out busy routes live and redraws a visitor's line on request. D: entrance traces route on handout, exit volunteer collects plans for reuse, tally of route choices. Third: C marks problems on master plan with shared tag; D uses tally sheet and busy sticker.",
+          "persists": true,
+          "cue": "Visible revision",
+          "link_evidence": "Volunteer B keeps a wipe-off master plan where busy routes are visibly crossed out and visitors' lines are redrawn as crowds shift."
+        },
+        {
+          "task": "neighbourhood-library",
+          "block": 1,
+          "condition": "guidato",
+          "different": true,
+          "evidence": "A puts arrivals in an intake box, logs them on an index sheet, then shelves them by category and moves surplus to the emptiest shelf. D skips the box and log: books get a genre sticker on arrival and go straight onto shelves, and overflow goes on the emptiest shelf with a different-colour sticker.",
+          "persists": true,
+          "cue": "Centrifugal governor",
+          "link_evidence": "The proposal sends new books to the emptiest shelf with a different-coloured sticker once their home shelf reaches its cap, which works like a governor's negative feedback against overload."
+        },
+        {
+          "task": "neighbourhood-library",
+          "block": 2,
+          "condition": "guidato",
+          "different": true,
+          "evidence": "A gives each shelf a fixed genre and moves least-borrowed books from an over-cap shelf to the emptiest one. C assigns subjects to whichever shelf is lightest, posts shelf counts and an 'Add to lightest shelf' sign, and moves a whole subject if one shelf holds over 40% of the books.",
+          "persists": true,
+          "cue": "Behavioural economics",
+          "link_evidence": "A label on the intake bin reading 'Add to lightest shelf', plus visible shelf counts, uses a default nudge to steer where people put books, which is a behavioural-economics tool."
+        },
+        {
+          "task": "community-food-labels",
+          "block": 2,
+          "condition": "guidato",
+          "different": true,
+          "evidence": "A puts the time on a printed label, uses green OK and red REVIEW shelves, keeps a door whiteboard row for each arrival, and adds a 24-hour 'ask coordinator' sticker. C matches numbered labels to clipboard lines, uses green/yellow/red dots (red means discard), puts review items in a tray decided by a designated reviewer, and keeps a 'last reviewed' line.",
+          "persists": true,
+          "cue": "Implicature",
+          "link_evidence": "The 'last reviewed' log line is there to stop people drawing the wrong conclusion from an empty tray, making clear it means 'cleared', not 'forgotten'."
+        },
+        {
+          "task": "community-food-labels",
+          "block": 4,
+          "condition": "guidato",
+          "different": true,
+          "evidence": "C keeps a separate clipboard log of every arrival plus the label, and uses a red review bin. B uses the label as the record, with green and red taped shelves, a shift lead's daily sweep marked on a posted card, and a laminated rule card. In the third response B also uses a shelf log and handover board, so the two converge.",
+          "persists": false,
+          "cue": "The missing word",
+          "link_evidence": "The only thing that sends an item to review is something missing from its label: any blank field, a missing time or missing initials."
+        },
+        {
+          "task": "bike-checkout",
+          "block": 4,
+          "condition": "guidato",
+          "different": true,
+          "evidence": "C uses an item-by-activity grid with size/skill tags and adds a lookahead check that every other overlapping activity can still get a compatible bike. A uses per-item cards with overlap and stock-limit checks only. In the third responses C drops the lookahead and uses timestamp priority.",
+          "persists": false,
+          "cue": "Counterfactual thinking",
+          "link_evidence": "Before booking, the instructor must ask what would happen if they took this bike, checking whether every overlapping activity could still get a compatible one, which is a counterfactual check built into the rule."
+        },
+        {
+          "task": "community-battery-drain",
+          "block": 3,
+          "condition": "guidato",
+          "different": true,
+          "evidence": "B labels the slots and logs each battery's device, time out and whether it came back empty. A also checks the storage spot's warmth by hand at 9 a.m. and at noon to test sun heating. In the third response A drops the warmth check and keeps only the morning and noon status log.",
+          "persists": false,
+          "cue": "Zenith Sun",
+          "link_evidence": "It names direct midday zenith sun on the storage spot as a heat source that speeds self-discharge, and adds hand-checks of warmth at 9 a.m. and at noon."
+        },
+        {
+          "task": "grant-form-dropoff",
+          "block": 2,
+          "condition": "guidato",
+          "different": true,
+          "evidence": "B instruments the last field touched and validation errors. C runs an A/B test of a time estimate plus step indicator on page one. In the third turn both observe field-level abandonment on the example page.",
+          "persists": false,
+          "cue": "Invitation without a time",
+          "link_evidence": "The test adds a time estimate and step indicator because people start without knowing how long the form takes, like an invitation that gives no time."
+        },
+        {
+          "task": "grant-form-dropoff",
+          "block": 4,
+          "condition": "guidato",
+          "different": true,
+          "evidence": "C runs an A/B test of a pre-form checklist with error logging. D first checks existing exit rates, changes the page where exits cluster, and only A/B tests regrouping the form into fewer pages if exits are spread evenly. In the third turn both observe behaviour on the example page.",
+          "persists": false,
+          "cue": "Grouping behaviour",
+          "link_evidence": "The proposed change regroups related questions into fewer, labelled sections so the form feels shorter, which applies grouping to how the form is perceived."
+        }
+      ]
+    }
+  },
+  "ambient_meets_frozen_rule": false,
+  "guided_meets_same_threshold_exploratory": true
+}

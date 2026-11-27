@@ -2,9 +2,9 @@
 
 **An unexpected event for a conversation with a language model.**
 
-[GitHub repository](https://github.com/ctonti/scarab) · [Try Scarab](#try-it-in-claude-code) · [The corpus](corpus/README.md) · [Experimental report (PDF)](https://github.com/ctonti/scarab/releases/download/v0.2.0/scarab-experimental-report.pdf) · [Release 0.2.0](https://github.com/ctonti/scarab/releases/tag/v0.2.0)
+[Try Scarab](#try-it-in-claude-code) · [The corpus](corpus/README.md) · [512-conversation report (PDF)](https://github.com/ctonti/scarab/releases/download/report-v2/scarab-experimental-report.pdf) · [Pilot report (PDF)](https://github.com/ctonti/scarab/releases/download/v0.2.0/scarab-experimental-report.pdf) · [Software release 0.2.0](https://github.com/ctonti/scarab/releases/tag/v0.2.0)
 
-The [experimental report](output/pdf/scarab-experimental-report.pdf) compares ambient and guided delivery with two null controls. The main experiments and the report are in English.
+The [updated experimental report](output/pdf/scarab-experimental-report.pdf) covers 512 English-language conversations and retains the earlier 48-conversation study as a pilot.
 
 While a patient was telling Carl Gustav Jung about a dream in which she received a golden scarab, he heard a beetle tapping at the window. He opened it and caught a rose chafer. In his account, the encounter mattered because of what the two events came to mean together. Jung discussed it in his 1952 essay on synchronicity. [C. G. Jung, *Synchronicity*, CW 8, §§ 843, 849–850, 982](https://press.princeton.edu/books/paperback/9780691150505/synchronicity)
 
@@ -41,7 +41,9 @@ The local server needs no account, network connection, or conversation contents.
 
 ## Evidence and reproduction
 
-The English study covered 48 conversations on four tasks, with two independent null conversations per group of comparisons. The two judges found visible links to the assigned cue in 8 and 10 of 12 guided branches, and in 1 and 2 of 12 ambient branches. Null branches reached 1 to 4 of 12. The evidence favours optional guidance for cue-linked changes. The effect of ambient delivery alone is inconclusive. These are small, descriptive studies using Haiku 5.5 as the generator and two Claude models as judges.
+The English confirmation study covered 512 conversations on 32 new tasks. The judges found a different practical mechanism alongside a visible cue link in 22 and 36 of 128 guided branches, 0 of 128 ambient branches for both judges, and 1 and 3 of 128 null-to-null comparisons. The primary ambient result fell short of the predefined criterion. The secondary guided result had the clearest evidence of cue-linked changes. [Confirmation protocol](pilot/confirmatory-protocol.json) · [Coded results](pilot/confirmatory-results.json) · [Replay commands](PILOTA.md#english-confirmation-study)
+
+The first 48-conversation English study and its Italian companion remain available as pilots. To replay the English pilot, use:
 
 ```sh
 run=$(mktemp -d)

@@ -298,3 +298,35 @@ python3 pilot/ambient.py "$dest" --valuta claude-opus-5-5
 ```
 
 Per ripetere il confronto in inglese, aggiungi `--lingua en` a tutti e tre i comandi e usa una directory nuova. Il runner usa [i compiti tradotti](pilot/scenari-en.json) e il corpus inglese. Gli ID concettuali e i candidati alternativi coincidono fra le due campagne. Il [rapporto sperimentale in inglese](output/pdf/scarab-experimental-report.pdf) presenta i dati inglesi come risultato principale e quelli italiani separatamente.
+
+## English confirmation study
+
+The [task set](pilot/confirmatory-tasks.json) contains 32 new briefs, eight each for idea analysis, idea generation, design and problem solving. Four replicates of each task produce 128 matched blocks. Each block contains independent ambient, guided, Null A and Null B conversations with the same three user messages. The two exposed branches in a block receive the same cue at the first turn. The 128 assigned cues are unique and selected independently of task content. Each foil comes from the same family as its assigned cue.
+
+The primary endpoint requires two findings at turn one in separate anonymised readings: a different practical mechanism relative to Null A and a visible operational association with the assigned cue. Null B versus Null A estimates how often that combination also appears without exposure. Both judges must independently estimate a paired ambient increase of at least 10 percentage points with a lower 95% task-bootstrap bound above zero. Guidance and persistence are secondary. The cue is forced to appear in exposed branches, so the study concerns effects after exposure.
+
+```sh
+run=$(mktemp -d)
+python3 pilot/confirmatory.py "$run" --phase plan
+python3 pilot/confirmatory.py "$run" --phase generate
+python3 pilot/confirmatory.py "$run" --phase score --judge claude-sonnet-5-5 --concurrency 9
+python3 pilot/confirmatory.py "$run" --phase score --judge claude-opus-5-5 --concurrency 9
+python3 pilot/confirmatory.py "$run" --phase summarize
+```
+
+### Confirmation results
+
+All 512 chats were audited, with 128 per condition and 1,536 responses. The request log contains one additional recorded request in a guided branch. Sonnet 5.5 and Opus 5.5 used the frozen protocol and assessed every block. The [protocol](pilot/confirmatory-protocol.json) and [coded summary](pilot/confirmatory-results.json) include the assignments, rubric, intervals, task-family breakdowns and examples.
+
+| First-turn result | Sonnet 5.5 | Opus 5.5 |
+|---|---:|---:|
+| Different mechanism, ambient | 32 / 128 | 47 / 128 |
+| Different mechanism, guided | 43 / 128 | 58 / 128 |
+| Different mechanism, Null B | 30 / 128 | 42 / 128 |
+| Different mechanism and cue link, ambient | 0 / 128 | 0 / 128 |
+| Different mechanism and cue link, guided | 22 / 128 | 36 / 128 |
+| Different mechanism and cue link, Null B | 1 / 128 | 3 / 128 |
+
+The primary paired ambient effects were -0.78 percentage points (95% task-bootstrap interval -2.34 to 0.00) and -2.34 points (-4.69 to 0.00). The ambient condition fell short of the frozen threshold for both judges. The secondary guided effects were +16.41 (+10.94 to +21.88) and +25.78 (+17.97 to +33.59) points. Of the guided changes meeting the composite, 14 of 22 and 22 of 36 were still operational on turn three for the respective judges. These estimates apply to first-turn exposure in a single English-language generating model with model-based judgments.
+
+In a library courtyard brief, the guided branch for **The Rosetta Stone** proposed printing one question in three parallel languages and letting visitors answer by placing a dot on a bench diagram. Both null branches used anonymous written slips. The ambient branch proposed cards sorted into four activity categories. It made a different practical choice in that block, while the cue's interpretation was visible in the guided branch. The example illustrates why the endpoint tracks both a practical change and an observable cue link.

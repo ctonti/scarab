@@ -1,0 +1,170 @@
+{
+  "idea_analysis": {
+    "museum-late-night": [
+      "A town museum is considering one late opening per month to reach residents who work daytime hours. It can pay for one extra staff shift but has no budget for advertising. Identify the assumption most likely to make the idea fail and design one small test of it.",
+      "On the trial night, attendance doubles, but most visitors are existing members. Adapt your test to tell whether the idea reaches the intended audience.",
+      "State the exact observation you would collect and a rule for whether to continue, revise, or end the trial."
+    ],
+    "reusable-delivery-crate": [
+      "A bakery proposes reusable crates for deliveries to eight nearby cafes. The van already makes one route every morning and has limited space. Assess the most fragile assumption and choose one two-week test.",
+      "Two cafes can return crates only in the afternoon, and the bakery cannot add a route. Update your proposed test.",
+      "Write the test instructions for the driver and the decision criterion for the bakery."
+    ],
+    "building-tool-rack": [
+      "Residents of a 24-flat building want to share a few gardening tools using an unattended rack in the entrance. They have one volunteer and no booking software. Identify the failure mode you would investigate first and design a reversible trial.",
+      "In the first week most tools come back, but one important tool is almost never available when someone needs it. Adapt your test.",
+      "Specify the smallest change to trial next week and what would count as evidence for keeping it."
+    ],
+    "street-vendor-directory": [
+      "A local association wants to print a street-vendor directory that will help people visit lesser-known stalls. It can make one print run and has no ability to track people online. Assess the idea's most important uncertain premise and propose a small test.",
+      "Stallholders report more visitors overall, but several of the least-known stalls report no change. Adapt the test.",
+      "Specify how the association would compare outcomes and decide whether to print a larger run."
+    ],
+    "school-repair-day": [
+      "A school wants to swap one annual fundraising fair for a volunteer repair day. It has space for five tables and can ask families only one question in advance. Identify the riskiest assumption and design one way to test it before committing.",
+      "Most families say they would attend, but few say what they might bring. Refine the trial within the same constraints.",
+      "Write the single question and the observable threshold that would let the school decide."
+    ],
+    "refill-station": [
+      "A station cafe wants to install a water refill point to reduce disposable cups. The counter is busy and there is room for one fixture. Identify one hidden assumption and a reversible check that would support or challenge it.",
+      "People refill bottles but cup orders do not fall during the first few days. Adapt the check to distinguish substitution from additional demand.",
+      "Give staff a short observation schedule and specify what result would change the decision."
+    ],
+    "skill-exchange": [
+      "A co-working space proposes a free, informal skill exchange among its members. The coordinator can spend 15 minutes a week and the space has no extra rooms. Assess the proposal and design a trial for the biggest uncertainty.",
+      "Many members offer help, but requests remain rare. Adjust the trial without increasing the coordinator's workload.",
+      "State one rule for running the trial and one observation that would justify continuing it."
+    ],
+    "evening-bus": [
+      "A rural community is considering moving one scheduled bus departure 45 minutes later. It cannot add a trip. Assess the assumption that matters most and choose one low-cost way to test it.",
+      "The later trip attracts more riders, but several passengers of the previous trip stop using the service. Adapt your evaluation.",
+      "Specify how the community should record the trade-off and what would count as a reason to keep the change."
+    ]
+  },
+  "idea_generation": {
+    "community-bench": [
+      "A library courtyard has three fixed benches and one noticeboard. It needs an optional, quiet way for neighbours to learn something about people who use the space. No event, staff time or changing the benches. Propose one idea and explain its mechanism.",
+      "The busiest visitors stay for three minutes and half the noticeboard must be kept clear. Adapt the idea.",
+      "Give the librarian a one-afternoon setup plan and one sign that people are engaging without pressure."
+    ],
+    "market-crate-return": [
+      "A street market wants customers to return borrowed produce crates. The market runs one morning a week, stalls share one entrance, and nobody can collect a cash deposit. Propose one workable mechanism.",
+      "A quarter of customers buy from two stalls and leave through a side exit. Retain your main idea while accommodating this.",
+      "Write the smallest trial setup for next Saturday and one observable behaviour to count."
+    ],
+    "waiting-room-messages": [
+      "A health centre wants its waiting area to feel less isolating. It can use one wall and paper only. Participation must be optional and no health or personal details should be collected. Propose one concrete activity.",
+      "The wall is partly hidden from seated visitors and cleaning staff remove loose items daily. Adapt the activity.",
+      "Specify exact instructions for signage and how the centre would tell whether the activity was used."
+    ],
+    "spare-fabric": [
+      "A community sewing club has a box of mismatched fabric offcuts and one open afternoon. It wants first-time visitors to create a shared result without needing sewing experience. It has scissors and tape. Propose one mechanism.",
+      "Some visitors can stay only five minutes and the club cannot display the product on a wall. Adapt the idea.",
+      "Give a step-by-step launch plan and one way to observe whether first-time visitors can join unaided."
+    ],
+    "train-platform": [
+      "A local station wants passengers to find the car with available space, using only standing information boards and no live data feed. Staff cannot give individual instructions. Propose one low-cost idea.",
+      "Crowding differs on rainy days and the shortest trains sometimes replace longer ones. Adapt your mechanism.",
+      "Describe one weekday trial and what observation would show that boarding behaviour changed."
+    ],
+    "seed-swap": [
+      "A community garden wants to include novices in its seed exchange. It has one table, ten labelled envelopes and no internet on site. Propose one idea that invites participation without requiring people to bring seeds.",
+      "The most familiar varieties are all taken in the first half hour. Adapt the idea within the same resources.",
+      "Write the instructions for the table and a way to tell whether novices took part."
+    ],
+    "theatre-quiet-arrival": [
+      "A small theatre wants late arrivals to find places with fewer interruptions. Seating is unreserved and there is one usher, a dim entrance and a paper sign. Propose one mechanism.",
+      "A group of six arrives five minutes late, and the usher is helping someone else. Adapt the idea.",
+      "Give the setup and the observable event you would count to see whether interruptions fell."
+    ],
+    "reuse-fair": [
+      "A neighbourhood swap fair needs people to take useful items as well as bring them. It has two folding tables, a single room and a two-hour slot. No fees and no registration. Propose one concrete idea.",
+      "During the first hour one table fills with items that few visitors choose. Adapt the idea.",
+      "State what the organisers should change for the next session and how to measure uptake."
+    ]
+  },
+  "design": {
+    "sound-booth": [
+      "A media room has one sound booth, two microphones and six teams that book short sessions. Design a booking rule that leaves room for urgent sessions and limits idle time. Only a shared calendar is available.",
+      "An urgent team needs 20 minutes, but a scheduled team is still using the booth and two vacant slots are split into ten-minute gaps. Adapt the rule.",
+      "Write the rules as a checklist that any team can follow and one audit measure."
+    ],
+    "street-tree-watering": [
+      "A block of residents shares one hose and has six newly planted street trees. Volunteers come at irregular times and can leave marks on one weatherproof board. Design a coordination system that avoids missed and duplicate watering.",
+      "It rains in the morning, and one volunteer can record a visit but cannot check all six trees. Adapt the system.",
+      "Write the board layout and rules for ambiguous entries. State how to detect a missed tree."
+    ],
+    "clinic-translation-queue": [
+      "A community clinic has one interpreter available for a two-hour session. Several consultations may need help and their start times vary. Design a handoff and queue rule using only paper and an existing desk worker. Avoid collecting patient identities in a shared display.",
+      "Two consultations need the interpreter at once and one appointment is about to end. Adapt your rule.",
+      "Specify exactly what goes on the queue card and what a supervisor can count at the end of the session."
+    ],
+    "community-projection": [
+      "A community hall lends one projector to six groups. Equipment changes hands without staff present. Design a reliable return and next-user handoff using only a case, a label and a shared spreadsheet.",
+      "The next group needs the projector in ten minutes and the spreadsheet says it was returned, but one cable is missing. Adapt your rule.",
+      "Write the concrete handoff instructions and an audit to distinguish missing returns from missing components."
+    ],
+    "accessible-floor-plan": [
+      "A pop-up exhibition occupies three rooms entered through a narrow corridor. Design a low-cost way for visitors to find a quieter or step-free route using only a printed floor plan and two volunteers.",
+      "One room becomes busy and the quieter route temporarily shares the entrance corridor. Adapt the design.",
+      "Write the floor-plan legend and walk-through procedure for checking the route before opening."
+    ],
+    "neighbourhood-library": [
+      "A tiny free library has three shelves and books arrive without records. Design a process that keeps books easy to browse and prevents one shelf from becoming unusable. A caretaker can visit twice a week.",
+      "A box of 25 books arrives on a rainy day and there is no dry storage outside. Adapt the process.",
+      "Write the labels and the weekly routine. State one sign the arrangement needs revision."
+    ],
+    "community-food-labels": [
+      "A neighbourhood shared pantry uses one fridge, printed labels and rotating volunteers. Design a visible system for recording arrival times and separating items that need review. Use only these resources.",
+      "Two bags arrive with unclear labels just before a volunteer change. Adapt the system so the incoming volunteer knows what needs review.",
+      "Write the label fields and the start-of-shift checklist, including one way to catch a missing entry."
+    ],
+    "bike-checkout": [
+      "A youth centre shares four bicycles and two helmets across eight scheduled activities. Design a paper checkout rule that prevents incompatible bookings and lets instructors swap assignments.",
+      "One helmet is temporarily unavailable and two groups arrive at once. Adapt the rule.",
+      "Give the checkout sheet headings and an exception rule staff can apply without a meeting."
+    ]
+  },
+  "problem_solving": {
+    "co-op-lost-crates": [
+      "A food co-op repeatedly loses delivery crates even though staff record outgoing and returning totals. Give two plausible explanations and outline one cheap observation that would distinguish them.",
+      "Outgoing totals match across sheets for one day, but return records disagree between the morning and evening shifts. Refine the proposed observation.",
+      "Write the data fields to record next week and what findings would support each explanation."
+    ],
+    "classroom-material-delays": [
+      "A school workshop repeatedly runs out of materials mid-session despite having enough stock in the building. There are four groups and one supply cupboard. Give two plausible explanations and a one-session test that can distinguish them.",
+      "Two groups run out at the same time in the next session, but only one requested extra materials early. Adapt the test.",
+      "Write the recording sheet and the decision rule for the first intervention."
+    ],
+    "charity-no-shows": [
+      "A charity's workshop registration list is full, but half the seats usually go empty. It can use its existing email and one room, with no new software. Give two explanations and propose one quick test to discriminate between them.",
+      "A reminder improves reply rates yet attendance remains unchanged. Adapt your test.",
+      "Specify which two observable outcomes would lead to different next actions."
+    ],
+    "community-battery-drain": [
+      "A makerspace has a shared set of rechargeable batteries that are often empty by midday, even though someone charges them overnight. Give two plausible causes and one observation plan requiring no new instruments.",
+      "In the next check, batteries from two different drawers behave differently, but the labels are inconsistent. Adapt your plan.",
+      "State how to log observations for two days and what would distinguish the causes."
+    ],
+    "bus-stop-confusion": [
+      "Passengers at a temporary bus stop frequently walk to the old post, even though a replacement notice is installed. Give two plausible explanations and a one-hour observation that could separate them.",
+      "People read the new notice, but several still return to the old post after waiting. Adapt your test.",
+      "Write the observer's sheet and two observations that imply different remedies."
+    ],
+    "grant-form-dropoff": [
+      "A neighbourhood grant form gets many starts and few submissions. The team has a count per page and can make one change. Give two plausible causes and propose a test that would inform that choice.",
+      "The largest drop-off moves to a different page when a required example is added. Adapt the diagnosis.",
+      "State one observation to collect next and which change to prioritise for each possible result."
+    ],
+    "lost-meeting-actions": [
+      "A volunteer committee agrees on actions during meetings, but few actions are recorded or completed the following week. It already has one shared text document. Give two explanations and a test for the next meeting.",
+      "Action owners are recorded but the same actions are repeatedly deferred. Revise your test.",
+      "Write the fields to log and the rule linking the observations to a next step."
+    ],
+    "queue-at-school-gate": [
+      "At school pickup the queue sometimes blocks a footpath despite there being few cars. The school has one observer and no budget. Give two possible explanations and a short observation that distinguishes them.",
+      "The blockage occurs again while two nearby waiting spaces are visibly empty. Refine the observation.",
+      "Write the observation points, the time window, and a decision tied to each explanation."
+    ]
+  }
+}

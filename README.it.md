@@ -1,6 +1,6 @@
 # Scarab
 
-[English](README.md) · [Repository GitHub](https://github.com/ctonti/scarab) · [Rapporto sperimentale (PDF)](https://github.com/ctonti/scarab/releases/download/v0.2.0/scarab-experimental-report.pdf) · [Corpus e famiglie](corpus/README.md) · [Licenza MIT](LICENSE)
+[English](README.md) · [Repository GitHub](https://github.com/ctonti/scarab) · [Rapporto su 512 conversazioni (PDF)](https://github.com/ctonti/scarab/releases/download/report-v2/scarab-experimental-report.pdf) · [Studio pilota (PDF)](https://github.com/ctonti/scarab/releases/download/v0.2.0/scarab-experimental-report.pdf) · [Corpus e famiglie](corpus/README.md) · [Licenza MIT](LICENSE)
 
 Mentre una paziente raccontava a Carl Gustav Jung di avere ricevuto in sogno uno scarabeo d’oro, lui sentì un insetto urtare il vetro. Aprì la finestra e prese una cetonia. Nel racconto di Jung, l’episodio acquista significato dall’incontro fra il sogno e ciò che accade nella stanza. [Jung, *Sincronicità*, Opere vol. 8, §§ 843, 849–850 e 982](https://press.princeton.edu/books/paperback/9780691150505/synchronicity)
 
