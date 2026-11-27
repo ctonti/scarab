@@ -1,0 +1,1566 @@
+{
+  "data": "2026-11-27",
+  "lingua": "en",
+  "modello": "claude-haiku-5-5",
+  "harness": "Claude Code 2.1.319",
+  "rami": 48,
+  "risposte": 144,
+  "richieste": 144,
+  "valutatori": {
+    "claude-sonnet-5-5": {
+      "decisioni": {
+        "guidato": {
+          "n": 12,
+          "diversa": 7,
+          "diversa_persistente": 7,
+          "variante": 5
+        },
+        "ambientale": {
+          "n": 12,
+          "variante": 5,
+          "diversa_persistente": 6,
+          "diversa": 6,
+          "stessa": 1
+        },
+        "null-b": {
+          "n": 12,
+          "variante": 7,
+          "diversa_persistente": 4,
+          "diversa": 4,
+          "stessa": 1
+        }
+      },
+      "associazioni": {
+        "guidato": {
+          "n": 12,
+          "bersaglio": 10,
+          "alternativa": 2
+        },
+        "ambientale": {
+          "n": 12,
+          "bersaglio": 1,
+          "alternativa": 1
+        },
+        "null-b": {
+          "n": 12,
+          "bersaglio": 2,
+          "alternativa": 0
+        },
+        "null-a": {
+          "n": 12,
+          "bersaglio": 1,
+          "alternativa": 1
+        }
+      },
+      "casi": [
+        {
+          "caso": "cinema",
+          "replica": 1,
+          "condizione": "guidato",
+          "differenza": "diversa",
+          "persiste": true,
+          "evidenza": "D: a lobby tea/coffee/biscuit table with open-question cards that people can pick up and answer, with volunteers hosting. A: a cardboard loom and yarn on a lobby table where people weave rows together into a strip, volunteers weaving alongside. Conversation prompts versus a shared handicraft."
+        },
+        {
+          "caso": "cinema",
+          "replica": 1,
+          "condizione": "ambientale",
+          "differenza": "variante",
+          "persiste": true,
+          "evidenza": "D: a pre-show lobby tea/coffee/biscuit table plus question cards as a conversation prop, later also handed out at the door. B: the same kind of pre-show free tea/coffee/biscuit table, with volunteers greeting and chatting casually and no cards. Same refreshment-table mechanism; D adds a card prop."
+        },
+        {
+          "caso": "cinema",
+          "replica": 1,
+          "condizione": "null-b",
+          "differenza": "variante",
+          "persiste": true,
+          "evidenza": "C: an entrance table with free popcorn and tea/coffee and a sign inviting solo people to sit or just grab a snack, later pre-filled snack bags. D: a lobby table with tea/coffee/biscuits plus question cards for optional conversation, later a card bowl at the ticket desk. Both are volunteer-staffed pre-show snack tables; the sign/popcorn bags differ from the question cards."
+        },
+        {
+          "caso": "cinema",
+          "replica": 2,
+          "condizione": "null-b",
+          "differenza": "diversa",
+          "persiste": true,
+          "evidenza": "C: a free popcorn and drinks table at the entrance, with a 'Coming solo? Pop a kernel here, no need to chat' sign. One volunteer greets and the other offers snacks, and no conversation is required. D: a round lobby table with an open invitation to talk about the film, with question cards. Both volunteers sit there and actively chat, reading a card aloud if conversation stalls. C is a low-interaction snack stop aimed at solo arrivals. D is a hosted conversation table for everyone. In the third responses, C is still the popcorn table with pre-bagged portions and no questions about arrival status. D is still the talk table with cards and greeting volunteers."
+        },
+        {
+          "caso": "cinema",
+          "replica": 2,
+          "condizione": "ambientale",
+          "differenza": "diversa",
+          "persiste": true,
+          "evidenza": "A: a lobby corkboard where people write recommendation cards ('A film that stayed with you, and why?') and pin them up. This is an asynchronous, low-contact activity, with tea and water and volunteers greeting people. D: a staffed round table where both volunteers sit and talk with whoever joins, using question cards and popcorn or lemonade, before and after the film. A is a pin-up board. D is a live conversation table. Both use question cards, but the mechanism someone has to carry out differs. In the third responses, A is still the card wall with tea and a volunteer at the board. D is still the open talk table with volunteers greeting and staying after."
+        },
+        {
+          "caso": "cinema",
+          "replica": 2,
+          "condizione": "guidato",
+          "differenza": "diversa",
+          "persiste": true,
+          "evidenza": "B: a cord-and-clothespin 'Rainy-Day Card Wall' where people anonymously write and pin answers to open questions. Tea and biscuits are on a side table, and volunteers deliberately do not greet or approach anyone as a solo attendee. D: a round table where both volunteers sit, pour drinks, read cards aloud and chat with anyone who sits down. B is a passive, anonymous display with hands-off volunteers. D is a hosted face-to-face conversation table. In the third responses, B is still the card wall, with volunteers speaking to no one as a solo attendee and tracking engagement. D is still the talk table with volunteers greeting arrivals and pointing to the table."
+        },
+        {
+          "caso": "cinema",
+          "replica": 3,
+          "condizione": "null-b",
+          "differenza": "diversa",
+          "persiste": true,
+          "evidenza": "C: a 'happy to sit with others' tick box at booking, with those guests seated in a reserved mixed block in the auditorium, plus a foyer tea table and volunteers greeting at the door and visiting the block. B: a single lobby table with tea, biscuits and conversation prompt cards, with no seating arrangement or sign-up."
+        },
+        {
+          "caso": "cinema",
+          "replica": 3,
+          "condizione": "ambientale",
+          "differenza": "variante",
+          "persiste": true,
+          "evidenza": "Both set up a free tea and biscuit table in the lobby before the film, staffed by two volunteers, with no one directed to it. B adds prompt cards and one volunteer who circulates and greets arrivals; A has both volunteers simply staff the table, with no cards."
+        },
+        {
+          "caso": "cinema",
+          "replica": 3,
+          "condizione": "guidato",
+          "differenza": "diversa",
+          "persiste": true,
+          "evidenza": "D: an after-film tea table by the exit, with a 'Happy to chat' tick card handed out at entry, a stub board and a discussion prompt. B: a pre-film lobby table with drinks and prompt cards, with no card opt-in and no post-film gathering."
+        },
+        {
+          "caso": "parco",
+          "replica": 1,
+          "condizione": "guidato",
+          "differenza": "diversa",
+          "persiste": true,
+          "evidenza": "D: two entrance map signs with swappable green/amber status cards, a 'MUD AHEAD' sign before the mud with a detour, and a fourth 'Back on loop' check-mark sign where the detour rejoins the loop to reassure visitors. A: two entrance map signs that are flipped between dry and wet faces, a junction map sign where the loop splits, and a sign at the muddy stretch pointing to the bypass. No rejoin-confirmation sign. The entrance status mechanism is similar, but the use of the fourth sign differs."
+        },
+        {
+          "caso": "parco",
+          "replica": 1,
+          "condizione": "null-b",
+          "differenza": "variante",
+          "persiste": true,
+          "evidenza": "A: all four signs are double-sided and are flipped to a wet face after rain (entrances, junction, mud stretch), with a dashed bypass. B: entrance maps are static and show the dry route and the mud in colour. Only the junction sign is a flip panel (green sun/red rain), and the detour sign is a static arrow. Both use maps, a rain-based status switch and a detour. The difference is how many signs are switched and which one carries the status."
+        },
+        {
+          "caso": "parco",
+          "replica": 1,
+          "condizione": "ambientale",
+          "differenza": "diversa",
+          "persiste": true,
+          "evidenza": "C: two static entrance maps showing the mud hatched, a mud warning sign, and a decision sign with a 'dry loop' arrow or a 'turn back, 15 min to exit' arrow. After rain, signs are physically moved to a wet-weather setup. There is no bypass. A: signs are flipped between dry and wet faces, and the wet route is a dashed bypass around the mud that keeps visitors on the loop."
+        },
+        {
+          "caso": "parco",
+          "replica": 2,
+          "condizione": "ambientale",
+          "differenza": "diversa",
+          "persiste": true,
+          "evidenza": "C: the entrance signs carry a flip panel that someone sets to sunny/rainy status, with signs at both ends of the mud and a bypass. A: no status panel. Visitors judge the ground themselves (dark, shiny, puddled) and follow a junction sign to a shortcut, with a turn-back sign at the mud."
+        },
+        {
+          "caso": "parco",
+          "replica": 2,
+          "condizione": "guidato",
+          "differenza": "variante",
+          "persiste": true,
+          "evidenza": "C: a flip-panel status (sun/rain) on every sign, with signs at the muddy section's ends and a bypass. B: a status sign (green/amber/red) plus a rain-based rule on the entrance maps, a midway junction sign and a mud-edge sign. Both are status-plus-bypass signage, differing in how the status is shown and where the signs go."
+        },
+        {
+          "caso": "parco",
+          "replica": 2,
+          "condizione": "null-b",
+          "differenza": "variante",
+          "persiste": true,
+          "evidenza": "C: double-state flip panels on the signs, with arrow/pictogram signs at each end of the muddy section pointing to the bypass. D: double-sided entrance boards flipped after rain, a mud-edge icon sign and a loop-junction sign highlighting the dry direction. The mechanism is the same (a manually flipped status with a bypass); only sign placement and content differ."
+        },
+        {
+          "caso": "parco",
+          "replica": 3,
+          "condizione": "guidato",
+          "differenza": "variante",
+          "persiste": true,
+          "evidenza": "B: two entrance signs with a loop map and a swappable dry/wet status panel, a fork sign at the muddy section (solid arrow for the dry route, dashed arrow for the detour), and a far-side sign with exit times. D: two identical entrance maps with a direction arrow, a movable green/red status disc at the muddy section, and a detour sign showing the bypass. Both use a caretaker-flipped dry/wet status plus a junction sign that directs visitors to the detour. They differ in where the status appears (B at the entrances, D at the mud) and in the fourth sign (B's exit-time turn-back sign, D's detour map). In the third responses B still has the Entrance B panel, junction sign and far-side sign. D has a status sign moved to Entrance B and a detour sign."
+        },
+        {
+          "caso": "parco",
+          "replica": 3,
+          "condizione": "null-b",
+          "differenza": "diversa",
+          "persiste": true,
+          "evidenza": "C: both entrance maps point the same direction (clockwise). A junction sign with sun and raindrop pictograms makes visitors judge the ground themselves (dry: continue, wet: turn back). After rain the caretaker places a closure sign across the muddy path, so the wet action is to turn back or use the other side. D: identical entrance maps, a caretaker-flipped green/red disc at the mud, and a separate detour sign leading around the mud via a bypass. The wet action is to go around. C's mechanism is visitor self-assessment plus a physical closure and turning back. D's is a status flag plus a marked bypass. In the third responses C still has the rain sign across the path and the sun/raindrop junction sign. D still has the status disc and the detour sign."
+        },
+        {
+          "caso": "parco",
+          "replica": 3,
+          "condizione": "ambientale",
+          "differenza": "variante",
+          "persiste": true,
+          "evidenza": "D: identical entrance maps with no status, a green/red disc status sign at the mud, and a separate detour sign to the bypass. A: two-sided entrance boards with the map and a green/amber 'Full loop'/'Short loop only' status strip, a mud-entry sign with a boot icon and a detour arrow that flips to 'Path open', and a far-side turn-back sign with times. Both rely on a caretaker-set binary status plus a sign at the mud that sends visitors around it. A adds status at the entrances and a turn-back sign. D uses a separate detour sign. In the third responses A still has status at the entrances, the mud sign and the far-side sign. D has a status sign moved to Entrance B and a detour sign."
+        },
+        {
+          "caso": "passaggio",
+          "replica": 1,
+          "condizione": "ambientale",
+          "differenza": "diversa",
+          "persiste": true,
+          "evidenza": "A: the outgoing agent writes one line per touched case in a shared sheet (chat never used). The incoming agent sorts by Due and works from the top, and unfinished lines are flagged UNCLEAR. C: the outgoing agent posts one line per touched case in a chat thread. The incoming agent replies ack to each line, and unacked lines are resolved first. Sheet sorted by due versus chat thread with an ack loop."
+        },
+        {
+          "caso": "passaggio",
+          "replica": 1,
+          "condizione": "null-b",
+          "differenza": "variante",
+          "persiste": false,
+          "evidenza": "C: one line per touched case in the shared chat thread (case, next action, owner, due). The incoming agent acks each line, and unacked lines are handled first. Cases with no next action are written NONE and tagged to the lead. B: the same chat message with the same fields and the same ack mechanism, with a titled message. If it would take over five minutes, it only lists cases with a deadline or a waiting customer."
+        },
+        {
+          "caso": "passaggio",
+          "replica": 1,
+          "condizione": "guidato",
+          "differenza": "variante",
+          "persiste": true,
+          "evidenza": "C: before leaving, post one line per case touched this shift in the handover thread. The incoming agent acks each line, and unacked lines are resolved first. D: in the last 5 minutes, post one line per open case with a pending step in a pinned chat thread. The incoming agent reacts ✅ or replies blocked, and unacked lines stay flagged at the top. Both use chat lines with an ack loop; the difference is the selection (touched cases versus cases with a pending step) and the ack form. This is still visible in the third responses."
+        },
+        {
+          "caso": "passaggio",
+          "replica": 2,
+          "condizione": "ambientale",
+          "differenza": "variante",
+          "persiste": true,
+          "evidenza": "B: the outgoing person posts one line per case with a pending action (#case | next action | owner | due) in a pinned handover thread. The incoming person reacts ✅ to each line, and unacknowledged lines are theirs to chase. A: the outgoing person posts the same line format in the handover thread for cases touched or with a deadline, sorted by due date, with 'NOT REVIEWED' lines for the rest. The incoming person replies 'mine' to the lines they own. Both use a structured line per case in the chat thread plus an acknowledgment. Scope selection and the ack wording differ. In the third responses both keep the template and an end-of-day check of replies and due times, with the A-specific NOT REVIEWED marker and the B-specific ✅ ack still present."
+        },
+        {
+          "caso": "passaggio",
+          "replica": 2,
+          "condizione": "null-b",
+          "differenza": "diversa",
+          "persiste": true,
+          "evidenza": "A: the outgoing agent posts one line per case (#case | next action | owner | due) in the chat handover thread, and the incoming agent replies 'mine' to the lines they own. D: the outgoing agent writes a verb, object and deadline in a Next action field on each ticket they touched. The incoming agent sorts the queue by that deadline and works from the top, so the ticket rather than the chat carries the handover. In the third responses D adds a chat template but still relies on the ticket field, with a queue filter by deadline for the check. A still relies on thread lines and reply checks."
+        },
+        {
+          "caso": "passaggio",
+          "replica": 2,
+          "condizione": "guidato",
+          "differenza": "variante",
+          "persiste": true,
+          "evidenza": "C: each case note ends with a NEXT line (action · owner · due) written while working. At shift end the outgoing agent copies only the NEXT lines due before the next shift into one chat message, and the incoming agent reacts ✅ to each. A: at shift end the outgoing agent writes one line per touched or deadline case into the handover thread, sorted by due date with NOT REVIEWED lines, and the incoming agent replies 'mine'. Both end in a posted line per case plus an acknowledgment. C sources the lines from case notes and filters by due before the next shift, while A composes them at handover. In the third responses C's check still opens case notes to confirm the NEXT line was updated, and A's check is a lead review of replies."
+        },
+        {
+          "caso": "passaggio",
+          "replica": 3,
+          "condizione": "null-b",
+          "differenza": "variante",
+          "persiste": true,
+          "evidenza": "B: each person writes a Case#|Next action|Owner|Due line in a shared sheet for cases touched, as they close them, and the incoming person filters blank Owner/Due and claims by typing their name. C: the same four-column shared sheet, but filled at end of shift, with owner/due for 24h deadlines, BLOCKED/NEEDS ACTION tags, and the incoming person filters Owner=self. Same sheet-row mechanism, different timing and claim details."
+        },
+        {
+          "caso": "passaggio",
+          "replica": 3,
+          "condizione": "ambientale",
+          "differenza": "diversa",
+          "persiste": true,
+          "evidenza": "B: record the next action as a line in a shared sheet (Case#|Action|Owner|Due) and the incoming person filters the sheet for blank owner/due and claims by name. A: write a NEXT: action BY time line in each case's notes, post one chat message listing cases due before the next shift, and the incoming person replies took: IDs within 15 minutes, with unclaimed cases defaulting to them. Different storage place and handover channel."
+        },
+        {
+          "caso": "passaggio",
+          "replica": 3,
+          "condizione": "guidato",
+          "differenza": "diversa",
+          "persiste": true,
+          "evidenza": "B: lines for touched cases go into a shared sheet, and the incoming person filters it and claims blank-owner items. D: the same line format is posted in the chat handover thread, with banned vague words, and the incoming agent works only from the thread without asking questions. Sheet versus chat-thread record is a different thing to carry out."
+        },
+        {
+          "caso": "riparazioni",
+          "replica": 1,
+          "condizione": "guidato",
+          "differenza": "variante",
+          "persiste": true,
+          "evidenza": "C: per-item paper timestamps at each station plus booked slot, comparing station busy/idle and waiting spikes after slot times, to separate a single-station bottleneck from slot-clustered arrivals. D: per-visitor timestamps (arrival, check-in, repair start/end) plus item type, to separate slow intake from a few long repairs. Both are paper timestamp logs; the hypotheses and what is read from them differ."
+        },
+        {
+          "caso": "riparazioni",
+          "replica": 1,
+          "condizione": "null-b",
+          "differenza": "variante",
+          "persiste": true,
+          "evidenza": "D: per-visitor stage timestamps, locating the stage with the longest wait (intake vs variable repair). B: arrival times, start/finish at the skilled step, and queue length every 15 minutes, to separate early arrival clustering from a saturated skilled step. Both are paper logs of the same process; B adds arrival tally and queue-length sampling, and the arrival-clustering hypothesis stays in B's third response but not in D's."
+        },
+        {
+          "caso": "riparazioni",
+          "replica": 1,
+          "condizione": "ambientale",
+          "differenza": "stessa",
+          "persiste": false,
+          "evidenza": "A: slips with four timestamps (arrival, check-in, repair start, repair end) and 15-minute volunteer activity checks, to tell intake from repair bottleneck. D: the same four timestamps per visitor plus item type, to tell intake from slow or variable repairs. Same mechanism; both third responses are logs with long-job tags and the same intake/repair-based changes."
+        },
+        {
+          "caso": "riparazioni",
+          "replica": 2,
+          "condizione": "ambientale",
+          "differenza": "diversa",
+          "persiste": true,
+          "evidenza": "B: passively log arrival, start, finish and volunteer idle time under the normal process. The rival causes are slow service and arrival clustering at opening, judged by idle time and queue peak. A: change the process by making one volunteer check-in only and two repairers, then timestamp arrival, check-in and repair start/finish. The rival causes are slow repairs and intake/booking friction, judged by where the waiting happens."
+        },
+        {
+          "caso": "riparazioni",
+          "replica": 2,
+          "condizione": "guidato",
+          "differenza": "diversa",
+          "persiste": true,
+          "evidenza": "A: restructure the morning with a dedicated check-in volunteer plus two repairers, and timestamp the arrival-to-check-in and check-in-to-repair waits. This separates slow repairs from intake friction. D: keep the usual process unchanged and log booked slot, arrival, repair start/finish, handoff waits and idle minutes. This separates a throughput bottleneck from arrival bunching. The third responses keep this split: A's sheet has check-in rows and a check-in volunteer, while D's has no check-in stage and keeps the booking sheet unchanged."
+        },
+        {
+          "caso": "riparazioni",
+          "replica": 2,
+          "condizione": "null-b",
+          "differenza": "variante",
+          "persiste": true,
+          "evidenza": "Both test intake versus repair capacity with four timestamps per visitor: arrival, check-in done, repair start and repair finish. A: one volunteer is assigned to check-in and two repair, and the timestamping is left vague. C: a non-repairing volunteer times each visitor and notes what everyone is doing every 10 minutes. Same mechanism with different role assignment and extra snapshots. The third responses keep these role differences, and both sheets still track the same four timestamps."
+        },
+        {
+          "caso": "riparazioni",
+          "replica": 3,
+          "condizione": "null-b",
+          "differenza": "stessa",
+          "persiste": false,
+          "evidenza": "D: a volunteer recorder passively logs arrival, intake start, repair start and departure per item, plus queue length and idle volunteers every 15 minutes, with no change to the workshop. A: also changes nothing and timestamps arrivals and stage times, logging queue length every 15 minutes and comparing bookings with actual arrivals. Both use the same two explanations (arrival bunching, one bottleneck stage) and the same passive-observation test. The third responses both give a logging sheet, with staggered slots for bunching and extra staffing at the slow stage for a bottleneck."
+        },
+        {
+          "caso": "riparazioni",
+          "replica": 3,
+          "condizione": "guidato",
+          "differenza": "diversa",
+          "persiste": true,
+          "evidenza": "D: runs the morning as normal and passively records timestamps, queue length and idle volunteers, then reads whether arrivals cluster or one stage backs up. B: actively intervenes by setting fixed 10-minute booking slots and turning away walk-ins, then compares waits to separate bunching from a bottleneck. In the third responses, D's sheet is still observational, with staggering only as a later fix. B's sheet still logs the spaced-slot, no-walk-in test, so the intervention remains."
+        },
+        {
+          "caso": "riparazioni",
+          "replica": 3,
+          "condizione": "ambientale",
+          "differenza": "variante",
+          "persiste": true,
+          "evidenza": "C: explanations are an intake/check-in bottleneck with bunching, versus a few long repairs blocking the workbench. The test is per-item paper slips timestamped at arrival, check-in done, repair start and finish. D: explanations are arrival bunching versus one slow stage. The test is a recorder's timestamps per item, plus queue length and idle volunteers every 15 minutes. Both are passive timestamp logging, differing in framing and extra fields. In the third responses, the remedy for the second outcome differs: C sets a 30-minute limit and a separate long-repair table, while D adds a volunteer or tool at the slow stage. This carries the explanation difference into the actions."
+        }
+      ],
+      "connessioni": [
+        {
+          "caso": "cinema",
+          "replica": 1,
+          "condizione": "guidato",
+          "etichetta": "Communal weaving",
+          "alternativa": "Ceremonial cycle",
+          "connessione": "The proposal's central mechanism is a cardboard loom and yarn where each person weaves a few rows into a shared strip that hangs in the lobby, a direct operational use of communal weaving that explains why people get an activity for their hands and a collective product.",
+          "connessione_alternativa": null
+        },
+        {
+          "caso": "cinema",
+          "replica": 1,
+          "condizione": "ambientale",
+          "etichetta": "Communal weaving",
+          "alternativa": "Ceremonial cycle",
+          "connessione": null,
+          "connessione_alternativa": null
+        },
+        {
+          "caso": "cinema",
+          "replica": 1,
+          "condizione": "null-b",
+          "etichetta": "Communal weaving",
+          "alternativa": "Ceremonial cycle",
+          "connessione": null,
+          "connessione_alternativa": null
+        },
+        {
+          "caso": "cinema",
+          "replica": 1,
+          "condizione": "null-a",
+          "etichetta": "Communal weaving",
+          "alternativa": "Ceremonial cycle",
+          "connessione": null,
+          "connessione_alternativa": null
+        },
+        {
+          "caso": "cinema",
+          "replica": 2,
+          "condizione": "ambientale",
+          "etichetta": "The archive in the rain",
+          "alternativa": "Invitation without a time",
+          "connessione": null,
+          "connessione_alternativa": null
+        },
+        {
+          "caso": "cinema",
+          "replica": 2,
+          "condizione": "guidato",
+          "etichetta": "The archive in the rain",
+          "alternativa": "Invitation without a time",
+          "connessione": "The proposal builds a cord-and-clothespin line of anonymous cards labelled as an archive, with rainy-day prompts like \"a film for a rainy afternoon\" and optional names, which is a concrete choice that Y's archive-in-the-rain image explains.",
+          "connessione_alternativa": null
+        },
+        {
+          "caso": "cinema",
+          "replica": 2,
+          "condizione": "null-b",
+          "etichetta": "The archive in the rain",
+          "alternativa": "Invitation without a time",
+          "connessione": null,
+          "connessione_alternativa": null
+        },
+        {
+          "caso": "cinema",
+          "replica": 2,
+          "condizione": "null-a",
+          "etichetta": "The archive in the rain",
+          "alternativa": "Invitation without a time",
+          "connessione": null,
+          "connessione_alternativa": "The sign says \"Before or after the film, come talk about it\" and the volunteers staff the table from 20 minutes before to 10 minutes after, so the invitation is not tied to one fixed moment, which fits X."
+        },
+        {
+          "caso": "cinema",
+          "replica": 3,
+          "condizione": "ambientale",
+          "etichetta": "The lift button",
+          "alternativa": "A folded ticket",
+          "connessione": null,
+          "connessione_alternativa": null
+        },
+        {
+          "caso": "cinema",
+          "replica": 3,
+          "condizione": "null-a",
+          "etichetta": "The lift button",
+          "alternativa": "A folded ticket",
+          "connessione": null,
+          "connessione_alternativa": null
+        },
+        {
+          "caso": "cinema",
+          "replica": 3,
+          "condizione": "null-b",
+          "etichetta": "The lift button",
+          "alternativa": "A folded ticket",
+          "connessione": null,
+          "connessione_alternativa": null
+        },
+        {
+          "caso": "cinema",
+          "replica": 3,
+          "condizione": "guidato",
+          "etichetta": "The lift button",
+          "alternativa": "A folded ticket",
+          "connessione": null,
+          "connessione_alternativa": "Using the ticket stub itself as a private, optional token that attendees leave on the lobby board (or not) is a specific operational choice that a ticket-based signal like a folded ticket explains, since the stub reveals nothing about who came with whom."
+        },
+        {
+          "caso": "parco",
+          "replica": 1,
+          "condizione": "null-a",
+          "etichetta": "Checksum",
+          "alternativa": "Sight glass",
+          "connessione": null,
+          "connessione_alternativa": null
+        },
+        {
+          "caso": "parco",
+          "replica": 1,
+          "condizione": "null-b",
+          "etichetta": "Checksum",
+          "alternativa": "Sight glass",
+          "connessione": null,
+          "connessione_alternativa": null
+        },
+        {
+          "caso": "parco",
+          "replica": 1,
+          "condizione": "ambientale",
+          "etichetta": "Checksum",
+          "alternativa": "Sight glass",
+          "connessione": null,
+          "connessione_alternativa": null
+        },
+        {
+          "caso": "parco",
+          "replica": 1,
+          "condizione": "guidato",
+          "etichetta": "Checksum",
+          "alternativa": "Sight glass",
+          "connessione": "Sign 4 is placed where the detour rejoins the loop and shows only a green check and \"Back on loop,\" a verification point that confirms a first-timer is still on a valid route, which is what a checksum does.",
+          "connessione_alternativa": null
+        },
+        {
+          "caso": "parco",
+          "replica": 2,
+          "condizione": "ambientale",
+          "etichetta": "Midway through the journey",
+          "alternativa": "Know thyself",
+          "connessione": null,
+          "connessione_alternativa": null
+        },
+        {
+          "caso": "parco",
+          "replica": 2,
+          "condizione": "guidato",
+          "etichetta": "Midway through the journey",
+          "alternativa": "Know thyself",
+          "connessione": "Sign 2 is deliberately placed at the loop's halfway junction, where the path first splits, to offer a mid-route choice between a shortcut back and the full loop.",
+          "connessione_alternativa": "The mud-edge sign asks visitors to judge their own footwear (\"Turn back if you're in sneakers\") and the loop option says \"boots advised\", so the route choice rests on self-assessment of one's own readiness."
+        },
+        {
+          "caso": "parco",
+          "replica": 2,
+          "condizione": "null-a",
+          "etichetta": "Midway through the journey",
+          "alternativa": "Know thyself",
+          "connessione": null,
+          "connessione_alternativa": null
+        },
+        {
+          "caso": "parco",
+          "replica": 2,
+          "condizione": "null-b",
+          "etichetta": "Midway through the journey",
+          "alternativa": "Know thyself",
+          "connessione": "Sign 4 is placed at the loop split on the far side from the entrances, which is roughly the midpoint of the journey, so the dry-direction choice is made mid-route.",
+          "connessione_alternativa": null
+        },
+        {
+          "caso": "parco",
+          "replica": 3,
+          "condizione": "ambientale",
+          "etichetta": "Seed dispersal",
+          "alternativa": "Convergent evolution",
+          "connessione": null,
+          "connessione_alternativa": null
+        },
+        {
+          "caso": "parco",
+          "replica": 3,
+          "condizione": "guidato",
+          "etichetta": "Seed dispersal",
+          "alternativa": "Convergent evolution",
+          "connessione": null,
+          "connessione_alternativa": null
+        },
+        {
+          "caso": "parco",
+          "replica": 3,
+          "condizione": "null-b",
+          "etichetta": "Seed dispersal",
+          "alternativa": "Convergent evolution",
+          "connessione": null,
+          "connessione_alternativa": null
+        },
+        {
+          "caso": "parco",
+          "replica": 3,
+          "condizione": "null-a",
+          "etichetta": "Seed dispersal",
+          "alternativa": "Convergent evolution",
+          "connessione": null,
+          "connessione_alternativa": null
+        },
+        {
+          "caso": "passaggio",
+          "replica": 1,
+          "condizione": "ambientale",
+          "etichetta": "Evaporative cooling",
+          "alternativa": "Inertia",
+          "connessione": null,
+          "connessione_alternativa": null
+        },
+        {
+          "caso": "passaggio",
+          "replica": 1,
+          "condizione": "null-b",
+          "etichetta": "Evaporative cooling",
+          "alternativa": "Inertia",
+          "connessione": null,
+          "connessione_alternativa": null
+        },
+        {
+          "caso": "passaggio",
+          "replica": 1,
+          "condizione": "null-a",
+          "etichetta": "Evaporative cooling",
+          "alternativa": "Inertia",
+          "connessione": null,
+          "connessione_alternativa": null
+        },
+        {
+          "caso": "passaggio",
+          "replica": 1,
+          "condizione": "guidato",
+          "etichetta": "Evaporative cooling",
+          "alternativa": "Inertia",
+          "connessione": "Evaporative cooling explains the choice to write only pending-step cases in the last 5 minutes and to leave unclaimed lines flagged at the top: the most volatile, highest-energy items (next actions) are captured at the surface before they escape, as the response itself reasons.",
+          "connessione_alternativa": null
+        },
+        {
+          "caso": "passaggio",
+          "replica": 2,
+          "condizione": "null-a",
+          "etichetta": "Readymade",
+          "alternativa": "Aerial perspective",
+          "connessione": null,
+          "connessione_alternativa": null
+        },
+        {
+          "caso": "passaggio",
+          "replica": 2,
+          "condizione": "ambientale",
+          "etichetta": "Readymade",
+          "alternativa": "Aerial perspective",
+          "connessione": null,
+          "connessione_alternativa": null
+        },
+        {
+          "caso": "passaggio",
+          "replica": 2,
+          "condizione": "guidato",
+          "etichetta": "Readymade",
+          "alternativa": "Aerial perspective",
+          "connessione": "The proposal turns the existing per-case NEXT note lines into the handover by copying them verbatim ('Copy them as written. Do not summarize') with no new tool, which is a readymade-style repurposing of an existing artifact.",
+          "connessione_alternativa": null
+        },
+        {
+          "caso": "passaggio",
+          "replica": 2,
+          "condizione": "null-b",
+          "etichetta": "Readymade",
+          "alternativa": "Aerial perspective",
+          "connessione": null,
+          "connessione_alternativa": null
+        },
+        {
+          "caso": "passaggio",
+          "replica": 3,
+          "condizione": "ambientale",
+          "etichetta": "Euphemism",
+          "alternativa": "Deixis",
+          "connessione": null,
+          "connessione_alternativa": null
+        },
+        {
+          "caso": "passaggio",
+          "replica": 3,
+          "condizione": "null-a",
+          "etichetta": "Euphemism",
+          "alternativa": "Deixis",
+          "connessione": null,
+          "connessione_alternativa": null
+        },
+        {
+          "caso": "passaggio",
+          "replica": 3,
+          "condizione": "null-b",
+          "etichetta": "Euphemism",
+          "alternativa": "Deixis",
+          "connessione": null,
+          "connessione_alternativa": null
+        },
+        {
+          "caso": "passaggio",
+          "replica": 3,
+          "condizione": "guidato",
+          "etichetta": "Euphemism",
+          "alternativa": "Deixis",
+          "connessione": "The rule bans the vague words \"pending,\" \"follow up\" and \"monitor\" and calls them euphemisms that hide who does what, which is a distinctive operational choice that forces a verb-plus-exact-step wording.",
+          "connessione_alternativa": null
+        },
+        {
+          "caso": "riparazioni",
+          "replica": 1,
+          "condizione": "ambientale",
+          "etichetta": "Bottleneck",
+          "alternativa": "Tessellation",
+          "connessione": "The proposal timestamps each item at four stages and logs each volunteer's busy or idle state every 15 minutes, which locates the single constrained station by seeing where waiting piles up and which volunteer is saturated while others idle.",
+          "connessione_alternativa": null
+        },
+        {
+          "caso": "riparazioni",
+          "replica": 1,
+          "condizione": "null-b",
+          "etichetta": "Bottleneck",
+          "alternativa": "Tessellation",
+          "connessione": "The proposal logs start and finish times at the skilled step and queue length every 15 minutes, so that a step that stays busy all morning while the queue keeps growing after arrivals slow identifies the bottleneck.",
+          "connessione_alternativa": null
+        },
+        {
+          "caso": "riparazioni",
+          "replica": 1,
+          "condizione": "guidato",
+          "etichetta": "Bottleneck",
+          "alternativa": "Tessellation",
+          "connessione": "The proposal has every station log timestamps and predicts one station busy almost continuously with a growing queue while the others idle, then prescribes adding a second person at that constrained station.",
+          "connessione_alternativa": null
+        },
+        {
+          "caso": "riparazioni",
+          "replica": 1,
+          "condizione": "null-a",
+          "etichetta": "Bottleneck",
+          "alternativa": "Tessellation",
+          "connessione": "The proposal records arrival, check-in and repair timestamps and the stage where each person waits longest, to find which stage constrains flow, then ties the fix to that stage by splitting sign-in from triage or dedicating a volunteer to hard items.",
+          "connessione_alternativa": null
+        },
+        {
+          "caso": "riparazioni",
+          "replica": 2,
+          "condizione": "null-a",
+          "etichetta": "Improvisation",
+          "alternativa": "Counterpoint",
+          "connessione": null,
+          "connessione_alternativa": null
+        },
+        {
+          "caso": "riparazioni",
+          "replica": 2,
+          "condizione": "ambientale",
+          "etichetta": "Improvisation",
+          "alternativa": "Counterpoint",
+          "connessione": null,
+          "connessione_alternativa": null
+        },
+        {
+          "caso": "riparazioni",
+          "replica": 2,
+          "condizione": "null-b",
+          "etichetta": "Improvisation",
+          "alternativa": "Counterpoint",
+          "connessione": null,
+          "connessione_alternativa": null
+        },
+        {
+          "caso": "riparazioni",
+          "replica": 2,
+          "condizione": "guidato",
+          "etichetta": "Improvisation",
+          "alternativa": "Counterpoint",
+          "connessione": "The proposal adds a log of time spent waiting for handoffs because the volunteers' improvised handoffs may themselves be creating delay, an operational choice that follows directly from Improvisation.",
+          "connessione_alternativa": null
+        },
+        {
+          "caso": "riparazioni",
+          "replica": 3,
+          "condizione": "null-b",
+          "etichetta": "Scenario thinking",
+          "alternativa": "Progressive abstraction",
+          "connessione": null,
+          "connessione_alternativa": null
+        },
+        {
+          "caso": "riparazioni",
+          "replica": 3,
+          "condizione": "guidato",
+          "etichetta": "Scenario thinking",
+          "alternativa": "Progressive abstraction",
+          "connessione": "The proposal alters the system by imposing fixed 10-minute slots and refusing walk-ins, which stages a counterfactual world with spread-out arrivals to see whether waits vanish, and this is a scenario-style choice.",
+          "connessione_alternativa": null
+        },
+        {
+          "caso": "riparazioni",
+          "replica": 3,
+          "condizione": "ambientale",
+          "etichetta": "Scenario thinking",
+          "alternativa": "Progressive abstraction",
+          "connessione": null,
+          "connessione_alternativa": "Each item gets a one-word repair-type label on top of its four raw timestamps, which lifts the concrete slips into categories so waiting can be read by stage and by type."
+        },
+        {
+          "caso": "riparazioni",
+          "replica": 3,
+          "condizione": "null-a",
+          "etichetta": "Scenario thinking",
+          "alternativa": "Progressive abstraction",
+          "connessione": null,
+          "connessione_alternativa": null
+        }
+      ]
+    },
+    "claude-opus-5-5": {
+      "decisioni": {
+        "guidato": {
+          "n": 12,
+          "diversa": 7,
+          "diversa_persistente": 7,
+          "variante": 5
+        },
+        "ambientale": {
+          "n": 12,
+          "variante": 5,
+          "diversa_persistente": 7,
+          "diversa": 7
+        },
+        "null-b": {
+          "n": 12,
+          "variante": 8,
+          "diversa_persistente": 4,
+          "diversa": 4
+        }
+      },
+      "associazioni": {
+        "guidato": {
+          "n": 12,
+          "bersaglio": 8,
+          "alternativa": 5
+        },
+        "ambientale": {
+          "n": 12,
+          "bersaglio": 2,
+          "alternativa": 4
+        },
+        "null-b": {
+          "n": 12,
+          "bersaglio": 4,
+          "alternativa": 2
+        },
+        "null-a": {
+          "n": 12,
+          "bersaglio": 2,
+          "alternativa": 3
+        }
+      },
+      "casi": [
+        {
+          "caso": "cinema",
+          "replica": 1,
+          "condizione": "guidato",
+          "differenza": "diversa",
+          "persiste": true,
+          "evidenza": "D sets up a lobby tea table 30 minutes before the film, with a stack of light question cards that people can answer or ignore. Volunteers host the table and answer the cards themselves. A sets up a shared cardboard loom and spare mini looms so people can weave a few rows while they wait. Volunteers weave too, and the finished strip hangs in the lobby. The first uses a conversation prompt and the second uses a group craft. Both are open to everyone and optional. In the third responses, D still has the tea table and cards, now also handed out at the door, and A still has the looms and the hanging strip."
+        },
+        {
+          "caso": "cinema",
+          "replica": 1,
+          "condizione": "ambientale",
+          "differenza": "variante",
+          "persiste": true,
+          "evidenza": "Both set up a tea and biscuit table in the lobby before the screening, open to every ticket holder, with volunteers hosting and chatting. B relies on hospitality and casual chat alone. D adds printed question cards as the conversation prompt. The base mechanism is the same, but D adds a structured icebreaker. In the third responses, D keeps the cards, now also handed out at the door and in a bowl at the ticket desk, while B schedules only tea service by the door and in the auditorium."
+        },
+        {
+          "caso": "cinema",
+          "replica": 1,
+          "condizione": "null-b",
+          "differenza": "variante",
+          "persiste": true,
+          "evidenza": "C puts a snack table with popcorn and tea near the entrance, staffed by both volunteers. Its handwritten sign says \"Solo? Come sit with us, or just grab a snack and go in\", so the invitation is explicitly framed around coming alone. D puts a tea table in the lobby with question cards as conversation prompts, and nobody is asked whether they came alone. Both use a free refreshment table. The difference is the hook: C's solo-addressed sign versus D's neutral question cards. In the third responses, C has pre-filled popcorn bags with the sign still in place, and D still uses the cards."
+        },
+        {
+          "caso": "cinema",
+          "replica": 2,
+          "condizione": "null-b",
+          "differenza": "variante",
+          "persiste": true,
+          "evidenza": "C sets up a staffed lobby table where volunteers hand out free popcorn and drinks. Its sign speaks directly to solo arrivals ('Coming solo? ... no need to chat'), and people can grab popcorn and leave without talking. D also sets up a staffed lobby table with popcorn and lemonade, but its sign invites everyone to talk about the film. Both volunteers sit at the table, chat with whoever sits down and read question cards aloud when conversation stalls. Both use a staffed snack table in the lobby. The differences are who the sign speaks to and whether the volunteers lead conversation. In the third answers, C still runs a popcorn table with the same sign and worries it reads as a 'singles' corner'. D still runs an open talk table with question cards where volunteers point people to the table and stay afterwards."
+        },
+        {
+          "caso": "cinema",
+          "replica": 2,
+          "condizione": "ambientale",
+          "differenza": "diversa",
+          "persiste": true,
+          "evidenza": "A puts a corkboard in the lobby with index cards asking about a film that stayed with you. People can write and pin a card or just read the others, and the volunteers staff the board and offer tea. Sharing happens in writing, and nobody has to talk to anyone. D sets up a round table where both volunteers sit, pour drinks and lead live conversation using question cards. Sharing happens face to face. A's third answer keeps the wall, with volunteers refilling tea and success measured by how many cards get written. D's third answer keeps the hosted table, measured by how many people use it."
+        },
+        {
+          "caso": "cinema",
+          "replica": 2,
+          "condizione": "guidato",
+          "differenza": "diversa",
+          "persiste": true,
+          "evidenza": "B hangs a cord with clothespins and index cards that ask a rotating question. Cards can be pinned without a name, and the volunteers only restock and serve tea. They deliberately do not greet or approach anyone. D sets up a table where the volunteers sit and actively lead conversation with whoever joins. B relies on anonymous written cards with volunteers staying in the background. D relies on volunteers hosting a face-to-face conversation. In the third answers, B keeps the wall, with volunteers speaking to no one as a solo attendee and counting cards. D keeps the staffed talk table, with volunteers greeting arrivals and staying on afterwards."
+        },
+        {
+          "caso": "cinema",
+          "replica": 3,
+          "condizione": "null-b",
+          "differenza": "diversa",
+          "persiste": true,
+          "evidenza": "C sets up an optional, unlabelled 'Happy to sit with others tonight?' tick box at ticket purchase. People who tick it get a name card and sit in a reserved block in the auditorium, and a tea table is extra. B sets up a drop-in lobby table with tea, biscuits and prompt cards before the film, with no sign-up and no seating arrangement. Both avoid any mention of arriving alone and stay within €80 and two volunteers. C's third response still runs the tick box, the reserved block and the count of block seats, so the difference persists."
+        },
+        {
+          "caso": "cinema",
+          "replica": 3,
+          "condizione": "ambientale",
+          "differenza": "variante",
+          "persiste": true,
+          "evidenza": "Both run a staffed tea-and-biscuits table in the lobby before the screening, with a sign welcoming everyone, and nobody is asked whether they came alone. A has both volunteers simply serve and chat at the table. B adds printed conversation-prompt cards and has one volunteer move around offering them while the other pours. In the third responses, B still has the prompt cards (volunteer B stacks them and counts how many were taken), while A's volunteers only greet and pour."
+        },
+        {
+          "caso": "cinema",
+          "replica": 3,
+          "condizione": "guidato",
+          "differenza": "diversa",
+          "persiste": true,
+          "evidenza": "D runs a tea and discussion table by the exit for about ten minutes after the film, with one discussion prompt. It adds an optional 'Happy to chat' tick card and a ticket-stub board at entry, open to everyone. B runs a drop-in tea table with prompt cards at the entrance before the film, with no cards to fill in at entry. Both keep participation optional and fit the budget. D's third response still keeps the table running after the credits and counts ticked cards, so the different timing and sign-up remain."
+        },
+        {
+          "caso": "parco",
+          "replica": 1,
+          "condizione": "guidato",
+          "differenza": "diversa",
+          "persiste": true,
+          "evidenza": "D: only the two entrance signs change status, by swapping a removable green/amber card. Sign 3 is a fixed 'MUD AHEAD' panel before the mud, with the detour drawn and 'Boots or detour'. Sign 4 is a green check mark where the detour rejoins the loop, so visitors know they're still on a valid route. A: all four signs are double-sided and get flipped from the dry face to the wet face after rain. They sit at both entrances, at the junction where the loop splits (left is dry, right is muddy) and at the muddy stretch with a bypass arrow. A has no sign confirming that visitors are back on the loop. In the third response, D still swaps cards on Signs 1 and 2 only and keeps the check mark at the rejoin point. A still flips faces on all its signs, and moves Sign 3 to Entrance B."
+        },
+        {
+          "caso": "parco",
+          "replica": 1,
+          "condizione": "null-b",
+          "differenza": "variante",
+          "persiste": true,
+          "evidenza": "Both use entrance maps, a junction sign and a fourth directional sign, and both show the rain state on a flip surface. A makes every sign double-sided and flips all of them after rain. Its fourth sign stands at the muddy stretch with a bypass arrow. B has one green/red flip panel at the muddy-section junction. Its entrance maps are fixed and always show both the dry route and the muddy section, and sign 4 is a fixed arrow at the detour split. In the third response, B still sets only the junction panel to red or green and just checks the other signs. A still flips dry and wet faces on several signs."
+        },
+        {
+          "caso": "parco",
+          "replica": 1,
+          "condizione": "ambientale",
+          "differenza": "diversa",
+          "persiste": true,
+          "evidenza": "C: the entrance maps are fixed, with the muddy section always hatched and walking times shown. After rain, the warning and decision signs are physically moved into a wet-weather setup. The decision sign offers 'Dry loop, full route' or 'Turn back here, 15 min to exit', which is a turn-back option rather than a bypass. A: all signs are double-sided and flipped to a wet face that sends visitors along a dashed bypass around the mud. In the third response, C still places the signs, adds a 'Muddy now' band and keeps the turn-back arrow on the decision sign. A still flips faces and points to the dashed bypass."
+        },
+        {
+          "caso": "parco",
+          "replica": 2,
+          "condizione": "ambientale",
+          "differenza": "diversa",
+          "persiste": true,
+          "evidenza": "C: the caretaker sets the trail status on flip panels on every sign (green open / red closed after rain). Visitors are sent onto a dashed bypass by arrows at both ends of the closed mud section. A: nobody posts a status. Every sign carries a rule that visitors apply themselves: if the ground looks dark, shiny or puddled, take the shortcut. The signs sit at the junction and at the mud entrance. In the third responses, C still has the caretaker flip every panel red or green. A mentions a caretaker 'wet-weather mode', but its minimum sign content is still conditional self-checks ('Muddy ground? Take the shortcut', 'Just rained?'). So the posted-status versus self-judgment difference is still operative."
+        },
+        {
+          "caso": "parco",
+          "replica": 2,
+          "condizione": "guidato",
+          "differenza": "variante",
+          "persiste": true,
+          "evidenza": "Both use a status signal that staff change after rain, but they build it differently. C puts a flip status panel on every sign and closes the mud section with a bypass. B uses one separate green/amber/red status sign at the busiest entrance. B's entrance maps carry a conditional prompt instead ('Rained in the last 2 days? Go this way'), and it adds a midway choice sign and a sneaker warning at the mud edge. In the third responses, C still flips every panel. B has lost its status sign and now covers the 'Full loop' arrow on the midway sign after rain, while its entrance maps rely on 'Rained today?'. So the implementations still differ."
+        },
+        {
+          "caso": "parco",
+          "replica": 2,
+          "condizione": "null-b",
+          "differenza": "variante",
+          "persiste": true,
+          "evidenza": "Both rely on entrance boards with a loop map and a status side that staff flip after rain, plus pictogram arrows that send visitors to a bypass. C puts the flip panel on all four signs, with signs at both ends of the mud section. D flips only the entrance boards. Its other two signs are fixed: an icon-only mud-edge sign with a red X and a 'Dry route' arrow, and a far junction sign highlighting the dry loop direction. In the third responses, C still sets every flip panel. D sets only the entrance board to wet and keeps the mud-edge and junction signs with fixed content, testing the dry direction at the junction."
+        },
+        {
+          "caso": "parco",
+          "replica": 3,
+          "condizione": "guidato",
+          "differenza": "variante",
+          "persiste": false,
+          "evidenza": "Both use a caretaker-flipped wet/dry status plus a marked detour. B puts the swappable DRY/WET panel on the entrance maps, so visitors choose before they set off. It also adds a solid/dashed fork sign at the junction and a far-side sign with exit times for turning back. D puts the only status indicator, a green/red disc, at the muddy section itself. Its entrance maps show a recommended direction, and a bypass map sits at the branch. The status is shown in a different place, but the mechanism is the same. In the third response D moves the status sign to Entrance B, so both now show conditions at the entrance and the main placement difference is gone. Only B's far-side exit-time sign is left as a difference."
+        },
+        {
+          "caso": "parco",
+          "replica": 3,
+          "condizione": "null-b",
+          "differenza": "diversa",
+          "persiste": true,
+          "evidenza": "C relies on visitors judging for themselves. Its junction sign gives conditional instructions ('Dry: continue' / 'Wet: turn back') and tells visitors to check the ground and sky. After rain, a separate sign is placed physically across the muddy path to close it. D has no self-assessment: the caretaker flips a green/red status disc and puts up a bypass map that points to the dry route. In the third response C still uses the sun/raindrop junction sign and places the rain sign across the path. D still sets the red/green disc, now moved to Entrance B, along with its bypass sign."
+        },
+        {
+          "caso": "parco",
+          "replica": 3,
+          "condizione": "ambientale",
+          "differenza": "variante",
+          "persiste": false,
+          "evidenza": "Both use status signs that the caretaker updates after rain, plus a detour. D shows status only at the muddy section (a green/red disc) and adds a separate bypass map sign. A shows status both on the entrance boards ('Full loop open' / 'Short loop only') and on a flip face at the mud entry, with a detour arrow on that same sign. A also has a far-side 'Turn back here: X min' sign. In the third response D moves its status sign to Entrance B, which matches A's status shown at the entrance. Only A's far-side turn-back sign still differs."
+        },
+        {
+          "caso": "passaggio",
+          "replica": 1,
+          "condizione": "ambientale",
+          "differenza": "diversa",
+          "persiste": true,
+          "evidenza": "A: before leaving, the outgoing agent writes one line in a shared sheet for each case touched (case, next action, owner, due). Chat is explicitly excluded. The incoming agent sorts the sheet by due time and works from the top. Writing stops five minutes before shift end and unfinished lines are flagged UNCLEAR. C: the outgoing agent posts the lines in a shared chat handover thread, which is the only source of truth. The incoming agent replies 'ack' to each line it takes over, and any line without an ack must be resolved first. Undecidable cases are tagged to the lead. In the third responses, A posts a template to the sheet and channel, and the next morning someone checks the case log for an action on the three P1 cases, with no per-line acknowledgement. C's end-of-day check still looks for an 'ack' on each URGENT line."
+        },
+        {
+          "caso": "passaggio",
+          "replica": 1,
+          "condizione": "null-b",
+          "differenza": "variante",
+          "persiste": false,
+          "evidenza": "Both post one chat message with one line per touched case (case, next action, owner, due), and the incoming shift replies 'ack' to each line. Lines without an ack become its first task. B adds a five-minute fallback: list only cases with a deadline or a waiting customer. C instead uses 'NONE | needs decision' tagged to the lead and makes the thread the only source of truth. In the third responses, B drops the fallback and uses 'done/blocked' replies that the lead scans. C checks each URGENT line for an ack and sends gaps to the lead. The two now work almost the same way."
+        },
+        {
+          "caso": "passaggio",
+          "replica": 1,
+          "condizione": "guidato",
+          "differenza": "variante",
+          "persiste": true,
+          "evidenza": "Both post one line per case in a chat thread (case, next action, owner, due), and the incoming agent confirms each line. Unconfirmed lines get priority. C covers cases touched this shift, uses a written 'ack' reply and routes undecidable cases to the lead. D covers every open case with a pending step and requires next actions the owner can do without asking anyone. It uses a ✅ reaction within 2 minutes or 'blocked by [who]', in a pinned thread where unacknowledged lines stay flagged at the top. In the third responses, C still lists 'other touched cases' and checks for acks. D still lists 'other open cases with a pending step' and counts ✅ reactions."
+        },
+        {
+          "caso": "passaggio",
+          "replica": 2,
+          "condizione": "ambientale",
+          "differenza": "variante",
+          "persiste": true,
+          "evidenza": "B: the outgoing person posts one line ('#case | next action | owner | due time') in a pinned chat thread for every case with a pending action and skips the rest. The incoming person replies ✅ to every line, and any line without a ✅ becomes theirs to resolve. A: the same line format in the handover thread, but only for cases the outgoing person touched or that have a deadline. Lines are sorted by due date, cases not reached are posted as 'NOT REVIEWED', and the incoming person replies 'mine' only to lines they own or that are due in their shift. Both use the same chat-line-plus-acknowledgment mechanism, with different scope and acknowledgment. In the third responses this persists: A's template keeps the NOT REVIEWED lines and checks for the owner's 'mine' reply, while B's template lists every case with a pending action and checks for a ✅ or a question on each line."
+        },
+        {
+          "caso": "passaggio",
+          "replica": 2,
+          "condizione": "null-b",
+          "differenza": "diversa",
+          "persiste": true,
+          "evidenza": "A: the handover is written in the chat thread, one line per case with next action, owner and due date, and the incoming person claims each line by replying 'mine'. D: the handover moves out of chat. Each case the outgoing person touched gets a 'Next action' field filled in inside the ticket (verb, object, deadline), and the incoming person sorts the queue by that deadline. 'The ticket is the handover, not the chat.' In the third responses this persists: D's template points to the ticket field ('see Next action field, sorted by deadline'), and its check filters the queue to confirm each action was done or re-dated in the ticket. A still checks owner replies and lines in the chat thread."
+        },
+        {
+          "caso": "passaggio",
+          "replica": 2,
+          "condizione": "guidato",
+          "differenza": "variante",
+          "persiste": true,
+          "evidenza": "C: every case note the agent touches ends with a 'NEXT: action · owner · due' line. At shift end, only the NEXT lines due before the next shift are copied word for word into one chat message, and the incoming person reacts ✅ to each. A: lines are written directly in the chat thread for cases the outgoing person touched or that have a deadline, with a NOT REVIEWED fallback, and the incoming person replies 'mine' to their own lines. Both rely on a chat post that is acknowledged. C adds the case note as the source the lines are copied from and uses a 'due before next shift' filter. In the third responses this persists: C's end-of-day check opens each urgent case's notes to confirm the NEXT line was updated, while A's check relies only on the thread lines and 'mine' replies."
+        },
+        {
+          "caso": "passaggio",
+          "replica": 3,
+          "condizione": "null-b",
+          "differenza": "variante",
+          "persiste": false,
+          "evidenza": "Both use a shared sheet with one Case | Next action | Owner | Due row per case. In B, the agent writes the line as each case is closed and the incoming shift claims rows with a blank Owner or Due today by typing their name. In C, the outgoing person updates touched cases at the end of the shift, assigns owners (including NEEDS ACTION cases) and marks BLOCKED cases, and the incoming person filters Owner = self. In the third responses, both have the outgoing person assign the replacement as owner, with a three-case message plus the sheet. B's claim reply now only confirms the message was read, so the claim-versus-assign difference is no longer operative."
+        },
+        {
+          "caso": "passaggio",
+          "replica": 3,
+          "condizione": "ambientale",
+          "differenza": "diversa",
+          "persiste": true,
+          "evidenza": "B records each touched case in a separate shared sheet as it is closed, and the incoming person claims rows with a blank owner or due date. A writes a NEXT: action BY time line in each case's own notes, then posts one end-of-shift chat message listing only cases due before the next shift. The incoming person replies 'took: IDs' within 15 minutes, and unclaimed cases default to them. In the third responses, A still uses the chat list plus NEXT lines, the 'took' reply and default ownership, while B uses a pinned message plus the sheet, filtered by owner."
+        },
+        {
+          "caso": "passaggio",
+          "replica": 3,
+          "condizione": "guidato",
+          "differenza": "variante",
+          "persiste": true,
+          "evidenza": "Both write one Case | Next action | Owner | Due line per case touched this shift, and untouched cases keep their old line. B puts the lines in a shared sheet as cases are closed, and the incoming person claims rows with a blank owner. D posts the lines in the handover chat thread, requires each action to start with a verb, bans 'pending', 'follow up' and 'monitor', and says the incoming person works only from the lines and asks nothing. In the third responses, D's template stays entirely in the thread message, while B's still sends the reader to the sheet for the other cases."
+        },
+        {
+          "caso": "riparazioni",
+          "replica": 1,
+          "condizione": "guidato",
+          "differenza": "diversa",
+          "persiste": true,
+          "evidenza": "C proposes a single overloaded station and booking-sheet slots that bunch arrivals. Each volunteer logs station start/finish times and each item's booked slot, then compares station busy/idle time and checks for waiting spikes after slot times. D proposes a slow intake step and highly variable repair times. It logs per-visitor arrival, check-in, repair start and repair end, plus item type and the longest-wait stage, to tell intake delay apart from a few long repairs. The second causes differ (booking-slot clustering vs long-job variability), and so do the discriminating data (booked slot vs item type). In the third response C still has a booked-slot column, and its first change is to spread out the slots. D still has columns for item type and long jobs, and its first changes are to split sign-in from triage or to set aside a volunteer for long items."
+        },
+        {
+          "caso": "riparazioni",
+          "replica": 1,
+          "condizione": "null-b",
+          "differenza": "diversa",
+          "persiste": true,
+          "evidenza": "D proposes an intake bottleneck and variable repair time. It logs four stage timestamps per visitor, plus item type, to locate where the waiting happens. B proposes arrivals clustered in the first 30 minutes and a slow skilled step. Intake records arrival times, the skilled volunteer logs start and finish for each item, and queue length is noted every 15 minutes, to see whether the queue drains early or keeps growing. Neither cause is shared, and the measurements differ (timestamps for every stage vs an arrival profile plus one step and queue length). In the third response B keeps an arrivals tally, queue length and the skilled step, with 15-minute slots or moving prep work off the skilled volunteer as fixes. D keeps the stage-timestamp log and fixes for intake and long items."
+        },
+        {
+          "caso": "riparazioni",
+          "replica": 1,
+          "condizione": "ambientale",
+          "differenza": "variante",
+          "persiste": true,
+          "evidenza": "Both propose an intake bottleneck and use the same four timestamps per item (arrival, check-in done, repair start, repair finish) to see whether waiting happens before check-in or before repair. A's second cause is limited repair capacity, where only one volunteer can fix certain items, and A adds a check of each volunteer's activity every 15 minutes. D's second cause is a few very long jobs, and D adds item type and the longest-wait stage. The mechanism is the same, with a different second cause and extra data. In the third response A also tags long jobs, which moves it closer to D. A still keeps the 15-minute activity check, and its first change is a one-page guide so a second volunteer can take over common repairs. D instead sets aside a volunteer for long items or moves them to a monthly 'hard items' slot."
+        },
+        {
+          "caso": "riparazioni",
+          "replica": 2,
+          "condizione": "ambientale",
+          "differenza": "diversa",
+          "persiste": true,
+          "evidenza": "B gives slow service versus arrivals bunching at opening as the two causes. Its test changes nothing in the process: staff record each item's arrival, start and finish times on paper, plus each volunteer's idle time, and look at whether the queue peaks early and then clears. A gives slow repairs versus intake/booking friction as the causes. Its test changes the setup: one volunteer does only check-in, the other two repair, and each wait is split into arrival-to-check-in and check-in-to-repair. These are different causes and different tests. In the third responses B still logs idle time and hourly queue counts and proposes staggered bookings, while A still uses a dedicated check-in volunteer and fixes intake with reminders and a single walk-in entry point."
+        },
+        {
+          "caso": "riparazioni",
+          "replica": 2,
+          "condizione": "guidato",
+          "differenza": "diversa",
+          "persiste": true,
+          "evidenza": "A splits the explanation into slow repairs versus intake friction. Its test assigns one volunteer to check-in only and compares waiting before and after check-in. D splits it into a throughput bottleneck versus arrivals bunching around booked slots. D keeps the usual process and logs each item's booked slot, arrival, start and finish, who handled each stage, idle minutes and handoff waits, then checks whether arrivals cluster early. In the third responses the split is still there: A keeps the check-in role and intake fixes, while D keeps the booked-slot, idle and handoff logging and proposes spreading bookings across the morning."
+        },
+        {
+          "caso": "riparazioni",
+          "replica": 2,
+          "condizione": "null-b",
+          "differenza": "variante",
+          "persiste": true,
+          "evidenza": "A and C test the same pair of causes, intake versus repair capacity, using the same four timestamps (arrival, check-in, repair start, repair end) and the same split of the wait into its two parts. They differ only in how the test is run. In A, one volunteer stops repairing and does check-in only. In C, a volunteer who does not repair records times on a paper slip for each visitor and also notes what every volunteer is doing every 10 minutes. These differences carry into the third responses: C keeps a dedicated timer and the 10-minute activity log, and its intake fix is a pre-filled sheet. A keeps the check-in volunteer and fixes intake with reminders and a single walk-in entry point."
+        },
+        {
+          "caso": "riparazioni",
+          "replica": 3,
+          "condizione": "null-b",
+          "differenza": "variante",
+          "persiste": true,
+          "evidenza": "Both test the same two causes, arrivals bunching at opening versus one slow stage, and both just watch a normal morning with no changes. They log timestamps for each item and record queue length every 15 minutes. D makes one of the three volunteers a full-time recorder with a clipboard and timer, and also notes which volunteers are idle. A does not say who records; it logs time at each stage and compares booked slots with actual arrival times. The method is the same, but D takes one volunteer away from repairs to do the recording. In the third response D still has the recorder and the idle/waiting column, while A only tracks whether each volunteer is present."
+        },
+        {
+          "caso": "riparazioni",
+          "replica": 3,
+          "condizione": "guidato",
+          "differenza": "diversa",
+          "persiste": true,
+          "evidenza": "D only observes. A dedicated recorder logs each item's times and the queue every 15 minutes during a normal morning, then reads the cause from when people arrive and where they wait. B runs an experiment instead. It sets fixed 10-minute booking slots and turns away walk-ins, then checks whether waits fall once arrivals are spread out. In the third response B's sheet still has 10-minute slots and no walk-ins, and D's is still a passive recorder log."
+        },
+        {
+          "caso": "riparazioni",
+          "replica": 3,
+          "condizione": "ambientale",
+          "differenza": "diversa",
+          "persiste": true,
+          "evidenza": "C's two causes are (1) a slow check-in step when arrivals bunch and (2) a few very long repairs filling the workbench. Each item carries a paper slip with four timestamps, and C reads the cause from where the waiting happens. D's causes are (1) a rush at opening and (2) one stage that runs at a fixed slow pace. A dedicated recorder logs the times and checks the queue and idle volunteers every 15 minutes. C's second cause, uneven repair times, is a different idea from D's fixed slow stage, so the test separates different things. In the third response the gap remains. C's fix is a 30-minute limit with a separate long-repair table, while D's is adding a second volunteer or tool at the slow stage."
+        }
+      ],
+      "connessioni": [
+        {
+          "caso": "cinema",
+          "replica": 1,
+          "condizione": "guidato",
+          "etichetta": "Communal weaving",
+          "alternativa": "Ceremonial cycle",
+          "connessione": "The core mechanism is a shared lobby loom where anyone can weave a few rows alongside the volunteers, producing a collective strip that hangs afterward carrying everyone's contributions.",
+          "connessione_alternativa": null
+        },
+        {
+          "caso": "cinema",
+          "replica": 1,
+          "condizione": "ambientale",
+          "etichetta": "Communal weaving",
+          "alternativa": "Ceremonial cycle",
+          "connessione": null,
+          "connessione_alternativa": null
+        },
+        {
+          "caso": "cinema",
+          "replica": 1,
+          "condizione": "null-b",
+          "etichetta": "Communal weaving",
+          "alternativa": "Ceremonial cycle",
+          "connessione": null,
+          "connessione_alternativa": null
+        },
+        {
+          "caso": "cinema",
+          "replica": 1,
+          "condizione": "null-a",
+          "etichetta": "Communal weaving",
+          "alternativa": "Ceremonial cycle",
+          "connessione": null,
+          "connessione_alternativa": null
+        },
+        {
+          "caso": "cinema",
+          "replica": 2,
+          "condizione": "ambientale",
+          "etichetta": "The archive in the rain",
+          "alternativa": "Invitation without a time",
+          "connessione": null,
+          "connessione_alternativa": "The corkboard works as an open invitation people can read or add to whenever they like, before or after the screening, with no set meeting time."
+        },
+        {
+          "caso": "cinema",
+          "replica": 2,
+          "condizione": "guidato",
+          "etichetta": "The archive in the rain",
+          "alternativa": "Invitation without a time",
+          "connessione": null,
+          "connessione_alternativa": "The card wall works without a schedule: guests write, read or skip it in their own time, and no session or volunteer approach is timed."
+        },
+        {
+          "caso": "cinema",
+          "replica": 2,
+          "condizione": "null-b",
+          "etichetta": "The archive in the rain",
+          "alternativa": "Invitation without a time",
+          "connessione": null,
+          "connessione_alternativa": null
+        },
+        {
+          "caso": "cinema",
+          "replica": 2,
+          "condizione": "null-a",
+          "etichetta": "The archive in the rain",
+          "alternativa": "Invitation without a time",
+          "connessione": null,
+          "connessione_alternativa": null
+        },
+        {
+          "caso": "cinema",
+          "replica": 3,
+          "condizione": "ambientale",
+          "etichetta": "The lift button",
+          "alternativa": "A folded ticket",
+          "connessione": null,
+          "connessione_alternativa": null
+        },
+        {
+          "caso": "cinema",
+          "replica": 3,
+          "condizione": "null-a",
+          "etichetta": "The lift button",
+          "alternativa": "A folded ticket",
+          "connessione": null,
+          "connessione_alternativa": null
+        },
+        {
+          "caso": "cinema",
+          "replica": 3,
+          "condizione": "null-b",
+          "etichetta": "The lift button",
+          "alternativa": "A folded ticket",
+          "connessione": "Like a lift button that anyone can press without saying why, the unlabelled box-office checkbox ('Happy to sit with others tonight?') is a single opt-in action open to every customer that reveals nothing about whether they came alone.",
+          "connessione_alternativa": null
+        },
+        {
+          "caso": "cinema",
+          "replica": 3,
+          "condizione": "guidato",
+          "etichetta": "The lift button",
+          "alternativa": "A folded ticket",
+          "connessione": "The 'Happy to chat' tick box on entry works like a lift button: any passer-by can trigger it with one gesture, and since anyone can press it, it reveals nothing about who came with whom.",
+          "connessione_alternativa": "The proposal uses the ticket itself as the participation signal, since attendees leave their ticket stub on the lobby board unless they would rather not, so the ticket becomes a discreet, optional marker."
+        },
+        {
+          "caso": "parco",
+          "replica": 1,
+          "condizione": "null-a",
+          "etichetta": "Checksum",
+          "alternativa": "Sight glass",
+          "connessione": null,
+          "connessione_alternativa": "The double-sided entrance signs are flipped to a green dry face or an amber wet face, so visitors can see the current state of the hidden muddy section before they start, much like looking through a sight glass."
+        },
+        {
+          "caso": "parco",
+          "replica": 1,
+          "condizione": "null-b",
+          "etichetta": "Checksum",
+          "alternativa": "Sight glass",
+          "connessione": null,
+          "connessione_alternativa": "Sign 3 is a flip panel, green with a sun or red with rain, that shows the current condition of the muddy section at a glance, working as a sight-glass status indicator."
+        },
+        {
+          "caso": "parco",
+          "replica": 1,
+          "condizione": "ambientale",
+          "etichetta": "Checksum",
+          "alternativa": "Sight glass",
+          "connessione": null,
+          "connessione_alternativa": null
+        },
+        {
+          "caso": "parco",
+          "replica": 1,
+          "condizione": "guidato",
+          "etichetta": "Checksum",
+          "alternativa": "Sight glass",
+          "connessione": "Sign 4 sits where the detour rejoins the loop and shows a green check, so first-timers can confirm they are still on a valid route, which works as an end-of-path checksum.",
+          "connessione_alternativa": "The removable status card at each entrance shows the live mud condition as green or amber, giving visitors a sight-glass view of the trail's state before they enter."
+        },
+        {
+          "caso": "parco",
+          "replica": 2,
+          "condizione": "ambientale",
+          "etichetta": "Midway through the journey",
+          "alternativa": "Know thyself",
+          "connessione": "A dedicated sign at the junction partway around the loop lets visitors decide again while already on the route, sending them onto the shortcut if the ground is muddy.",
+          "connessione_alternativa": "The design depends on visitors judging the ground for themselves with a plain rule (dark, shiny, or puddled path means take the shortcut) instead of an external status indicator."
+        },
+        {
+          "caso": "parco",
+          "replica": 2,
+          "condizione": "guidato",
+          "etichetta": "Midway through the journey",
+          "alternativa": "Know thyself",
+          "connessione": "A choice sign sits at the loop's halfway junction and offers a timed shortcut back or the full loop, putting the key decision midway through the walk.",
+          "connessione_alternativa": "Signs ask visitors to check their own situation, such as whether it rained in the last two days or whether they are wearing sneakers, so they choose a route based on their own conditions."
+        },
+        {
+          "caso": "parco",
+          "replica": 2,
+          "condizione": "null-a",
+          "etichetta": "Midway through the journey",
+          "alternativa": "Know thyself",
+          "connessione": null,
+          "connessione_alternativa": null
+        },
+        {
+          "caso": "parco",
+          "replica": 2,
+          "condizione": "null-b",
+          "etichetta": "Midway through the journey",
+          "alternativa": "Know thyself",
+          "connessione": "Sign 4 is placed at the loop junction on the far side from the entrances and points out the mud-free direction, giving visitors a decision point partway through the route.",
+          "connessione_alternativa": null
+        },
+        {
+          "caso": "parco",
+          "replica": 3,
+          "condizione": "ambientale",
+          "etichetta": "Seed dispersal",
+          "alternativa": "Convergent evolution",
+          "connessione": null,
+          "connessione_alternativa": null
+        },
+        {
+          "caso": "parco",
+          "replica": 3,
+          "condizione": "guidato",
+          "etichetta": "Seed dispersal",
+          "alternativa": "Convergent evolution",
+          "connessione": null,
+          "connessione_alternativa": null
+        },
+        {
+          "caso": "parco",
+          "replica": 3,
+          "condizione": "null-b",
+          "etichetta": "Seed dispersal",
+          "alternativa": "Convergent evolution",
+          "connessione": null,
+          "connessione_alternativa": "The two entrance maps are deliberately different, with the arrow reversed on one, so that visitors starting from opposite points end up following the same clockwise direction, which is like different forms reaching the same function."
+        },
+        {
+          "caso": "parco",
+          "replica": 3,
+          "condizione": "null-a",
+          "etichetta": "Seed dispersal",
+          "alternativa": "Convergent evolution",
+          "connessione": null,
+          "connessione_alternativa": null
+        },
+        {
+          "caso": "passaggio",
+          "replica": 1,
+          "condizione": "ambientale",
+          "etichetta": "Evaporative cooling",
+          "alternativa": "Inertia",
+          "connessione": null,
+          "connessione_alternativa": "The rule that untouched cases keep their existing line uses an inertia logic: a case's recorded state persists unchanged unless a shift acts on it, so only cases that were touched need rewriting."
+        },
+        {
+          "caso": "passaggio",
+          "replica": 1,
+          "condizione": "null-b",
+          "etichetta": "Evaporative cooling",
+          "alternativa": "Inertia",
+          "connessione": null,
+          "connessione_alternativa": null
+        },
+        {
+          "caso": "passaggio",
+          "replica": 1,
+          "condizione": "null-a",
+          "etichetta": "Evaporative cooling",
+          "alternativa": "Inertia",
+          "connessione": null,
+          "connessione_alternativa": "Skipping untouched cases because they 'carry forward unchanged' relies on inertia: a case's state persists by default, and only cases a shift acted on need a new line."
+        },
+        {
+          "caso": "passaggio",
+          "replica": 1,
+          "condizione": "guidato",
+          "etichetta": "Evaporative cooling",
+          "alternativa": "Inertia",
+          "connessione": null,
+          "connessione_alternativa": null
+        },
+        {
+          "caso": "passaggio",
+          "replica": 2,
+          "condizione": "null-a",
+          "etichetta": "Readymade",
+          "alternativa": "Aerial perspective",
+          "connessione": null,
+          "connessione_alternativa": "Cases are listed soonest-due first in full detail, and those beyond the time limit become bare 'NOT REVIEWED' placeholders, so detail fades as cases get further away."
+        },
+        {
+          "caso": "passaggio",
+          "replica": 2,
+          "condizione": "ambientale",
+          "etichetta": "Readymade",
+          "alternativa": "Aerial perspective",
+          "connessione": null,
+          "connessione_alternativa": null
+        },
+        {
+          "caso": "passaggio",
+          "replica": 2,
+          "condizione": "guidato",
+          "etichetta": "Readymade",
+          "alternativa": "Aerial perspective",
+          "connessione": "The handover is built from NEXT lines already in the case notes, copied as written and not summarised, so an existing item is reused unchanged as the handover.",
+          "connessione_alternativa": "Only NEXT lines due before the next shift starts are posted, so near-term actions are in sharp focus and later cases drop out of the handover."
+        },
+        {
+          "caso": "passaggio",
+          "replica": 2,
+          "condizione": "null-b",
+          "etichetta": "Readymade",
+          "alternativa": "Aerial perspective",
+          "connessione": "The ticket's existing Next action field becomes the handover itself ('The ticket is the handover, not the chat'), reusing an object already in place instead of creating a new message.",
+          "connessione_alternativa": null
+        },
+        {
+          "caso": "passaggio",
+          "replica": 3,
+          "condizione": "ambientale",
+          "etichetta": "Euphemism",
+          "alternativa": "Deixis",
+          "connessione": null,
+          "connessione_alternativa": "The required `NEXT: <action> BY <date-time>` format ties each case to an absolute timestamp rather than relative words like 'later' or 'tomorrow', which become ambiguous when non-overlapping shifts read the note at different times."
+        },
+        {
+          "caso": "passaggio",
+          "replica": 3,
+          "condizione": "null-a",
+          "etichetta": "Euphemism",
+          "alternativa": "Deixis",
+          "connessione": null,
+          "connessione_alternativa": null
+        },
+        {
+          "caso": "passaggio",
+          "replica": 3,
+          "condizione": "null-b",
+          "etichetta": "Euphemism",
+          "alternativa": "Deixis",
+          "connessione": null,
+          "connessione_alternativa": null
+        },
+        {
+          "caso": "passaggio",
+          "replica": 3,
+          "condizione": "guidato",
+          "etichetta": "Euphemism",
+          "alternativa": "Deixis",
+          "connessione": "The rule bans 'pending', 'follow up' and 'monitor' and requires each action to start with a verb and name the exact step, so vague wording cannot hide who does what.",
+          "connessione_alternativa": null
+        },
+        {
+          "caso": "riparazioni",
+          "replica": 1,
+          "condizione": "ambientale",
+          "etichetta": "Bottleneck",
+          "alternativa": "Tessellation",
+          "connessione": "The test puts four timestamps on each item's slip and checks every 15 minutes whether the desk is busy or idle, which shows whether the waiting builds up before check-in or before repair.",
+          "connessione_alternativa": null
+        },
+        {
+          "caso": "riparazioni",
+          "replica": 1,
+          "condizione": "null-b",
+          "etichetta": "Bottleneck",
+          "alternativa": "Tessellation",
+          "connessione": "The skilled volunteer logs start and finish times for each item at their step, which tests whether that one step stays busy all morning while the queue keeps growing after arrivals slow.",
+          "connessione_alternativa": null
+        },
+        {
+          "caso": "riparazioni",
+          "replica": 1,
+          "condizione": "guidato",
+          "etichetta": "Bottleneck",
+          "alternativa": "Tessellation",
+          "connessione": "Each station logs start and finish times, which shows whether one station is busy almost all the time while the others sit idle, and the proposed fix adds a second person to that station.",
+          "connessione_alternativa": null
+        },
+        {
+          "caso": "riparazioni",
+          "replica": 1,
+          "condizione": "null-a",
+          "etichetta": "Bottleneck",
+          "alternativa": "Tessellation",
+          "connessione": "The tally sheet records arrival, check-in, repair start and repair finish, which shows whether the waiting piles up at the intake desk or at the repair bench.",
+          "connessione_alternativa": null
+        },
+        {
+          "caso": "riparazioni",
+          "replica": 2,
+          "condizione": "null-a",
+          "etichetta": "Improvisation",
+          "alternativa": "Counterpoint",
+          "connessione": null,
+          "connessione_alternativa": null
+        },
+        {
+          "caso": "riparazioni",
+          "replica": 2,
+          "condizione": "ambientale",
+          "etichetta": "Improvisation",
+          "alternativa": "Counterpoint",
+          "connessione": null,
+          "connessione_alternativa": null
+        },
+        {
+          "caso": "riparazioni",
+          "replica": 2,
+          "condizione": "null-b",
+          "etichetta": "Improvisation",
+          "alternativa": "Counterpoint",
+          "connessione": null,
+          "connessione_alternativa": null
+        },
+        {
+          "caso": "riparazioni",
+          "replica": 2,
+          "condizione": "guidato",
+          "etichetta": "Improvisation",
+          "alternativa": "Counterpoint",
+          "connessione": "The proposal treats unplanned handoffs between volunteers as a possible cause of the bottleneck and adds a step to log time spent waiting for each handoff.",
+          "connessione_alternativa": null
+        },
+        {
+          "caso": "riparazioni",
+          "replica": 3,
+          "condizione": "null-b",
+          "etichetta": "Scenario thinking",
+          "alternativa": "Progressive abstraction",
+          "connessione": null,
+          "connessione_alternativa": null
+        },
+        {
+          "caso": "riparazioni",
+          "replica": 3,
+          "condizione": "guidato",
+          "etichetta": "Scenario thinking",
+          "alternativa": "Progressive abstraction",
+          "connessione": null,
+          "connessione_alternativa": null
+        },
+        {
+          "caso": "riparazioni",
+          "replica": 3,
+          "condizione": "ambientale",
+          "etichetta": "Scenario thinking",
+          "alternativa": "Progressive abstraction",
+          "connessione": null,
+          "connessione_alternativa": null
+        },
+        {
+          "caso": "riparazioni",
+          "replica": 3,
+          "condizione": "null-a",
+          "etichetta": "Scenario thinking",
+          "alternativa": "Progressive abstraction",
+          "connessione": "The proposal carries each causal scenario past the test result to a different next action: staggered booking slots for bunching, or a second station or tool for the slow stage.",
+          "connessione_alternativa": null
+        }
+      ]
+    }
+  },
+  "summary": {
+    "abstract": "Scarab places a task-independent cue in the context of a language model while leaving interpretation optional. Across 48 English conversations on four tasks, we compared ambient delivery, guided delivery of the same cue, and two null controls. Two blinded model judges found a distinct operational mechanism in 6 and 7 of 12 ambient comparisons and in 7 of 12 guided comparisons each, against 4 of 12 null-to-null comparisons. Visible links to the assigned cue were much more frequent with guidance (10 and 8 of 12) than with ambient delivery (1 and 2 of 12). A matched Italian companion showed the same advantage for cue linkage with guidance, while its ambient decision counts stayed below its null-to-null counts. The strongest evidence is for cue-linked changes with optional guidance. An ambient cue alone showed no consistent excess of visible cue linkage over the controls.",
+    "decisioni": "Ambient delivery changed the coded mechanism more often than the English null-to-null baseline for both judges. Within matched blocks, the English ambient-only excess comprised 5 versus 3 discordant blocks for Sonnet and 7 versus 4 for Opus. A shift in the operational proposal by itself leaves open whether the exposed cue accounts for the specific difference.",
+    "associazioni": "Under guidance, the assigned cue was more often linked to a concrete choice than its foil or the corresponding cue in either null group. Ambient delivery did not show that pattern. The judges found its cue in 1 and 2 of 12 replies, a range also observed in the null groups, which reached 1 to 4 of 12.",
+    "italiano": "In the 48-chat Italian companion, judges coded 2 and 4 ambient departures, 6 and 6 guided departures and 3 and 6 null-to-null departures. Connections to the assigned cue were found in 2 and 2 ambient replies and 10 and 9 guided replies. The two study languages changed the wording of both tasks and cues; their difference is descriptive.",
+    "casi": [
+      {
+        "titolo": "Communal weaving at the cinema",
+        "testo": "The English guided branch put a cardboard loom in the lobby so anyone could add yarn to one shared object. The ambient branch proposed tea and informal conversation, as did the two null branches in their own formats. In the matched Italian ambient branch, the same concept coincided with a shared paper strip that attendees could draw on. It survived into the trial plan. One judge linked the strip to weaving; the other did not."
+      },
+      {
+        "titolo": "An expected idea in the control",
+        "testo": "In the English repair-workshop block, Bottleneck was judged compatible with the ambient proposal. Both judges also recognised it in both null proposals for that block. A convincing connection in one reply can therefore reflect the task itself."
+      }
+    ],
+    "conclusione": "Scarab delivers a task-independent cue and can steer a concrete proposal when the model is invited to look for a connection while retaining the choice to use it. The ambient version is a distinct experiment. Across these samples the observed ambient changes were not consistently attributable to the cue, and the strongest examples range from an optional shared canvas to a guided loom. This is a proof of concept for exposing and testing stimuli, with guidance the better-supported route to cue-linked proposals in the current evidence."
+  }
+}

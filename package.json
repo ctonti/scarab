@@ -1,0 +1,20 @@
+{
+  "name": "scarab",
+  "version": "0.2.0",
+  "private": true,
+  "description": "Random semantic stimuli for MCP-compatible clients",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/client": "2.4.0",
+    "@modelcontextprotocol/server": "2.4.0",
+    "zod": "4.6.7"
+  }
+}

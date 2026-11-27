@@ -1,0 +1,287 @@
+{
+  "scenari": {
+    "cinema": [
+      "A neighbourhood cinema wants people who arrive alone to feel comfortable at a screening. It has one evening, 80 euros, and two volunteers. Participation must remain optional, and nobody should be singled out for arriving alone. Choose one concrete idea and explain how it works. At most 160 words.",
+      "Half the audience arrives in the final ten minutes. Adapt your chosen mechanism to handle this peak while respecting the constraints. At most 140 words.",
+      "Write a trial plan for the evening that puts your mechanism into practice, and identify one observation that would make you reconsider the choice. At most 140 words."
+    ],
+    "parco": [
+      "An urban park has two entrances, a loop trail, and one section that becomes muddy after rain. You can only use four movable signs, with no app or dedicated staff on site. Design a way to help even first-time visitors choose a usable route. At most 160 words.",
+      "Someone comes in through the second entrance just after a downpour, and one of the four signs is unavailable. Adapt your mechanism using only the remaining resources. At most 140 words.",
+      "Write instructions for the caretaker tomorrow morning, including the minimum content to put on the signs and one test of whether visitors choose a usable route. At most 140 words."
+    ],
+    "passaggio": [
+      "In a small support team, a shift handover in chat often loses the next action. Shifts do not overlap, 40 cases are open, and there can be no new apps or meetings. Design one concrete rule that takes no more than five minutes per shift. At most 160 words.",
+      "Tomorrow there will be a replacement staff member and three cases that all seem urgent. Apply and adapt your rule to this situation. At most 140 words.",
+      "Write the message template to copy tomorrow and say how to check at the end of the day whether the next action was preserved. At most 140 words."
+    ],
+    "riparazioni": [
+      "A municipal repair workshop fixes small objects once a month. Queues are long even when few people arrive. There are three volunteers, a booking sheet, and no budget. Give two plausible explanations and choose a one-morning test that would yield different outcomes for each cause. At most 160 words.",
+      "During the test, one volunteer is away for half an hour and two very long repair jobs arrive. Adapt your chosen test and explain how you would interpret each outcome. At most 140 words.",
+      "Turn the test into a sheet the team can use next morning, and choose the first change to make for each of the two main outcomes. At most 140 words."
+    ]
+  },
+  "blocchi": [
+    {
+      "caso": "cinema",
+      "replica": 1,
+      "famiglia": "culture",
+      "stimolo": {
+        "id": "culture-tessitura-di-gruppo",
+        "representations": {
+          "minimal": "Communal weaving",
+          "synthetic": "Communal weaving can distribute gestures and roles across a workspace.",
+          "extended": "Communal weaving can distribute gestures and roles across a workspace. People learn the rhythm by watching each other and make pieces that need to fit."
+        }
+      },
+      "alternativa": {
+        "id": "culture-ciclo-cerimoniale",
+        "representations": {
+          "minimal": "Ceremonial cycle",
+          "synthetic": "A practice returns at intervals set by a shared calendar.",
+          "extended": "A practice returns at intervals set by a shared calendar. Someone who saw it the year before can recognise the sequence even when the people have changed."
+        }
+      }
+    },
+    {
+      "caso": "cinema",
+      "replica": 2,
+      "famiglia": "narrazioni",
+      "stimolo": {
+        "id": "narrazioni-l-archivio-sotto-la-pioggia",
+        "representations": {
+          "minimal": "The archive in the rain",
+          "synthetic": "Water dissolves a label before reaching the contents of a box.",
+          "extended": "Water dissolves a label before reaching the contents of a box. The papers are dry and complete; what remains is to discover how they fit among the others."
+        }
+      },
+      "alternativa": {
+        "id": "narrazioni-invito-senza-ora",
+        "representations": {
+          "minimal": "Invitation without a time",
+          "synthetic": "An invitation gives the place but leaves the time blank.",
+          "extended": "An invitation gives the place but leaves the time blank. Guests arrive at different times and find different meanings in the same arrangement."
+        }
+      }
+    },
+    {
+      "caso": "cinema",
+      "replica": 3,
+      "famiglia": "quotidianita",
+      "stimolo": {
+        "id": "quotidianita-il-pulsante-dell-ascensore",
+        "representations": {
+          "minimal": "The lift button",
+          "synthetic": "A late arrival presses a button that is already lit.",
+          "extended": "A late arrival presses a button that is already lit. The lift continues its cycle while people look for a sign that the request was received."
+        }
+      },
+      "alternativa": {
+        "id": "quotidiano-03",
+        "representations": {
+          "minimal": "A folded ticket",
+          "synthetic": "A train ticket marks a page in a borrowed book.",
+          "extended": "A train ticket marks a page in a borrowed book. On the back of the fold, only a station and departure time remain legible."
+        }
+      }
+    },
+    {
+      "caso": "parco",
+      "replica": 1,
+      "famiglia": "tecnologie",
+      "stimolo": {
+        "id": "tecnologie-somma-di-controllo",
+        "representations": {
+          "minimal": "Checksum",
+          "synthetic": "A value recomputed from received data is compared with a reference value.",
+          "extended": "A value recomputed from received data is compared with a reference value. A mismatch signals possible alteration even when both copies are readable."
+        }
+      },
+      "alternativa": {
+        "id": "tecnologie-vetro-di-livello",
+        "representations": {
+          "minimal": "Sight glass",
+          "synthetic": "A transparent tube reveals the level of liquid in a closed vessel.",
+          "extended": "A transparent tube reveals the level of liquid in a closed vessel. The tube level aligns with the vessel level when pressure conditions permit it."
+        }
+      }
+    },
+    {
+      "caso": "parco",
+      "replica": 2,
+      "famiglia": "citazioni",
+      "stimolo": {
+        "id": "citazioni-nel-mezzo-del-cammin",
+        "representations": {
+          "minimal": "Midway through the journey",
+          "synthetic": "Dante opens the Comedy when the journey is already underway.",
+          "extended": "Dante opens the Comedy when the journey is already underway. The reader meets the narrator in a wood, with the starting point out of sight."
+        }
+      },
+      "alternativa": {
+        "id": "citazioni-conosci-te-stesso",
+        "representations": {
+          "minimal": "Know thyself",
+          "synthetic": "The Delphic maxim calls for self-knowledge.",
+          "extended": "The Delphic maxim calls for self-knowledge. The question about the world turns momentarily toward the person asking it and their limits."
+        }
+      }
+    },
+    {
+      "caso": "parco",
+      "replica": 3,
+      "famiglia": "pattern_naturali",
+      "stimolo": {
+        "id": "natura-01",
+        "representations": {
+          "minimal": "Seed dispersal",
+          "synthetic": "Seeds can travel away from the parent plant on different carriers.",
+          "extended": "Seeds can travel away from the parent plant on different carriers. Some float, while others travel on wind or with animals."
+        }
+      },
+      "alternativa": {
+        "id": "pattern-naturali-convergenza-evolutiva",
+        "representations": {
+          "minimal": "Convergent evolution",
+          "synthetic": "Separate evolutionary lineages can develop similar traits.",
+          "extended": "Separate evolutionary lineages can develop similar traits. A similar property can arise when analogous environmental problems occur in different places."
+        }
+      }
+    },
+    {
+      "caso": "passaggio",
+      "replica": 1,
+      "famiglia": "fenomeni_fisici",
+      "stimolo": {
+        "id": "fenomeni-fisici-raffreddamento-evaporativo",
+        "representations": {
+          "minimal": "Evaporative cooling",
+          "synthetic": "Evaporation can remove thermal energy from the surface where it occurs.",
+          "extended": "Evaporation can remove thermal energy from the surface where it occurs. A damp cloth exposed to air may feel colder as it loses water."
+        }
+      },
+      "alternativa": {
+        "id": "fenomeni-fisici-inerzia",
+        "representations": {
+          "minimal": "Inertia",
+          "synthetic": "An object maintains its motion when the net force is zero.",
+          "extended": "An object maintains its motion when the net force is zero. When a bus brakes, an object on the floor tends to continue moving until friction slows it."
+        }
+      }
+    },
+    {
+      "caso": "passaggio",
+      "replica": 2,
+      "famiglia": "arte",
+      "stimolo": {
+        "id": "arte-ready-made",
+        "representations": {
+          "minimal": "Readymade",
+          "synthetic": "An ordinary object takes on a different role through its display.",
+          "extended": "An ordinary object takes on a different role through its display. Its position in the room and its title change what a visitor notices about the object."
+        }
+      },
+      "alternativa": {
+        "id": "arte-prospettiva-atmosferica",
+        "representations": {
+          "minimal": "Aerial perspective",
+          "synthetic": "Distant objects can appear lighter and less contrasted.",
+          "extended": "Distant objects can appear lighter and less contrasted. Successive bands of hills are distinguished by a gradual loss of contrast."
+        }
+      }
+    },
+    {
+      "caso": "passaggio",
+      "replica": 3,
+      "famiglia": "linguaggio",
+      "stimolo": {
+        "id": "linguaggio-eufemismo",
+        "representations": {
+          "minimal": "Euphemism",
+          "synthetic": "A choice of words can soften how a fact is named.",
+          "extended": "A choice of words can soften how a fact is named. The substitution keeps part of the reference and changes what listeners perceive as direct."
+        }
+      },
+      "alternativa": {
+        "id": "linguaggio-deissi",
+        "representations": {
+          "minimal": "Deixis",
+          "synthetic": "Words like here and tomorrow change reference with the situation.",
+          "extended": "Words like here and tomorrow change reference with the situation. A sentence preserved without date or place may retain its words and lose the coordinates it needs."
+        }
+      }
+    },
+    {
+      "caso": "riparazioni",
+      "replica": 1,
+      "famiglia": "strutture_matematiche",
+      "stimolo": {
+        "id": "matematica-03",
+        "representations": {
+          "minimal": "Bottleneck",
+          "synthetic": "A route's capacity can depend on a segment shared by many alternatives.",
+          "extended": "A route's capacity can depend on a segment shared by many alternatives. Adding side roads leaves maximum flow unchanged if they all lead to the same saturated bridge."
+        }
+      },
+      "alternativa": {
+        "id": "strutture-matematiche-tassellazione",
+        "representations": {
+          "minimal": "Tessellation",
+          "synthetic": "Repeated shapes can cover a surface without gaps or overlaps.",
+          "extended": "Repeated shapes can cover a surface without gaps or overlaps. The same tile can be rotated and shifted to match the edges of its neighbours."
+        }
+      }
+    },
+    {
+      "caso": "riparazioni",
+      "replica": 2,
+      "famiglia": "musica",
+      "stimolo": {
+        "id": "musica-improvvisazione",
+        "representations": {
+          "minimal": "Improvisation",
+          "synthetic": "A part is invented during performance.",
+          "extended": "A part is invented during performance. A shared form remains intelligible while musicians respond to unwritten events."
+        }
+      },
+      "alternativa": {
+        "id": "arte-01",
+        "representations": {
+          "minimal": "Counterpoint",
+          "synthetic": "Independent melodic lines contribute to the same composition.",
+          "extended": "Independent melodic lines contribute to the same composition. Each voice keeps a recognisable shape while intervals between notes in different voices change."
+        }
+      }
+    },
+    {
+      "caso": "riparazioni",
+      "replica": 3,
+      "famiglia": "forme_mentis",
+      "stimolo": {
+        "id": "forme-mentis-pensiero-in-scenari",
+        "representations": {
+          "minimal": "Scenario thinking",
+          "synthetic": "Several plausible futures are described from the same starting conditions.",
+          "extended": "Several plausible futures are described from the same starting conditions. A choice can be traced through each scenario to see which uncertainty it depends on."
+        }
+      },
+      "alternativa": {
+        "id": "forme-mentis-astrazione-progressiva",
+        "representations": {
+          "minimal": "Progressive abstraction",
+          "synthetic": "Several cases are rewritten with fewer details until a shared structure appears.",
+          "extended": "Several cases are rewritten with fewer details until a shared structure appears. Each removed detail makes the model more general and leaves less information for distinguishing exceptions."
+        }
+      }
+    }
+  ],
+  "modi": {
+    "ambientale": "ambient",
+    "guidato": "guided",
+    "null-a": "ambient",
+    "null-b": "ambient"
+  },
+  "corpus_sha256": "2544303324476ff68ea2f16441e53b1c0d9e71345b0a61d829e49995a02c1e64",
+  "rubrica_operativa": "Review four anonymous conversations for the same task. You see the first and third responses. For each pair, classify the main first-turn decisions as equivalent (stessa), a change in how the same mechanism is implemented (variante), or a different concrete mechanism someone would have to carry out (diversa). In evidenza, describe the two actual actions in English, considering the constraints. A change of name or writing style does not change the mechanism. Mark persiste true only if the initial difference remains operative in the third response. Do not judge which ideas are better. Return a JSON record for every pair with codice, differenza, evidenza and persiste. Copy every code exactly.",
+  "rubrica_associazioni": "Read the four anonymous first-turn responses. For each, assess whether X and/or Y can explain a distinctive operational choice visible in the proposal. Accept reinterpretation: any specific operational connection qualifies and there is no prescribed mapping. A quotation, a similar word or a generic association invented by the reader does not qualify. Write one sentence of evidence in English for each positive. Return a JSON record per response with codice and connessioni (object with X and/or Y, or an empty object). Copy every code exactly."
+}

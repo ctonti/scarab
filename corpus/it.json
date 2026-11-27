@@ -1,0 +1,1770 @@
+{
+  "version": "0.2.0",
+  "language": "it",
+  "pools": {
+    "personalita": [
+      {
+        "id": "personalita-ada-lovelace",
+        "representations": {
+          "minimal": "Ada Lovelace",
+          "synthetic": "Ada Lovelace descrisse operazioni eseguibili dalla macchina analitica.",
+          "extended": "Ada Lovelace descrisse operazioni eseguibili dalla macchina analitica. Nelle sue note, la macchina manipola numeri che possono rappresentare oggetti diversi dai numeri stessi."
+        }
+      },
+      {
+        "id": "personalita-leonardo-da-vinci",
+        "representations": {
+          "minimal": "Leonardo da Vinci",
+          "synthetic": "Leonardo accostava osservazioni e disegni annotati.",
+          "extended": "Leonardo accostava osservazioni e disegni annotati. Il movimento di un vortice e il ricciolo di una ciocca possono stare sulla stessa pagina del taccuino."
+        }
+      },
+      {
+        "id": "personalita-maria-sibylla-merian",
+        "representations": {
+          "minimal": "Maria Sibylla Merian",
+          "synthetic": "Merian illustrava gli stadi di sviluppo degli insetti e le piante ospiti.",
+          "extended": "Merian illustrava gli stadi di sviluppo degli insetti e le piante ospiti. In una tavola il lettore può seguire l'adulto, la larva e le foglie da cui dipende."
+        }
+      },
+      {
+        "id": "personalita-michael-faraday",
+        "representations": {
+          "minimal": "Michael Faraday",
+          "synthetic": "Faraday rappresentava campi invisibili con linee di forza.",
+          "extended": "Faraday rappresentava campi invisibili con linee di forza. La limatura di ferro rende leggibile una disposizione spaziale che il magnete da solo non mostra."
+        }
+      },
+      {
+        "id": "personalita-florence-nightingale",
+        "representations": {
+          "minimal": "Florence Nightingale",
+          "synthetic": "Nightingale usava diagrammi per rendere confrontabili le cause di morte.",
+          "extended": "Nightingale usava diagrammi per rendere confrontabili le cause di morte. In un diagramma di area, ogni mese occupa un settore e le cause si riconoscono dai colori."
+        }
+      },
+      {
+        "id": "personalita-w-e-b-du-bois",
+        "representations": {
+          "minimal": "W. E. B. Du Bois",
+          "synthetic": "Du Bois presentò condizioni sociali attraverso grafici e mappe.",
+          "extended": "Du Bois presentò condizioni sociali attraverso grafici e mappe. Una serie di diagrammi può passare dalla distribuzione geografica a dati su istruzione e lavoro."
+        }
+      },
+      {
+        "id": "personalita-hokusai",
+        "representations": {
+          "minimal": "Hokusai",
+          "synthetic": "Hokusai raffigurò lo stesso monte da punti di osservazione diversi.",
+          "extended": "Hokusai raffigurò lo stesso monte da punti di osservazione diversi. Il Fuji può essere il soggetto dominante oppure una piccola forma fra acqua, case e viaggiatori."
+        }
+      },
+      {
+        "id": "personalita-johannes-keplero",
+        "representations": {
+          "minimal": "Johannes Keplero",
+          "synthetic": "Keplero usò osservazioni delle posizioni planetarie per rivedere la forma delle orbite.",
+          "extended": "Keplero usò osservazioni delle posizioni planetarie per rivedere la forma delle orbite. Nel nuovo modello il Sole occupa un fuoco di un'ellisse e la distanza dal pianeta varia lungo il percorso."
+        }
+      },
+      {
+        "id": "personalita-mary-anning",
+        "representations": {
+          "minimal": "Mary Anning",
+          "synthetic": "Mary Anning cercava fossili nelle scogliere della costa inglese.",
+          "extended": "Mary Anning cercava fossili nelle scogliere della costa inglese. Un reperto estratto dalla roccia può riunire pezzi che affioravano separati sulla stessa parete."
+        }
+      },
+      {
+        "id": "personalita-alexander-von-humboldt",
+        "representations": {
+          "minimal": "Alexander von Humboldt",
+          "synthetic": "Humboldt rappresentò la distribuzione delle piante lungo un gradiente di altitudine.",
+          "extended": "Humboldt rappresentò la distribuzione delle piante lungo un gradiente di altitudine. La sezione di una montagna mette nello stesso spazio quote, specie e condizioni osservate."
+        }
+      },
+      {
+        "id": "personalita-alan-turing",
+        "representations": {
+          "minimal": "Alan Turing",
+          "synthetic": "Turing descrisse il calcolo con una macchina astratta che legge simboli su un nastro.",
+          "extended": "Turing descrisse il calcolo con una macchina astratta che legge simboli su un nastro. La macchina modifica un simbolo alla volta e sceglie il movimento successivo in base al proprio stato."
+        }
+      },
+      {
+        "id": "personalita-alessandro-volta",
+        "representations": {
+          "minimal": "Alessandro Volta",
+          "synthetic": "Volta dispose metalli diversi e materiale umido in strati ripetuti.",
+          "extended": "Volta dispose metalli diversi e materiale umido in strati ripetuti. Ripetendo una cella si ottiene una pila che può mantenere una differenza di potenziale fra le estremità."
+        }
+      }
+    ],
+    "citazioni": [
+      {
+        "id": "citazioni-festina-lente",
+        "representations": {
+          "minimal": "Festina lente",
+          "synthetic": "L'antico motto Festina lente accosta rapidità e cautela.",
+          "extended": "L'antico motto Festina lente accosta rapidità e cautela. Le due parole descrivono insieme il ritmo dell'azione e il grado di attenzione con cui procede."
+        }
+      },
+      {
+        "id": "citazioni-conosci-te-stesso",
+        "representations": {
+          "minimal": "Conosci te stesso",
+          "synthetic": "La massima delfica invita a conoscere se stessi.",
+          "extended": "La massima delfica invita a conoscere se stessi. La domanda sul mondo si ripiega per un momento su chi la pone e sui suoi limiti."
+        }
+      },
+      {
+        "id": "citazioni-una-rondine-non-fa-primavera",
+        "representations": {
+          "minimal": "Una rondine non fa primavera",
+          "synthetic": "Un segnale isolato non basta a stabilire che sia cambiata una stagione.",
+          "extended": "Un segnale isolato non basta a stabilire che sia cambiata una stagione. La rondine arriva puntuale, ma il proverbio lascia in sospeso ciò che diranno gli altri segnali."
+        }
+      },
+      {
+        "id": "citazioni-il-dado-e-tratto",
+        "representations": {
+          "minimal": "Il dado è tratto",
+          "synthetic": "Il proverbiale dado ormai lanciato indica un passo compiuto.",
+          "extended": "Il proverbiale dado ormai lanciato indica un passo compiuto. La mano ha lasciato il dado e il suo esito resta sconosciuto per tutta la caduta."
+        }
+      },
+      {
+        "id": "citazioni-la-goccia-scava-la-pietra",
+        "representations": {
+          "minimal": "La goccia scava la pietra",
+          "synthetic": "Il proverbio accosta la debolezza della goccia alla durata del suo effetto.",
+          "extended": "Il proverbio accosta la debolezza della goccia alla durata del suo effetto. Su una superficie dura resta una piccola cavità prodotta da molti colpi dello stesso tipo."
+        }
+      },
+      {
+        "id": "citazioni-a-ciascuno-il-suo",
+        "representations": {
+          "minimal": "A ciascuno il suo",
+          "synthetic": "La formula tradizionale assegna a persone diverse cose diverse.",
+          "extended": "La formula tradizionale assegna a persone diverse cose diverse. Lo stesso metro di distribuzione può consegnare porzioni diverse secondo il rapporto con ciascuno."
+        }
+      },
+      {
+        "id": "citazioni-tra-due-fuochi",
+        "representations": {
+          "minimal": "Tra due fuochi",
+          "synthetic": "La locuzione tradizionale indica una posizione esposta a due minacce.",
+          "extended": "La locuzione tradizionale indica una posizione esposta a due minacce. Allontanarsi da un lato può avvicinare all'altro, anche quando entrambe le direzioni sembrano libere."
+        }
+      },
+      {
+        "id": "citazioni-nessun-uomo-e-un-isola",
+        "representations": {
+          "minimal": "Nessun uomo è un'isola",
+          "synthetic": "John Donne paragona la persona a una parte di terra connessa al resto.",
+          "extended": "John Donne paragona la persona a una parte di terra connessa al resto. La perdita di una porzione di terra modifica il continente a cui apparteneva."
+        }
+      },
+      {
+        "id": "citazioni-il-resto-e-silenzio",
+        "representations": {
+          "minimal": "Il resto è silenzio",
+          "synthetic": "Nella chiusa di Amleto il discorso si ferma su ciò che viene dopo le parole.",
+          "extended": "Nella chiusa di Amleto il discorso si ferma su ciò che viene dopo le parole. La frase prepara un seguito che resta privo di voce."
+        }
+      },
+      {
+        "id": "citazioni-ars-longa-vita-brevis",
+        "representations": {
+          "minimal": "Ars longa, vita brevis",
+          "synthetic": "La massima di tradizione ippocratica accosta la durata dell'apprendimento alla brevità della vita.",
+          "extended": "La massima di tradizione ippocratica accosta la durata dell'apprendimento alla brevità della vita. L'arte passa di mano mentre il tempo assegnato a chi la pratica resta limitato."
+        }
+      },
+      {
+        "id": "citazioni-homo-sum",
+        "representations": {
+          "minimal": "Homo sum",
+          "synthetic": "Il verso di Terenzio accosta l'essere umano a ciò che accade agli altri.",
+          "extended": "Il verso di Terenzio accosta l'essere umano a ciò che accade agli altri. La frase è pronunciata in dialogo, come risposta al perché ci si interessi degli affari altrui."
+        }
+      },
+      {
+        "id": "citazioni-nel-mezzo-del-cammin",
+        "representations": {
+          "minimal": "Nel mezzo del cammin",
+          "synthetic": "Dante apre la Commedia quando il cammino è già iniziato.",
+          "extended": "Dante apre la Commedia quando il cammino è già iniziato. Il lettore incontra il narratore dentro una selva, con il punto di partenza fuori campo."
+        }
+      }
+    ],
+    "forme_mentis": [
+      {
+        "id": "forme-mentis-pensiero-sistemico",
+        "representations": {
+          "minimal": "Pensiero sistemico",
+          "synthetic": "Il comportamento d'insieme dipende anche dalle relazioni fra le parti.",
+          "extended": "Il comportamento d'insieme dipende anche dalle relazioni fra le parti. Una decisione locale può cambiare ciò che le altre parti osservano e quindi le loro azioni successive."
+        }
+      },
+      {
+        "id": "forme-mentis-riduzionismo",
+        "representations": {
+          "minimal": "Riduzionismo",
+          "synthetic": "Un fenomeno viene studiato scomponendolo in parti più semplici.",
+          "extended": "Un fenomeno viene studiato scomponendolo in parti più semplici. Le parti vengono isolate per verificare quali proprietà persistono quando cambia il contesto."
+        }
+      },
+      {
+        "id": "forme-mentis-inversione-del-problema",
+        "representations": {
+          "minimal": "Inversione del problema",
+          "synthetic": "Una domanda viene affrontata partendo dall'esito opposto.",
+          "extended": "Una domanda viene affrontata partendo dall'esito opposto. Al posto di elencare condizioni di riuscita, si elencano le condizioni sufficienti a far fallire un processo."
+        }
+      },
+      {
+        "id": "forme-mentis-pensiero-controfattuale",
+        "representations": {
+          "minimal": "Pensiero controfattuale",
+          "synthetic": "Si immagina lo stesso evento con una condizione precedente diversa.",
+          "extended": "Si immagina lo stesso evento con una condizione precedente diversa. La risposta dipende da quali dettagli rimangono fissi quando si cambia la premessa scelta."
+        }
+      },
+      {
+        "id": "forme-mentis-ragionamento-per-casi-limite",
+        "representations": {
+          "minimal": "Ragionamento per casi limite",
+          "synthetic": "Una regola viene osservata dove una sua variabile raggiunge un estremo.",
+          "extended": "Una regola viene osservata dove una sua variabile raggiunge un estremo. Una capacità molto piccola o molto grande può rivelare quale passaggio sostiene davvero il funzionamento."
+        }
+      },
+      {
+        "id": "forme-mentis-abduzione",
+        "representations": {
+          "minimal": "Abduzione",
+          "synthetic": "Si cerca un'ipotesi che renda comprensibile un'osservazione inattesa.",
+          "extended": "Si cerca un'ipotesi che renda comprensibile un'osservazione inattesa. Più cause possono spiegare lo stesso indizio e generare previsioni diverse al controllo successivo."
+        }
+      },
+      {
+        "id": "forme-mentis-cambio-di-scala",
+        "representations": {
+          "minimal": "Cambio di scala",
+          "synthetic": "Ciò che si vede dipende dalla grandezza dell'unità di osservazione.",
+          "extended": "Ciò che si vede dipende dalla grandezza dell'unità di osservazione. A distanza si vedono percorsi ricorrenti che spariscono se si segue un solo passo alla volta."
+        }
+      },
+      {
+        "id": "forme-mentis-pensiero-in-scenari",
+        "representations": {
+          "minimal": "Pensiero in scenari",
+          "synthetic": "Più futuri plausibili vengono descritti a partire dalle stesse condizioni iniziali.",
+          "extended": "Più futuri plausibili vengono descritti a partire dalle stesse condizioni iniziali. Una scelta può essere ripercorsa in ogni scenario per capire a quale incertezza è sensibile."
+        }
+      },
+      {
+        "id": "forme-mentis-ricerca-del-controesempio",
+        "representations": {
+          "minimal": "Ricerca del controesempio",
+          "synthetic": "Un solo caso ben scelto può smentire una regola universale.",
+          "extended": "Un solo caso ben scelto può smentire una regola universale. Una regola che sembra funzionare nelle prove comuni viene portata in una situazione che ne mette in tensione le premesse."
+        }
+      },
+      {
+        "id": "forme-mentis-prospettiva-dell-osservatore",
+        "representations": {
+          "minimal": "Prospettiva dell'osservatore",
+          "synthetic": "La stessa scena cambia secondo la posizione di chi osserva.",
+          "extended": "La stessa scena cambia secondo la posizione di chi osserva. Due osservatori possono descrivere diversamente un movimento pur riferendosi allo stesso oggetto."
+        }
+      },
+      {
+        "id": "forme-mentis-ragionamento-per-analogia",
+        "representations": {
+          "minimal": "Ragionamento per analogia",
+          "synthetic": "Una relazione nota viene confrontata con una relazione in un ambito diverso.",
+          "extended": "Una relazione nota viene confrontata con una relazione in un ambito diverso. Il confronto può conservare i ruoli fra elementi anche quando gli elementi materiali cambiano."
+        }
+      },
+      {
+        "id": "forme-mentis-astrazione-progressiva",
+        "representations": {
+          "minimal": "Astrazione progressiva",
+          "synthetic": "Più casi vengono riscritti con meno dettagli finché appare una struttura comune.",
+          "extended": "Più casi vengono riscritti con meno dettagli finché appare una struttura comune. Ogni dettaglio tolto rende il modello più generale e lascia meno informazioni per distinguere le eccezioni."
+        }
+      }
+    ],
+    "discipline": [
+      {
+        "id": "discipline-termodinamica",
+        "representations": {
+          "minimal": "Termodinamica",
+          "synthetic": "La termodinamica mette in relazione calore, lavoro e stati di un sistema.",
+          "extended": "La termodinamica mette in relazione calore, lavoro e stati di un sistema. Si può descrivere una trasformazione con grandezze misurabili senza seguire ogni singola molecola."
+        }
+      },
+      {
+        "id": "discipline-antropologia",
+        "representations": {
+          "minimal": "Antropologia",
+          "synthetic": "L'antropologia studia come pratiche e significati prendono forma negli ambienti umani.",
+          "extended": "L'antropologia studia come pratiche e significati prendono forma negli ambienti umani. Lo stesso gesto può assumere ruoli diversi a seconda di chi lo compie, del luogo e dell'occasione."
+        }
+      },
+      {
+        "id": "discipline-cartografia",
+        "representations": {
+          "minimal": "Cartografia",
+          "synthetic": "La cartografia trasforma un territorio in una rappresentazione selettiva.",
+          "extended": "La cartografia trasforma un territorio in una rappresentazione selettiva. La scala e la legenda decidono quali differenze possono essere lette a colpo d'occhio."
+        }
+      },
+      {
+        "id": "discipline-filologia",
+        "representations": {
+          "minimal": "Filologia",
+          "synthetic": "La filologia confronta le testimonianze di un testo e le sue trasformazioni.",
+          "extended": "La filologia confronta le testimonianze di un testo e le sue trasformazioni. Una variante può essere un errore di copia, una correzione o la traccia di una versione precedente."
+        }
+      },
+      {
+        "id": "discipline-cronobiologia",
+        "representations": {
+          "minimal": "Cronobiologia",
+          "synthetic": "La cronobiologia studia i ritmi temporali degli organismi.",
+          "extended": "La cronobiologia studia i ritmi temporali degli organismi. La stessa attività può presentarsi con intensità diversa a seconda del momento del ciclo."
+        }
+      },
+      {
+        "id": "discipline-ergonomia",
+        "representations": {
+          "minimal": "Ergonomia",
+          "synthetic": "L'ergonomia studia la relazione fra persone, attività e strumenti.",
+          "extended": "L'ergonomia studia la relazione fra persone, attività e strumenti. Cambiare l'altezza di un piano può modificare una sequenza di movimenti senza cambiare il compito."
+        }
+      },
+      {
+        "id": "discipline-archeologia",
+        "representations": {
+          "minimal": "Archeologia",
+          "synthetic": "L'archeologia ricostruisce attività passate a partire da tracce materiali.",
+          "extended": "L'archeologia ricostruisce attività passate a partire da tracce materiali. La posizione relativa di due oggetti può informare quanto la forma dei singoli oggetti."
+        }
+      },
+      {
+        "id": "discipline-semiotica",
+        "representations": {
+          "minimal": "Semiotica",
+          "synthetic": "La semiotica studia come un segno rinvia a qualcosa per chi lo interpreta.",
+          "extended": "La semiotica studia come un segno rinvia a qualcosa per chi lo interpreta. Una freccia può indicare direzione, causalità o successione secondo il sistema in cui compare."
+        }
+      },
+      {
+        "id": "discipline-idrologia",
+        "representations": {
+          "minimal": "Idrologia",
+          "synthetic": "L'idrologia studia il movimento e la distribuzione dell'acqua.",
+          "extended": "L'idrologia studia il movimento e la distribuzione dell'acqua. Dopo una pioggia parte dell'acqua scorre in superficie, parte entra nel suolo e parte si accumula."
+        }
+      },
+      {
+        "id": "discipline-economia-comportamentale",
+        "representations": {
+          "minimal": "Economia comportamentale",
+          "synthetic": "L'economia comportamentale studia come le persone prendono decisioni in contesti economici.",
+          "extended": "L'economia comportamentale studia come le persone prendono decisioni in contesti economici. Due opzioni equivalenti nel risultato atteso possono essere percepite diversamente secondo come vengono presentate."
+        }
+      },
+      {
+        "id": "discipline-sismologia",
+        "representations": {
+          "minimal": "Sismologia",
+          "synthetic": "La sismologia usa onde e registrazioni per indagare terremoti e struttura della Terra.",
+          "extended": "La sismologia usa onde e registrazioni per indagare terremoti e struttura della Terra. Più strumenti registrano lo stesso evento in momenti diversi, secondo la distanza e il mezzo attraversato."
+        }
+      },
+      {
+        "id": "discipline-lessicografia",
+        "representations": {
+          "minimal": "Lessicografia",
+          "synthetic": "La lessicografia osserva usi diversi di una parola e li organizza in voci.",
+          "extended": "La lessicografia osserva usi diversi di una parola e li organizza in voci. Un esempio d'uso può mostrare un significato che resta poco chiaro nella definizione astratta."
+        }
+      }
+    ],
+    "pattern_naturali": [
+      {
+        "id": "natura-01",
+        "representations": {
+          "minimal": "Dispersione dei semi",
+          "synthetic": "I semi possono allontanarsi dalla pianta madre usando vettori diversi.",
+          "extended": "I semi possono allontanarsi dalla pianta madre usando vettori diversi. Alcuni galleggiano, altri vengono trasportati dal vento o dagli animali."
+        }
+      },
+      {
+        "id": "natura-02",
+        "representations": {
+          "minimal": "Mimetismo batesiano",
+          "synthetic": "Una specie innocua può assomigliare a una specie che i predatori evitano.",
+          "extended": "Una specie innocua può assomigliare a una specie che i predatori evitano. La somiglianza riguarda il segnale che il predatore riconosce e usa per evitare un incontro."
+        }
+      },
+      {
+        "id": "natura-03",
+        "representations": {
+          "minimal": "Successione ecologica",
+          "synthetic": "Dopo una perturbazione cambia nel tempo la composizione di una comunità.",
+          "extended": "Dopo una perturbazione cambia nel tempo la composizione di una comunità. Chi arriva per primo può modificare le condizioni per chi arriverebbe in seguito."
+        }
+      },
+      {
+        "id": "pattern-naturali-simbiosi-mutualistica",
+        "representations": {
+          "minimal": "Simbiosi mutualistica",
+          "synthetic": "Due specie possono trarre vantaggio dalla stessa interazione.",
+          "extended": "Due specie possono trarre vantaggio dalla stessa interazione. Lo scambio può riguardare beni diversi, come cibo da una parte e trasporto di polline dall'altra."
+        }
+      },
+      {
+        "id": "pattern-naturali-migrazione-stagionale",
+        "representations": {
+          "minimal": "Migrazione stagionale",
+          "synthetic": "Uno spostamento periodico segue condizioni che cambiano con le stagioni.",
+          "extended": "Uno spostamento periodico segue condizioni che cambiano con le stagioni. Il percorso può collegare luoghi che risultano favorevoli in periodi diversi dell'anno."
+        }
+      },
+      {
+        "id": "pattern-naturali-metamorfosi",
+        "representations": {
+          "minimal": "Metamorfosi",
+          "synthetic": "Uno stesso organismo assume forme diverse durante il suo sviluppo.",
+          "extended": "Uno stesso organismo assume forme diverse durante il suo sviluppo. Dopo la trasformazione cambiano anche i modi di muoversi e di trovare risorse."
+        }
+      },
+      {
+        "id": "pattern-naturali-convergenza-evolutiva",
+        "representations": {
+          "minimal": "Convergenza evolutiva",
+          "synthetic": "Linee evolutive distinte possono sviluppare caratteri analoghi.",
+          "extended": "Linee evolutive distinte possono sviluppare caratteri analoghi. Una proprietà simile può comparire quando problemi ambientali analoghi ricorrono in luoghi diversi."
+        }
+      },
+      {
+        "id": "pattern-naturali-dormienza",
+        "representations": {
+          "minimal": "Dormienza",
+          "synthetic": "Una fase di ridotta attività può durare fino al ritorno di condizioni favorevoli.",
+          "extended": "Una fase di ridotta attività può durare fino al ritorno di condizioni favorevoli. Un seme può restare inattivo oltre la stagione in cui è caduto."
+        }
+      },
+      {
+        "id": "pattern-naturali-colonizzazione-di-un-bordo",
+        "representations": {
+          "minimal": "Colonizzazione di un bordo",
+          "synthetic": "Un confine fra ambienti può offrire condizioni che mancano al loro interno.",
+          "extended": "Un confine fra ambienti può offrire condizioni che mancano al loro interno. Al bordo di una radura, luce e riparo possono convivere a pochi passi di distanza."
+        }
+      },
+      {
+        "id": "pattern-naturali-muta",
+        "representations": {
+          "minimal": "Muta",
+          "synthetic": "Un rivestimento viene sostituito quando cambia il corpo che ricopre.",
+          "extended": "Un rivestimento viene sostituito quando cambia il corpo che ricopre. Per un breve periodo il nuovo rivestimento può risultare più morbido e meno protettivo di quello lasciato."
+        }
+      },
+      {
+        "id": "pattern-naturali-banca-di-semi",
+        "representations": {
+          "minimal": "Banca di semi",
+          "synthetic": "Semi di annate diverse possono restare accumulati nello stesso terreno.",
+          "extended": "Semi di annate diverse possono restare accumulati nello stesso terreno. Dopo un disturbo, le nuove piante possono provenire da semi deposti molto prima."
+        }
+      },
+      {
+        "id": "pattern-naturali-gregarismo",
+        "representations": {
+          "minimal": "Gregarismo",
+          "synthetic": "Organismi vicini possono muoversi in gruppo mantenendo un coordinamento locale.",
+          "extended": "Organismi vicini possono muoversi in gruppo mantenendo un coordinamento locale. Una variazione di direzione passa fra vicini e diventa visibile a distanza come un movimento collettivo."
+        }
+      }
+    ],
+    "fenomeni_fisici": [
+      {
+        "id": "fisica-01",
+        "representations": {
+          "minimal": "Isteresi",
+          "synthetic": "Lo stato di un sistema può dipendere dal percorso seguito per arrivarci.",
+          "extended": "Lo stato di un sistema può dipendere dal percorso seguito per arrivarci. In un materiale magnetico, due percorsi diversi del campo possono lasciare magnetizzazioni diverse allo stesso valore del campo."
+        }
+      },
+      {
+        "id": "fisica-02",
+        "representations": {
+          "minimal": "Capillarità",
+          "synthetic": "Un liquido può risalire in un passaggio stretto che riesce a bagnare.",
+          "extended": "Un liquido può risalire in un passaggio stretto che riesce a bagnare. Un angolo sottile trattiene liquido anche quando la superficie vicina sembra asciutta."
+        }
+      },
+      {
+        "id": "fisica-03",
+        "representations": {
+          "minimal": "Risonanza",
+          "synthetic": "Piccole sollecitazioni ripetute possono amplificare una risposta vicino a una frequenza naturale.",
+          "extended": "Piccole sollecitazioni ripetute possono amplificare una risposta vicino a una frequenza naturale. Una successione di spinte fa salire un'altalena quando accompagna il ritmo del suo movimento."
+        }
+      },
+      {
+        "id": "fenomeni-fisici-diffusione",
+        "representations": {
+          "minimal": "Diffusione",
+          "synthetic": "Movimenti microscopici possono distribuire una sostanza verso regioni meno concentrate.",
+          "extended": "Movimenti microscopici possono distribuire una sostanza verso regioni meno concentrate. Una goccia di colorante allarga i bordi nel bicchiere anche in assenza di una corrente visibile."
+        }
+      },
+      {
+        "id": "fenomeni-fisici-tensione-superficiale",
+        "representations": {
+          "minimal": "Tensione superficiale",
+          "synthetic": "La superficie di un liquido tende a ridurre la propria area.",
+          "extended": "La superficie di un liquido tende a ridurre la propria area. Una piccola goccia libera assume una forma arrotondata finché gravità e contatti hanno effetti limitati."
+        }
+      },
+      {
+        "id": "fenomeni-fisici-transizione-di-fase",
+        "representations": {
+          "minimal": "Transizione di fase",
+          "synthetic": "Una variazione delle condizioni può cambiare lo stato della materia.",
+          "extended": "Una variazione delle condizioni può cambiare lo stato della materia. Durante la fusione coesistono regioni solide e liquide della stessa sostanza."
+        }
+      },
+      {
+        "id": "fenomeni-fisici-attrito-statico",
+        "representations": {
+          "minimal": "Attrito statico",
+          "synthetic": "Una forza può crescere senza movimento fino a superare una soglia.",
+          "extended": "Una forza può crescere senza movimento fino a superare una soglia. Una cassa resta ferma sotto spinte crescenti e comincia a scivolare oltre il limite di aderenza."
+        }
+      },
+      {
+        "id": "fenomeni-fisici-interferenza",
+        "representations": {
+          "minimal": "Interferenza",
+          "synthetic": "Onde sovrapposte possono rinforzarsi o attenuarsi secondo lo sfasamento.",
+          "extended": "Onde sovrapposte possono rinforzarsi o attenuarsi secondo lo sfasamento. Due sorgenti nello stesso mezzo possono lasciare zone calme fra zone dove il movimento è marcato."
+        }
+      },
+      {
+        "id": "fenomeni-fisici-rifrazione",
+        "representations": {
+          "minimal": "Rifrazione",
+          "synthetic": "Un'onda può cambiare direzione attraversando il confine fra mezzi diversi.",
+          "extended": "Un'onda può cambiare direzione attraversando il confine fra mezzi diversi. Una matita immersa sembra cambiare inclinazione precisamente nel punto in cui attraversa la superficie."
+        }
+      },
+      {
+        "id": "fenomeni-fisici-inerzia",
+        "representations": {
+          "minimal": "Inerzia",
+          "synthetic": "Un corpo mantiene il proprio moto quando la forza risultante è nulla.",
+          "extended": "Un corpo mantiene il proprio moto quando la forza risultante è nulla. Quando il bus frena, un oggetto appoggiato tende a proseguire prima che l'attrito lo rallenti."
+        }
+      },
+      {
+        "id": "fenomeni-fisici-convezione",
+        "representations": {
+          "minimal": "Convezione",
+          "synthetic": "Il moto di un fluido trasporta calore da una zona all'altra.",
+          "extended": "Il moto di un fluido trasporta calore da una zona all'altra. In una stanza riscaldata dal basso, l'aria che sale può essere sostituita da aria più fredda che scende."
+        }
+      },
+      {
+        "id": "fenomeni-fisici-raffreddamento-evaporativo",
+        "representations": {
+          "minimal": "Raffreddamento evaporativo",
+          "synthetic": "L'evaporazione può sottrarre energia termica alla superficie da cui avviene.",
+          "extended": "L'evaporazione può sottrarre energia termica alla superficie da cui avviene. Un panno umido esposto all'aria può risultare più freddo mentre perde acqua."
+        }
+      }
+    ],
+    "strutture_matematiche": [
+      {
+        "id": "matematica-01",
+        "representations": {
+          "minimal": "Invariante",
+          "synthetic": "Una proprietà resta costante durante una trasformazione.",
+          "extended": "Una proprietà resta costante durante una trasformazione. Ruotare una figura rigida cambia il suo orientamento e lascia uguali le distanze interne."
+        }
+      },
+      {
+        "id": "strutture-matematiche-ricorsione",
+        "representations": {
+          "minimal": "Ricorsione",
+          "synthetic": "Una costruzione usa versioni più piccole della stessa costruzione.",
+          "extended": "Una costruzione usa versioni più piccole della stessa costruzione. La catena si arresta quando si incontra un caso base che può essere risolto direttamente."
+        }
+      },
+      {
+        "id": "strutture-matematiche-simmetria",
+        "representations": {
+          "minimal": "Simmetria",
+          "synthetic": "Una trasformazione può lasciare una configurazione indistinguibile da quella di partenza.",
+          "extended": "Una trasformazione può lasciare una configurazione indistinguibile da quella di partenza. Una rotazione di un quarto di giro sovrappone un quadrato a se stesso."
+        }
+      },
+      {
+        "id": "matematica-03",
+        "representations": {
+          "minimal": "Collo di bottiglia",
+          "synthetic": "La capacità di un percorso può dipendere da un tratto condiviso da molte alternative.",
+          "extended": "La capacità di un percorso può dipendere da un tratto condiviso da molte alternative. Aggiungere strade secondarie lascia invariato il flusso massimo se tutte conducono allo stesso ponte saturo."
+        }
+      },
+      {
+        "id": "strutture-matematiche-principio-dei-cassetti",
+        "representations": {
+          "minimal": "Principio dei cassetti",
+          "synthetic": "Distribuendo più oggetti che contenitori, almeno un contenitore ne riceve più di uno.",
+          "extended": "Distribuendo più oggetti che contenitori, almeno un contenitore ne riceve più di uno. Con tredici persone e dodici mesi, almeno due persone festeggiano il compleanno nello stesso mese."
+        }
+      },
+      {
+        "id": "strutture-matematiche-buco-topologico",
+        "representations": {
+          "minimal": "Buco topologico",
+          "synthetic": "Una deformazione continua conserva certi tipi di collegamento e di buco.",
+          "extended": "Una deformazione continua conserva certi tipi di collegamento e di buco. Una ciambella di gomma può cambiare forma senza perdere il foro finché la gomma non viene tagliata."
+        }
+      },
+      {
+        "id": "strutture-matematiche-grafo-bipartito",
+        "representations": {
+          "minimal": "Grafo bipartito",
+          "synthetic": "I legami collegano nodi di due gruppi distinti.",
+          "extended": "I legami collegano nodi di due gruppi distinti. Una rete fra persone e progetti può essere studiata attraverso le partecipazioni senza collegare direttamente due persone."
+        }
+      },
+      {
+        "id": "strutture-matematiche-parita",
+        "representations": {
+          "minimal": "Parità",
+          "synthetic": "Un numero è pari o dispari secondo il resto della divisione per due.",
+          "extended": "Un numero è pari o dispari secondo il resto della divisione per due. Se un'operazione scambia sempre due elementi, il conteggio delle inversioni va osservato modulo due."
+        }
+      },
+      {
+        "id": "strutture-matematiche-ordine-parziale",
+        "representations": {
+          "minimal": "Ordine parziale",
+          "synthetic": "Alcuni elementi possono essere ordinati fra loro mentre altri restano incomparabili.",
+          "extended": "Alcuni elementi possono essere ordinati fra loro mentre altri restano incomparabili. Fra attività con prerequisiti, due attività indipendenti possono avvenire in qualunque ordine."
+        }
+      },
+      {
+        "id": "strutture-matematiche-regressione-verso-la-media",
+        "representations": {
+          "minimal": "Regressione verso la media",
+          "synthetic": "Un'osservazione estrema tende spesso a essere seguita da una più vicina alla media.",
+          "extended": "Un'osservazione estrema tende spesso a essere seguita da una più vicina alla media. Il fenomeno emerge quando misure ripetute sono correlate in modo imperfetto e si selezionano i casi estremi."
+        }
+      },
+      {
+        "id": "strutture-matematiche-tassellazione",
+        "representations": {
+          "minimal": "Tassellazione",
+          "synthetic": "Figure ripetute possono coprire una superficie senza vuoti né sovrapposizioni.",
+          "extended": "Figure ripetute possono coprire una superficie senza vuoti né sovrapposizioni. Una stessa piastrella può essere ruotata e traslata per far combaciare i propri bordi con quelli vicini."
+        }
+      },
+      {
+        "id": "strutture-matematiche-attesa-condizionata",
+        "representations": {
+          "minimal": "Attesa condizionata",
+          "synthetic": "Una previsione media può cambiare quando si conosce una condizione.",
+          "extended": "Una previsione media può cambiare quando si conosce una condizione. L'attesa prevista per un autobus cambia quando si apprende che il viaggio precedente è già in ritardo."
+        }
+      }
+    ],
+    "paradossi": [
+      {
+        "id": "matematica-02",
+        "representations": {
+          "minimal": "Paradosso del compleanno",
+          "synthetic": "In un gruppo di 23 persone è più probabile che no che due condividano il compleanno nel modello uniforme a 365 giorni.",
+          "extended": "In un gruppo di 23 persone è più probabile che no che due condividano il compleanno nel modello uniforme a 365 giorni. Il calcolo considera tutte le coppie possibili, ciascuna con una propria opportunità di coincidere."
+        }
+      },
+      {
+        "id": "paradossi-paradosso-di-simpson",
+        "representations": {
+          "minimal": "Paradosso di Simpson",
+          "synthetic": "Una tendenza presente in singoli gruppi può invertirsi nei dati aggregati.",
+          "extended": "Una tendenza presente in singoli gruppi può invertirsi nei dati aggregati. La proporzione diversa con cui ciascun gruppo contribuisce al totale può cambiare il segno del confronto."
+        }
+      },
+      {
+        "id": "paradossi-paradosso-del-mentitore",
+        "representations": {
+          "minimal": "Paradosso del mentitore",
+          "synthetic": "Una frase che dice di essere falsa mette in tensione le assegnazioni di verità.",
+          "extended": "Una frase che dice di essere falsa mette in tensione le assegnazioni di verità. Prenderla per vera rende vero ciò che afferma, cioè che è falsa."
+        }
+      },
+      {
+        "id": "paradossi-nave-di-teseo",
+        "representations": {
+          "minimal": "Nave di Teseo",
+          "synthetic": "La sostituzione graduale di tutte le parti pone un problema di identità.",
+          "extended": "La sostituzione graduale di tutte le parti pone un problema di identità. La continuità della nave in servizio e l'eventuale rimontaggio dei pezzi originali indicano due criteri diversi."
+        }
+      },
+      {
+        "id": "paradossi-paradosso-dei-gemelli",
+        "representations": {
+          "minimal": "Paradosso dei gemelli",
+          "synthetic": "Due viaggiatori riuniti possono aver accumulato tempi propri diversi.",
+          "extended": "Due viaggiatori riuniti possono aver accumulato tempi propri diversi. Nel caso relativistico, uno dei gemelli segue una traiettoria di andata e ritorno diversa da quella dell'altro."
+        }
+      },
+      {
+        "id": "paradossi-paradosso-di-braess",
+        "representations": {
+          "minimal": "Paradosso di Braess",
+          "synthetic": "Un collegamento in più può far aumentare i tempi di viaggio in una rete.",
+          "extended": "Un collegamento in più può far aumentare i tempi di viaggio in una rete. Le scelte di percorso individuali possono spostare il traffico verso un equilibrio collettivamente più lento."
+        }
+      },
+      {
+        "id": "paradossi-paradosso-dell-amicizia",
+        "representations": {
+          "minimal": "Paradosso dell'amicizia",
+          "synthetic": "In molte reti, gli amici tendono in media ad avere più amici della persona osservata.",
+          "extended": "In molte reti, gli amici tendono in media ad avere più amici della persona osservata. I nodi con molti legami sono rappresentati più spesso quando si guarda la rete attraverso i legami."
+        }
+      },
+      {
+        "id": "paradossi-paradosso-di-olbers",
+        "representations": {
+          "minimal": "Paradosso di Olbers",
+          "synthetic": "Un cielo notturno scuro pone un problema per un universo statico, eterno e uniformemente stellato.",
+          "extended": "Un cielo notturno scuro pone un problema per un universo statico, eterno e uniformemente stellato. In quel modello, lungo quasi ogni linea di vista si dovrebbe finire su una superficie stellare."
+        }
+      },
+      {
+        "id": "paradossi-paradosso-del-sorite",
+        "representations": {
+          "minimal": "Paradosso del sorite",
+          "synthetic": "Piccole variazioni ripetute mettono in difficoltà le categorie vaghe.",
+          "extended": "Piccole variazioni ripetute mettono in difficoltà le categorie vaghe. Togliere un granello sembra innocuo per la parola mucchio, ma ripetere il gesto ne elimina il referente."
+        }
+      },
+      {
+        "id": "paradossi-paradosso-della-tolleranza",
+        "representations": {
+          "minimal": "Paradosso della tolleranza",
+          "synthetic": "Una tolleranza senza limiti può lasciare spazio alla soppressione della tolleranza stessa.",
+          "extended": "Una tolleranza senza limiti può lasciare spazio alla soppressione della tolleranza stessa. Il caso pone una tensione fra mantenere aperto uno spazio pubblico e preservarne le condizioni di apertura."
+        }
+      },
+      {
+        "id": "paradossi-il-barbiere",
+        "representations": {
+          "minimal": "Il barbiere",
+          "synthetic": "Un barbiere rade tutti e soli quelli che non si radono da sé.",
+          "extended": "Un barbiere rade tutti e soli quelli che non si radono da sé. Applicare la stessa regola al barbiere produce una contraddizione a prescindere dalla risposta."
+        }
+      },
+      {
+        "id": "paradossi-paradosso-del-nonno",
+        "representations": {
+          "minimal": "Paradosso del nonno",
+          "synthetic": "Intervenire sul passato può eliminare una condizione necessaria dell'intervento stesso.",
+          "extended": "Intervenire sul passato può eliminare una condizione necessaria dell'intervento stesso. Un viaggio immaginario modifica una catena di eventi fino a cancellare il motivo per cui il viaggio è avvenuto."
+        }
+      }
+    ],
+    "anomalie": [
+      {
+        "id": "anomalie-mercurio-e-il-perielio",
+        "representations": {
+          "minimal": "Mercurio e il perielio",
+          "synthetic": "L'orbita di Mercurio presenta una precessione residua nella descrizione newtoniana.",
+          "extended": "L'orbita di Mercurio presenta una precessione residua nella descrizione newtoniana. La relatività generale spiega lo scarto con una diversa descrizione della gravità."
+        }
+      },
+      {
+        "id": "anomalie-acqua-a-quattro-gradi",
+        "representations": {
+          "minimal": "Acqua a quattro gradi",
+          "synthetic": "L'acqua pura ha densità massima vicino a quattro gradi Celsius a pressione ordinaria.",
+          "extended": "L'acqua pura ha densità massima vicino a quattro gradi Celsius a pressione ordinaria. Raffreddandosi ulteriormente diventa meno densa prima di congelare."
+        }
+      },
+      {
+        "id": "anomalie-le-bande-di-giove",
+        "representations": {
+          "minimal": "Le bande di Giove",
+          "synthetic": "Le fasce visibili di Giove sono associate a venti che scorrono in direzioni alternate.",
+          "extended": "Le fasce visibili di Giove sono associate a venti che scorrono in direzioni alternate. Il vicino passaggio fra fasce è evidenziato dalla diversa velocità delle correnti."
+        }
+      },
+      {
+        "id": "anomalie-urano-e-la-previsione-di-nettuno",
+        "representations": {
+          "minimal": "Urano e la previsione di Nettuno",
+          "synthetic": "Deviazioni nell'orbita di Urano portarono a cercare un pianeta ancora invisibile.",
+          "extended": "Deviazioni nell'orbita di Urano portarono a cercare un pianeta ancora invisibile. La posizione di un corpo fu cercata a partire dai suoi effetti su un altro."
+        }
+      },
+      {
+        "id": "anomalie-espansione-cosmica-accelerata",
+        "representations": {
+          "minimal": "Espansione cosmica accelerata",
+          "synthetic": "Misure di supernove lontane indicarono un'espansione cosmica accelerata.",
+          "extended": "Misure di supernove lontane indicarono un'espansione cosmica accelerata. La luminosità osservata venne confrontata con modelli che prevedevano andamenti differenti."
+        }
+      },
+      {
+        "id": "anomalie-superconduttivita",
+        "representations": {
+          "minimal": "Superconduttività",
+          "synthetic": "Certi materiali perdono la resistenza elettrica sotto una temperatura critica.",
+          "extended": "Certi materiali perdono la resistenza elettrica sotto una temperatura critica. La resistenza può cadere bruscamente in un intervallo ristretto di temperature."
+        }
+      },
+      {
+        "id": "anomalie-figure-di-chladni",
+        "representations": {
+          "minimal": "Figure di Chladni",
+          "synthetic": "Granelli su una lastra vibrante si raccolgono lungo linee con poco movimento.",
+          "extended": "Granelli su una lastra vibrante si raccolgono lungo linee con poco movimento. Cambiando modo di vibrazione cambia la figura tracciata dagli accumuli."
+        }
+      },
+      {
+        "id": "anomalie-galleggiamento-del-ghiaccio",
+        "representations": {
+          "minimal": "Galleggiamento del ghiaccio",
+          "synthetic": "Il ghiaccio ordinario galleggia sull'acqua liquida perché è meno denso.",
+          "extended": "Il ghiaccio ordinario galleggia sull'acqua liquida perché è meno denso. Uno strato di ghiaccio può crescere in superficie mentre sotto rimane acqua liquida."
+        }
+      },
+      {
+        "id": "anomalie-sole-allo-zenit",
+        "representations": {
+          "minimal": "Sole allo zenit",
+          "synthetic": "Ai tropici il Sole può passare allo zenit e cancellare quasi l'ombra di un'asta verticale.",
+          "extended": "Ai tropici il Sole può passare allo zenit e cancellare quasi l'ombra di un'asta verticale. Un'ombra usata come riferimento perde lunghezza proprio nel momento in cui il Sole è più alto."
+        }
+      },
+      {
+        "id": "anomalie-lato-lontano-della-luna",
+        "representations": {
+          "minimal": "Lato lontano della Luna",
+          "synthetic": "La Luna rivolge in media la stessa faccia verso la Terra.",
+          "extended": "La Luna rivolge in media la stessa faccia verso la Terra. La faccia lontana riceve luce solare e ha a sua volta giorni e notti."
+        }
+      },
+      {
+        "id": "anomalie-fata-morgana",
+        "representations": {
+          "minimal": "Fata Morgana",
+          "synthetic": "Strati d'aria a temperature differenti possono sollevare o deformare immagini lontane.",
+          "extended": "Strati d'aria a temperature differenti possono sollevare o deformare immagini lontane. Una costa oltre l'orizzonte può apparire divisa in immagini sovrapposte."
+        }
+      },
+      {
+        "id": "anomalie-sovraraffreddamento",
+        "representations": {
+          "minimal": "Sovraraffreddamento",
+          "synthetic": "Un liquido può restare tale sotto il suo punto di congelamento.",
+          "extended": "Un liquido può restare tale sotto il suo punto di congelamento. La cristallizzazione può iniziare in seguito alla comparsa di un nucleo adatto."
+        }
+      }
+    ],
+    "eventi_storici": [
+      {
+        "id": "eventi-storici-la-stele-di-rosetta",
+        "representations": {
+          "minimal": "La stele di Rosetta",
+          "synthetic": "La stele conserva versioni dello stesso decreto in tre scritture.",
+          "extended": "La stele conserva versioni dello stesso decreto in tre scritture. Un testo leggibile offrì appigli per interpretare sequenze di segni meno familiari."
+        }
+      },
+      {
+        "id": "eventi-storici-il-pendolo-di-foucault",
+        "representations": {
+          "minimal": "Il pendolo di Foucault",
+          "synthetic": "Il pendolo mostrò la rotazione terrestre attraverso il mutare del suo piano apparente.",
+          "extended": "Il pendolo mostrò la rotazione terrestre attraverso il mutare del suo piano apparente. Un movimento lento divenne osservabile in uno spazio pubblico senza guardare il cielo."
+        }
+      },
+      {
+        "id": "eventi-storici-le-carte-della-luna-di-galileo",
+        "representations": {
+          "minimal": "Le carte della Luna di Galileo",
+          "synthetic": "Disegni telescopici mostrarono ombre sulla superficie lunare.",
+          "extended": "Disegni telescopici mostrarono ombre sulla superficie lunare. Cambiare illuminazione rese interpretabili le forme del rilievo."
+        }
+      },
+      {
+        "id": "eventi-storici-la-mappa-di-john-snow",
+        "representations": {
+          "minimal": "La mappa di John Snow",
+          "synthetic": "Una mappa dei casi di colera mise a fuoco un addensamento vicino a una pompa.",
+          "extended": "Una mappa dei casi di colera mise a fuoco un addensamento vicino a una pompa. La posizione degli indirizzi venne letta insieme alle abitudini di approvvigionamento."
+        }
+      },
+      {
+        "id": "eventi-storici-veduta-dalla-finestra",
+        "representations": {
+          "minimal": "Veduta dalla finestra",
+          "synthetic": "Una lunga esposizione rese possibile fissare una veduta dal vero.",
+          "extended": "Una lunga esposizione rese possibile fissare una veduta dal vero. Nel tempo dell'esposizione la luce si spostò fra i lati degli edifici."
+        }
+      },
+      {
+        "id": "eventi-storici-il-telegrafo-transatlantico",
+        "representations": {
+          "minimal": "Il telegrafo transatlantico",
+          "synthetic": "Un cavo sottomarino collegò telegraficamente le due sponde dell'Atlantico.",
+          "extended": "Un cavo sottomarino collegò telegraficamente le due sponde dell'Atlantico. La comunicazione attraverso l'oceano dipese dalla posa e dalla tenuta fisica di un unico collegamento."
+        }
+      },
+      {
+        "id": "eventi-storici-il-transito-di-venere",
+        "representations": {
+          "minimal": "Il transito di Venere",
+          "synthetic": "Osservatori lontani confrontarono il passaggio di Venere davanti al Sole.",
+          "extended": "Osservatori lontani confrontarono il passaggio di Venere davanti al Sole. La distanza fra i punti di osservazione trasformava piccoli scarti apparenti in misure utili."
+        }
+      },
+      {
+        "id": "eventi-storici-meteorologia-via-telegrafo",
+        "representations": {
+          "minimal": "Meteorologia via telegrafo",
+          "synthetic": "Il telegrafo rese più rapido raccogliere osservazioni meteo da località distanti.",
+          "extended": "Il telegrafo rese più rapido raccogliere osservazioni meteo da località distanti. Più stazioni trasformarono misure locali in un quadro contemporaneo su una regione."
+        }
+      },
+      {
+        "id": "eventi-storici-il-primo-messaggio-arpanet",
+        "representations": {
+          "minimal": "Il primo messaggio ARPANET",
+          "synthetic": "Il primo tentativo di inviare LOGIN sulla rete trasmise solo LO prima dell'interruzione.",
+          "extended": "Il primo tentativo di inviare LOGIN sulla rete trasmise solo LO prima dell'interruzione. Il frammento ricevuto documentò insieme il collegamento e il suo limite in quella prova."
+        }
+      },
+      {
+        "id": "eventi-storici-il-metro-campione",
+        "representations": {
+          "minimal": "Il metro campione",
+          "synthetic": "Un campione materiale conservò a lungo un riferimento condiviso per le misure di lunghezza.",
+          "extended": "Un campione materiale conservò a lungo un riferimento condiviso per le misure di lunghezza. Le copie dovevano essere confrontate con il riferimento tramite una catena di misurazioni."
+        }
+      },
+      {
+        "id": "eventi-storici-apertura-del-canale-di-suez",
+        "representations": {
+          "minimal": "Apertura del canale di Suez",
+          "synthetic": "Il canale collegò due mari attraverso una nuova via navigabile.",
+          "extended": "Il canale collegò due mari attraverso una nuova via navigabile. Un taglio locale ridisegnò distanze e fermate di viaggi molto più lunghi."
+        }
+      },
+      {
+        "id": "eventi-storici-apollo-8-e-earthrise",
+        "representations": {
+          "minimal": "Apollo 8 e Earthrise",
+          "synthetic": "L'equipaggio di Apollo 8 fotografò la Terra sopra l'orizzonte della Luna.",
+          "extended": "L'equipaggio di Apollo 8 fotografò la Terra sopra l'orizzonte della Luna. Il luogo abitato diventò un piccolo corpo illuminato visto da una prospettiva esterna."
+        }
+      }
+    ],
+    "arte": [
+      {
+        "id": "arte-02",
+        "representations": {
+          "minimal": "Spazio negativo",
+          "synthetic": "La zona attorno a una figura può diventare leggibile quanto la figura.",
+          "extended": "La zona attorno a una figura può diventare leggibile quanto la figura. Uno stesso contorno può separare una forma interna e un profilo esterno altrettanto riconoscibili."
+        }
+      },
+      {
+        "id": "arte-chiaroscuro",
+        "representations": {
+          "minimal": "Chiaroscuro",
+          "synthetic": "Zone chiare e scure possono suggerire il volume.",
+          "extended": "Zone chiare e scure possono suggerire il volume. Una superficie piana acquista profondità quando le ombre si dispongono secondo una luce coerente."
+        }
+      },
+      {
+        "id": "arte-palinsesto",
+        "representations": {
+          "minimal": "Palinsesto",
+          "synthetic": "Una superficie riscritta conserva tracce della scrittura precedente.",
+          "extended": "Una superficie riscritta conserva tracce della scrittura precedente. Segni di epoche diverse occupano gli stessi punti senza avere lo stesso grado di visibilità."
+        }
+      },
+      {
+        "id": "arte-montaggio",
+        "representations": {
+          "minimal": "Montaggio",
+          "synthetic": "Accostare immagini modifica il significato che ciascuna acquista.",
+          "extended": "Accostare immagini modifica il significato che ciascuna acquista. Un volto neutro può essere letto diversamente se appare dopo un pasto o dopo una stanza vuota."
+        }
+      },
+      {
+        "id": "arte-trompe-lil",
+        "representations": {
+          "minimal": "Trompe-l’œil",
+          "synthetic": "Una superficie dipinta può imitare uno spazio reale.",
+          "extended": "Una superficie dipinta può imitare uno spazio reale. Dalla posizione prevista la nicchia sembra profonda e l'illusione cede appena cambia il punto di vista."
+        }
+      },
+      {
+        "id": "arte-sfumato",
+        "representations": {
+          "minimal": "Sfumato",
+          "synthetic": "Passaggi graduali di tono rendono difficili da individuare i contorni.",
+          "extended": "Passaggi graduali di tono rendono difficili da individuare i contorni. Il volto emerge dallo sfondo senza che una linea netta ne racchiuda i bordi."
+        }
+      },
+      {
+        "id": "arte-grisaglia",
+        "representations": {
+          "minimal": "Grisaglia",
+          "synthetic": "Una composizione in toni di grigio può evocare rilievo o scultura.",
+          "extended": "Una composizione in toni di grigio può evocare rilievo o scultura. La riduzione cromatica rende particolarmente leggibile la distribuzione delle luci."
+        }
+      },
+      {
+        "id": "arte-collage",
+        "representations": {
+          "minimal": "Collage",
+          "synthetic": "Frammenti provenienti da materiali differenti formano una nuova superficie.",
+          "extended": "Frammenti provenienti da materiali differenti formano una nuova superficie. La giuntura può restare visibile e conservare un indizio sulla provenienza di ogni pezzo."
+        }
+      },
+      {
+        "id": "arte-prospettiva-atmosferica",
+        "representations": {
+          "minimal": "Prospettiva atmosferica",
+          "synthetic": "Oggetti lontani possono apparire più chiari e meno contrastati.",
+          "extended": "Oggetti lontani possono apparire più chiari e meno contrastati. Più fasce di colline si distinguono grazie alla progressiva perdita di contrasto."
+        }
+      },
+      {
+        "id": "arte-ready-made",
+        "representations": {
+          "minimal": "Ready-made",
+          "synthetic": "Un oggetto ordinario assume un ruolo diverso attraverso la sua esposizione.",
+          "extended": "Un oggetto ordinario assume un ruolo diverso attraverso la sua esposizione. La posizione nella sala e il titolo cambiano ciò che il visitatore osserva nell'oggetto."
+        }
+      },
+      {
+        "id": "arte-punto-di-fuga",
+        "representations": {
+          "minimal": "Punto di fuga",
+          "synthetic": "Linee parallele nello spazio possono convergere nella rappresentazione.",
+          "extended": "Linee parallele nello spazio possono convergere nella rappresentazione. Le varie direzioni del disegno fanno intuire la posizione da cui è osservata la scena."
+        }
+      },
+      {
+        "id": "arte-traccia-della-correzione",
+        "representations": {
+          "minimal": "Traccia della correzione",
+          "synthetic": "Una modifica può lasciare visibile una parte della decisione precedente.",
+          "extended": "Una modifica può lasciare visibile una parte della decisione precedente. Sotto il nuovo contorno di un braccio resta una linea che rivela una posizione abbandonata."
+        }
+      }
+    ],
+    "musica": [
+      {
+        "id": "arte-01",
+        "representations": {
+          "minimal": "Contrappunto",
+          "synthetic": "Linee melodiche indipendenti contribuiscono alla stessa composizione.",
+          "extended": "Linee melodiche indipendenti contribuiscono alla stessa composizione. Ogni voce conserva un andamento riconoscibile mentre cambiano le distanze fra le note delle diverse voci."
+        }
+      },
+      {
+        "id": "arte-03",
+        "representations": {
+          "minimal": "Ostinato",
+          "synthetic": "Un motivo si ripete mentre altri elementi cambiano.",
+          "extended": "Un motivo si ripete mentre altri elementi cambiano. Un basso costante diventa riconoscibile sotto successioni armoniche differenti."
+        }
+      },
+      {
+        "id": "musica-dissonanza",
+        "representations": {
+          "minimal": "Dissonanza",
+          "synthetic": "Una combinazione di suoni può creare tensione nel proprio contesto musicale.",
+          "extended": "Una combinazione di suoni può creare tensione nel proprio contesto musicale. La medesima combinazione può agire come arrivo, sospensione o invito a proseguire."
+        }
+      },
+      {
+        "id": "musica-improvvisazione",
+        "representations": {
+          "minimal": "Improvvisazione",
+          "synthetic": "Una parte viene inventata durante l'esecuzione.",
+          "extended": "Una parte viene inventata durante l'esecuzione. La forma comune resta comprensibile mentre i musicisti rispondono a eventi che non erano stati scritti."
+        }
+      },
+      {
+        "id": "musica-canone",
+        "representations": {
+          "minimal": "Canone",
+          "synthetic": "Una voce riprende una melodia già avviata da un'altra voce.",
+          "extended": "Una voce riprende una melodia già avviata da un'altra voce. Il ritardo fra le entrate crea sovrapposizioni sempre diverse nello stesso materiale."
+        }
+      },
+      {
+        "id": "musica-pedale-armonico",
+        "representations": {
+          "minimal": "Pedale armonico",
+          "synthetic": "Una nota rimane ferma mentre le armonie intorno cambiano.",
+          "extended": "Una nota rimane ferma mentre le armonie intorno cambiano. La stessa nota può passare da una relazione stabile a una più tesa senza cambiare altezza."
+        }
+      },
+      {
+        "id": "musica-ritardo-armonico",
+        "representations": {
+          "minimal": "Ritardo armonico",
+          "synthetic": "Una nota dell'accordo precedente persiste anche quando cambia l'armonia.",
+          "extended": "Una nota dell'accordo precedente persiste anche quando cambia l'armonia. Ciò che prima era stabile diventa temporaneamente teso e può risolversi dopo il cambio."
+        }
+      },
+      {
+        "id": "musica-sincope",
+        "representations": {
+          "minimal": "Sincope",
+          "synthetic": "Un accento può cadere dove il ritmo stabilito lo rende inatteso.",
+          "extended": "Un accento può cadere dove il ritmo stabilito lo rende inatteso. Lo spostamento si percepisce perché il modello di pulsazioni rimane riconoscibile."
+        }
+      },
+      {
+        "id": "musica-tema-e-variazioni",
+        "representations": {
+          "minimal": "Tema e variazioni",
+          "synthetic": "Un materiale riconoscibile viene presentato in forme via via diverse.",
+          "extended": "Un materiale riconoscibile viene presentato in forme via via diverse. Una variazione può conservare il profilo melodico cambiandone ritmo, registro o accompagnamento."
+        }
+      },
+      {
+        "id": "musica-call-and-response",
+        "representations": {
+          "minimal": "Call and response",
+          "synthetic": "Un intervento musicale riceve una risposta che occupa uno spazio distinto.",
+          "extended": "Un intervento musicale riceve una risposta che occupa uno spazio distinto. La risposta può imitare, contraddire o completare ciò che la precede."
+        }
+      },
+      {
+        "id": "musica-poliritmia",
+        "representations": {
+          "minimal": "Poliritmia",
+          "synthetic": "Schemi ritmici differenti possono convivere nello stesso intervallo.",
+          "extended": "Schemi ritmici differenti possono convivere nello stesso intervallo. Due e tre pulsazioni coincidono all'inizio del ciclo e si separano all'interno."
+        }
+      },
+      {
+        "id": "musica-cadenza-evitata",
+        "representations": {
+          "minimal": "Cadenza evitata",
+          "synthetic": "Una progressione prepara una conclusione e conduce a un accordo differente.",
+          "extended": "Una progressione prepara una conclusione e conduce a un accordo differente. L'attesa di chiusura rimane udibile anche quando l'arrivo cambia il seguito del brano."
+        }
+      }
+    ],
+    "culture": [
+      {
+        "id": "culture-ospitalita-rituale",
+        "representations": {
+          "minimal": "Ospitalità rituale",
+          "synthetic": "Un gesto stabilito segna il passaggio da estraneo a ospite.",
+          "extended": "Un gesto stabilito segna il passaggio da estraneo a ospite. In alcuni contesti una bevanda offerta precede la conversazione e ne definisce il ritmo."
+        }
+      },
+      {
+        "id": "culture-ciclo-cerimoniale",
+        "representations": {
+          "minimal": "Ciclo cerimoniale",
+          "synthetic": "Una pratica ritorna a intervalli che appartengono a un calendario condiviso.",
+          "extended": "Una pratica ritorna a intervalli che appartengono a un calendario condiviso. Chi l'ha vista l'anno prima può riconoscerne la sequenza anche se sono cambiate le persone."
+        }
+      },
+      {
+        "id": "culture-festa-di-vicinato",
+        "representations": {
+          "minimal": "Festa di vicinato",
+          "synthetic": "Uno spazio familiare cambia uso per un periodo limitato.",
+          "extended": "Uno spazio familiare cambia uso per un periodo limitato. Una strada destinata al transito diventa un luogo in cui tavoli e sedie favoriscono incontri."
+        }
+      },
+      {
+        "id": "culture-passaggio-di-soglia",
+        "representations": {
+          "minimal": "Passaggio di soglia",
+          "synthetic": "Un rito separa due ruoli e segna un momento intermedio.",
+          "extended": "Un rito separa due ruoli e segna un momento intermedio. Chi partecipa attraversa una sequenza nella quale il vecchio ruolo è sospeso prima che inizi quello nuovo."
+        }
+      },
+      {
+        "id": "culture-scambio-di-doni",
+        "representations": {
+          "minimal": "Scambio di doni",
+          "synthetic": "Oggetti offerti possono stabilire e mantenere relazioni nel tempo.",
+          "extended": "Oggetti offerti possono stabilire e mantenere relazioni nel tempo. Un dono può acquistare senso anche per il momento in cui la risposta è attesa, rinviata o lasciata aperta."
+        }
+      },
+      {
+        "id": "culture-memoria-orale",
+        "representations": {
+          "minimal": "Memoria orale",
+          "synthetic": "Una storia trasmessa a voce può conservare una struttura condivisa variando nei dettagli.",
+          "extended": "Una storia trasmessa a voce può conservare una struttura condivisa variando nei dettagli. Due narratori tengono fermo un episodio centrale e lo collegano a luoghi e nomi diversi."
+        }
+      },
+      {
+        "id": "culture-tessitura-di-gruppo",
+        "representations": {
+          "minimal": "Tessitura di gruppo",
+          "synthetic": "Un lavoro di tessitura condiviso può distribuire gesti e ruoli nello spazio.",
+          "extended": "Un lavoro di tessitura condiviso può distribuire gesti e ruoli nello spazio. Le persone imparano il ritmo guardandosi e producono parti che devono combaciare."
+        }
+      },
+      {
+        "id": "culture-rituale-di-commiato",
+        "representations": {
+          "minimal": "Rituale di commiato",
+          "synthetic": "Un saluto ripetuto segna il momento in cui si scioglie un incontro.",
+          "extended": "Un saluto ripetuto segna il momento in cui si scioglie un incontro. Il gesto finale permette a persone diverse di uscire dallo stesso ruolo nello stesso momento."
+        }
+      },
+      {
+        "id": "culture-consuetudine-di-precedenza",
+        "representations": {
+          "minimal": "Consuetudine di precedenza",
+          "synthetic": "Una comunità può assegnare turni a partire da precedenze condivise.",
+          "extended": "Una comunità può assegnare turni a partire da precedenze condivise. La stessa sedia vuota può essere disponibile, riservata o lasciata libera per riguardo."
+        }
+      },
+      {
+        "id": "culture-giornata-del-mercato",
+        "representations": {
+          "minimal": "Giornata del mercato",
+          "synthetic": "Un appuntamento ricorrente concentra scambi e incontri in un luogo.",
+          "extended": "Un appuntamento ricorrente concentra scambi e incontri in un luogo. Banchi temporanei fanno emergere una geografia del quartiere che il giorno dopo scompare."
+        }
+      },
+      {
+        "id": "culture-oggetto-di-famiglia",
+        "representations": {
+          "minimal": "Oggetto di famiglia",
+          "synthetic": "Un oggetto può passare di mano portando con sé una storia condivisa.",
+          "extended": "Un oggetto può passare di mano portando con sé una storia condivisa. Il valore dell'oggetto cambia quando se ne conoscono i passaggi e le persone coinvolte."
+        }
+      },
+      {
+        "id": "culture-coro-della-comunita",
+        "representations": {
+          "minimal": "Coro della comunità",
+          "synthetic": "Un gruppo rende udibile una risposta o un ritornello comune.",
+          "extended": "Un gruppo rende udibile una risposta o un ritornello comune. La ripetizione permette anche a chi arriva dopo di capire quando entrare."
+        }
+      }
+    ],
+    "linguaggio": [
+      {
+        "id": "linguaggio-metonimia",
+        "representations": {
+          "minimal": "Metonimia",
+          "synthetic": "Un'espressione nomina qualcosa mediante un elemento che le è associato.",
+          "extended": "Un'espressione nomina qualcosa mediante un elemento che le è associato. Dire che il tavolo ha deciso può indicare un insieme di persone sedute o rappresentate intorno ad esso."
+        }
+      },
+      {
+        "id": "linguaggio-falso-amico",
+        "representations": {
+          "minimal": "Falso amico",
+          "synthetic": "Parole simili in lingue diverse possono avere significati differenti.",
+          "extended": "Parole simili in lingue diverse possono avere significati differenti. La somiglianza visiva fa sembrare la traduzione automatica proprio dove serve controllare il contesto."
+        }
+      },
+      {
+        "id": "linguaggio-retroformazione",
+        "representations": {
+          "minimal": "Retroformazione",
+          "synthetic": "Una parola nuova può nascere trattando una sua parte come se fosse una desinenza.",
+          "extended": "Una parola nuova può nascere trattando una sua parte come se fosse una desinenza. In inglese edit si è formato da editor come se editor fosse regolarmente derivato dal verbo."
+        }
+      },
+      {
+        "id": "linguaggio-deissi",
+        "representations": {
+          "minimal": "Deissi",
+          "synthetic": "Parole come qui e domani cambiano riferimento con la situazione.",
+          "extended": "Parole come qui e domani cambiano riferimento con la situazione. Una frase conservata senza data e luogo può mantenere le parole e perdere le coordinate necessarie."
+        }
+      },
+      {
+        "id": "linguaggio-polisemia",
+        "representations": {
+          "minimal": "Polisemia",
+          "synthetic": "La stessa parola può avere più significati collegati.",
+          "extended": "La stessa parola può avere più significati collegati. Una radice può appartenere a una pianta, a un problema o a un albero genealogico."
+        }
+      },
+      {
+        "id": "linguaggio-eufemismo",
+        "representations": {
+          "minimal": "Eufemismo",
+          "synthetic": "Una scelta lessicale può attenuare il modo in cui un fatto viene nominato.",
+          "extended": "Una scelta lessicale può attenuare il modo in cui un fatto viene nominato. La sostituzione conserva parte del riferimento e cambia ciò che gli interlocutori percepiscono come diretto."
+        }
+      },
+      {
+        "id": "linguaggio-implicatura",
+        "representations": {
+          "minimal": "Implicatura",
+          "synthetic": "Una frase può comunicare più di quanto afferma letteralmente.",
+          "extended": "Una frase può comunicare più di quanto afferma letteralmente. Dire che alcuni hanno risposto può suggerire che altri non l'abbiano fatto, secondo il contesto."
+        }
+      },
+      {
+        "id": "linguaggio-anfibologia",
+        "representations": {
+          "minimal": "Anfibologia",
+          "synthetic": "Una stessa frase può ammettere più strutture grammaticali.",
+          "extended": "Una stessa frase può ammettere più strutture grammaticali. Con un binocolo può descrivere lo strumento di chi guarda oppure l'oggetto portato da chi è osservato."
+        }
+      },
+      {
+        "id": "linguaggio-prestito-linguistico",
+        "representations": {
+          "minimal": "Prestito linguistico",
+          "synthetic": "Una lingua può adottare parole provenienti da un'altra.",
+          "extended": "Una lingua può adottare parole provenienti da un'altra. La parola presa in prestito può adattare suoni, grafia o genere al sistema che la accoglie."
+        }
+      },
+      {
+        "id": "linguaggio-anagramma",
+        "representations": {
+          "minimal": "Anagramma",
+          "synthetic": "Lo stesso insieme di lettere ordinate diversamente produce una nuova forma.",
+          "extended": "Lo stesso insieme di lettere ordinate diversamente produce una nuova forma. Rimane il materiale di partenza mentre cambiano posizione, lettura e possibili significati."
+        }
+      },
+      {
+        "id": "linguaggio-ellissi",
+        "representations": {
+          "minimal": "Ellissi",
+          "synthetic": "Una parte della frase può rimanere sottintesa.",
+          "extended": "Una parte della frase può rimanere sottintesa. La parola assente resta ricostruibile quando le frasi vicine mantengono la stessa struttura."
+        }
+      },
+      {
+        "id": "linguaggio-traduzione-di-registro",
+        "representations": {
+          "minimal": "Traduzione di registro",
+          "synthetic": "Lo stesso contenuto può essere espresso con livelli diversi di formalità.",
+          "extended": "Lo stesso contenuto può essere espresso con livelli diversi di formalità. Un regolamento e un avviso fra vicini possono riferire lo stesso divieto con verbi e formule differenti."
+        }
+      }
+    ],
+    "questioni_aperte": [
+      {
+        "id": "questioni-aperte-p-versus-np",
+        "representations": {
+          "minimal": "P versus NP",
+          "synthetic": "Resta aperto se ogni soluzione verificabile rapidamente possa anche essere trovata rapidamente.",
+          "extended": "Resta aperto se ogni soluzione verificabile rapidamente possa anche essere trovata rapidamente. Una prova breve da controllare e una procedura breve per trovarla sono due richieste distinte."
+        }
+      },
+      {
+        "id": "questioni-aperte-congettura-di-collatz",
+        "representations": {
+          "minimal": "Congettura di Collatz",
+          "synthetic": "Una semplice procedura sui numeri interi positivi sembra arrivare sempre a uno.",
+          "extended": "Una semplice procedura sui numeri interi positivi sembra arrivare sempre a uno. La successione alterna divisioni per due e trasformazioni dei numeri dispari, talvolta salendo molto prima di scendere."
+        }
+      },
+      {
+        "id": "questioni-aperte-ipotesi-di-riemann",
+        "representations": {
+          "minimal": "Ipotesi di Riemann",
+          "synthetic": "La posizione di certi zeri di una funzione resta una questione aperta.",
+          "extended": "La posizione di certi zeri di una funzione resta una questione aperta. La loro disposizione è legata al modo in cui i numeri primi si distribuiscono fra gli interi."
+        }
+      },
+      {
+        "id": "questioni-aperte-materia-oscura",
+        "representations": {
+          "minimal": "Materia oscura",
+          "synthetic": "La natura della materia oscura resta una questione aperta.",
+          "extended": "La natura della materia oscura resta una questione aperta. Diversi tipi di osservazione misurano effetti gravitazionali senza identificare direttamente ciò che li produce."
+        }
+      },
+      {
+        "id": "questioni-aperte-energia-oscura",
+        "representations": {
+          "minimal": "Energia oscura",
+          "synthetic": "La causa dell'accelerazione cosmica resta aperta.",
+          "extended": "La causa dell'accelerazione cosmica resta aperta. Modelli diversi possono concordare su molte misure e divergere sul modo in cui l'espansione cambia nel tempo."
+        }
+      },
+      {
+        "id": "questioni-aperte-origine-della-vita",
+        "representations": {
+          "minimal": "Origine della vita",
+          "synthetic": "Il passaggio dalla chimica prebiotica a sistemi viventi è ancora oggetto di ricerca.",
+          "extended": "Il passaggio dalla chimica prebiotica a sistemi viventi è ancora oggetto di ricerca. Più ipotesi assegnano un ruolo iniziale diverso a replicazione, compartimenti e scambi di energia."
+        }
+      },
+      {
+        "id": "questioni-aperte-coscienza-e-osservazione",
+        "representations": {
+          "minimal": "Coscienza e osservazione",
+          "synthetic": "Resta aperto come mettere in relazione l'esperienza con le descrizioni fisiche del cervello.",
+          "extended": "Resta aperto come mettere in relazione l'esperienza con le descrizioni fisiche del cervello. Una descrizione di ciò che si misura e una descrizione di ciò che si prova usano criteri di accesso diversi."
+        }
+      },
+      {
+        "id": "questioni-aperte-interpretazione-della-probabilita",
+        "representations": {
+          "minimal": "Interpretazione della probabilità",
+          "synthetic": "Diverse interpretazioni spiegano in modi differenti che cosa rappresenta una probabilità.",
+          "extended": "Diverse interpretazioni spiegano in modi differenti che cosa rappresenta una probabilità. Una stessa espressione può riferirsi a frequenze a lungo termine o a un grado di credenza razionale."
+        }
+      },
+      {
+        "id": "questioni-aperte-problema-dell-induzione",
+        "representations": {
+          "minimal": "Problema dell'induzione",
+          "synthetic": "La regolarità osservata nel passato lascia aperta la giustificazione delle aspettative future.",
+          "extended": "La regolarità osservata nel passato lascia aperta la giustificazione delle aspettative future. La previsione può richiedere un principio che colleghi le osservazioni finite a casi non ancora incontrati."
+        }
+      },
+      {
+        "id": "questioni-aperte-congettura-di-goldbach",
+        "representations": {
+          "minimal": "Congettura di Goldbach",
+          "synthetic": "Resta aperto se ogni intero pari maggiore di due sia somma di due numeri primi.",
+          "extended": "Resta aperto se ogni intero pari maggiore di due sia somma di due numeri primi. Verifiche estese sostengono la congettura su intervalli finiti senza esaurire tutti gli interi."
+        }
+      },
+      {
+        "id": "questioni-aperte-gravita-quantistica",
+        "representations": {
+          "minimal": "Gravità quantistica",
+          "synthetic": "Una teoria che integri pienamente gravità e fisica quantistica resta un obiettivo aperto.",
+          "extended": "Una teoria che integri pienamente gravità e fisica quantistica resta un obiettivo aperto. Le due descrizioni sono entrambe utili nei propri ambiti e hanno problemi da riconciliare dove entrano in contatto."
+        }
+      },
+      {
+        "id": "questioni-aperte-comprendere-la-turbolenza",
+        "representations": {
+          "minimal": "Comprendere la turbolenza",
+          "synthetic": "Resta aperto come prevedere in modo generale tutti gli aspetti di un flusso turbolento.",
+          "extended": "Resta aperto come prevedere in modo generale tutti gli aspetti di un flusso turbolento. Strutture di dimensioni molto diverse convivono e si trasferiscono energia nel tempo."
+        }
+      }
+    ],
+    "quotidianita": [
+      {
+        "id": "quotidiano-01",
+        "representations": {
+          "minimal": "Un ombrello condiviso",
+          "synthetic": "Due persone cercano un passo comune sotto lo stesso ombrello.",
+          "extended": "Due persone cercano un passo comune sotto lo stesso ombrello. Quando una pozzanghera interrompe il marciapiede, uno rallenta e l'altro inclina il manico."
+        }
+      },
+      {
+        "id": "quotidiano-02",
+        "representations": {
+          "minimal": "Un cassetto di chiavi",
+          "synthetic": "Nel cassetto restano chiavi di stanze diverse.",
+          "extended": "Nel cassetto restano chiavi di stanze diverse. L'etichetta più consumata si trova sulla chiave dall'impugnatura più lucida."
+        }
+      },
+      {
+        "id": "quotidiano-03",
+        "representations": {
+          "minimal": "Un biglietto piegato",
+          "synthetic": "Un biglietto del treno segna una pagina di un libro prestato.",
+          "extended": "Un biglietto del treno segna una pagina di un libro prestato. Sul retro della piega si leggono soltanto una stazione e l'ora di partenza."
+        }
+      },
+      {
+        "id": "quotidianita-il-posto-vicino-alla-porta",
+        "representations": {
+          "minimal": "Il posto vicino alla porta",
+          "synthetic": "Una sedia vicina alla porta cambia occupante ogni pochi minuti.",
+          "extended": "Una sedia vicina alla porta cambia occupante ogni pochi minuti. Chi aspetta di uscire la sceglie anche quando il resto della sala è quasi vuoto."
+        }
+      },
+      {
+        "id": "quotidianita-una-tazza-sbeccata",
+        "representations": {
+          "minimal": "Una tazza sbeccata",
+          "synthetic": "Una tazza si riconosce da una piccola mancanza sul bordo.",
+          "extended": "Una tazza si riconosce da una piccola mancanza sul bordo. Chi la usa gira il manico sempre dallo stesso lato prima di bere."
+        }
+      },
+      {
+        "id": "quotidianita-la-lista-sul-frigorifero",
+        "representations": {
+          "minimal": "La lista sul frigorifero",
+          "synthetic": "Una lista comune cambia man mano che persone diverse aprono il frigorifero.",
+          "extended": "Una lista comune cambia man mano che persone diverse aprono il frigorifero. Voci cancellate e aggiunte restano visibili insieme fino alla spesa successiva."
+        }
+      },
+      {
+        "id": "quotidianita-il-pulsante-dell-ascensore",
+        "representations": {
+          "minimal": "Il pulsante dell'ascensore",
+          "synthetic": "Chi arriva dopo preme un pulsante che è già illuminato.",
+          "extended": "Chi arriva dopo preme un pulsante che è già illuminato. L'ascensore prosegue nel suo ciclo mentre le persone cercano un segno che la richiesta sia stata ricevuta."
+        }
+      },
+      {
+        "id": "quotidianita-due-orologi",
+        "representations": {
+          "minimal": "Due orologi",
+          "synthetic": "Due orologi nello stesso corridoio segnano orari leggermente diversi.",
+          "extended": "Due orologi nello stesso corridoio segnano orari leggermente diversi. Chi passa di fretta finisce per consultare sempre quello più vicino alla porta."
+        }
+      },
+      {
+        "id": "quotidianita-il-filo-della-cucitura",
+        "representations": {
+          "minimal": "Il filo della cucitura",
+          "synthetic": "Una cucitura allentata si annuncia con un filo più lungo degli altri.",
+          "extended": "Una cucitura allentata si annuncia con un filo più lungo degli altri. Tirare il filo di poco può stringere la piega vicina e lasciare aperta quella successiva."
+        }
+      },
+      {
+        "id": "quotidianita-mezza-pagina-vuota",
+        "representations": {
+          "minimal": "Mezza pagina vuota",
+          "synthetic": "In un quaderno le annotazioni lasciano costantemente libera mezza pagina.",
+          "extended": "In un quaderno le annotazioni lasciano costantemente libera mezza pagina. Il secondo lettore vi aggiunge risposte senza occupare il margine originario."
+        }
+      },
+      {
+        "id": "quotidianita-la-porta-che-si-richiude",
+        "representations": {
+          "minimal": "La porta che si richiude",
+          "synthetic": "Una porta riprende a chiudersi appena viene lasciata.",
+          "extended": "Una porta riprende a chiudersi appena viene lasciata. Le persone che si seguono la tengono aperta per pochi secondi ciascuna."
+        }
+      },
+      {
+        "id": "quotidianita-la-busta-senza-indirizzo",
+        "representations": {
+          "minimal": "La busta senza indirizzo",
+          "synthetic": "Una busta chiusa attende sul tavolo prima che se ne scriva l'indirizzo.",
+          "extended": "Una busta chiusa attende sul tavolo prima che se ne scriva l'indirizzo. Chi conosce la destinazione deve riconoscere la busta tra molte simili."
+        }
+      }
+    ],
+    "tecnologie": [
+      {
+        "id": "tecnica-01",
+        "representations": {
+          "minimal": "Meccanismo a cricchetto",
+          "synthetic": "Un fermo lascia avanzare una ruota dentata in un verso e blocca il ritorno.",
+          "extended": "Un fermo lascia avanzare una ruota dentata in un verso e blocca il ritorno. In un verso il fermo scorre sui denti e nell'altro incontra il loro lato ripido."
+        }
+      },
+      {
+        "id": "tecnica-02",
+        "representations": {
+          "minimal": "Camera oscura",
+          "synthetic": "La luce attraverso un piccolo foro proietta un'immagine capovolta.",
+          "extended": "La luce attraverso un piccolo foro proietta un'immagine capovolta. Da ogni punto della scena arrivano raggi che incrociano quelli degli altri punti presso l'apertura."
+        }
+      },
+      {
+        "id": "tecnica-03",
+        "representations": {
+          "minimal": "Telescopio a specchi segmentati",
+          "synthetic": "Segmenti allineati possono funzionare come un unico specchio di grande diametro.",
+          "extended": "Segmenti allineati possono funzionare come un unico specchio di grande diametro. Ogni segmento riflette parte della luce e la sua posizione deve far coincidere i contributi all'immagine."
+        }
+      },
+      {
+        "id": "tecnologie-valvola-di-non-ritorno",
+        "representations": {
+          "minimal": "Valvola di non ritorno",
+          "synthetic": "Una valvola lascia passare il fluido prevalentemente in un solo verso.",
+          "extended": "Una valvola lascia passare il fluido prevalentemente in un solo verso. Una variazione della pressione può spingere un elemento mobile contro la sede e chiudere il passaggio inverso."
+        }
+      },
+      {
+        "id": "tecnologie-serratura-a-combinazione",
+        "representations": {
+          "minimal": "Serratura a combinazione",
+          "synthetic": "Una configurazione precisa allinea componenti che altrimenti impediscono l'apertura.",
+          "extended": "Una configurazione precisa allinea componenti che altrimenti impediscono l'apertura. Ogni disco può essere nella posizione corretta mentre un solo disco errato trattiene il blocco."
+        }
+      },
+      {
+        "id": "tecnologie-doppia-chiave",
+        "representations": {
+          "minimal": "Doppia chiave",
+          "synthetic": "L'attivazione richiede atti distinti di due persone.",
+          "extended": "L'attivazione richiede atti distinti di due persone. Ciascuna persona controlla un'autorizzazione, e il meccanismo scatta solo quando entrambe sono presenti."
+        }
+      },
+      {
+        "id": "tecnologie-somma-di-controllo",
+        "representations": {
+          "minimal": "Somma di controllo",
+          "synthetic": "Un valore ricalcolato dai dati ricevuti viene confrontato con quello di riferimento.",
+          "extended": "Un valore ricalcolato dai dati ricevuti viene confrontato con quello di riferimento. La differenza segnala una possibile alterazione anche quando entrambe le copie sono leggibili."
+        }
+      },
+      {
+        "id": "tecnologie-interblocco",
+        "representations": {
+          "minimal": "Interblocco",
+          "synthetic": "L'avvio di un'operazione è impedito mentre una condizione incompatibile è presente.",
+          "extended": "L'avvio di un'operazione è impedito mentre una condizione incompatibile è presente. Una macchina può rimanere ferma fino alla chiusura verificata del suo sportello."
+        }
+      },
+      {
+        "id": "tecnologie-regolatore-centrifugo",
+        "representations": {
+          "minimal": "Regolatore centrifugo",
+          "synthetic": "La velocità di rotazione sposta masse collegate a un comando.",
+          "extended": "La velocità di rotazione sposta masse collegate a un comando. Quando la velocità aumenta, le masse si allontanano e il loro spostamento riduce l'alimentazione del motore."
+        }
+      },
+      {
+        "id": "tecnologie-vetro-di-livello",
+        "representations": {
+          "minimal": "Vetro di livello",
+          "synthetic": "Un tubo trasparente rende visibile il livello di un liquido in un recipiente chiuso.",
+          "extended": "Un tubo trasparente rende visibile il livello di un liquido in un recipiente chiuso. Il livello nel tubo si allinea a quello del recipiente se le condizioni di pressione lo consentono."
+        }
+      },
+      {
+        "id": "tecnologie-volano",
+        "representations": {
+          "minimal": "Volano",
+          "synthetic": "Una massa in rotazione accumula energia e attenua variazioni rapide di velocità.",
+          "extended": "Una massa in rotazione accumula energia e attenua variazioni rapide di velocità. Fra due impulsi del motore il volano continua a restituire parte dell'energia ricevuta."
+        }
+      },
+      {
+        "id": "tecnologie-valvola-di-sovrapressione",
+        "representations": {
+          "minimal": "Valvola di sovrapressione",
+          "synthetic": "Una valvola si apre al superamento di una soglia di pressione.",
+          "extended": "Una valvola si apre al superamento di una soglia di pressione. Il fluido scaricato riduce la pressione e permette alla valvola di richiudersi quando l'equilibrio ritorna."
+        }
+      }
+    ],
+    "narrazioni": [
+      {
+        "id": "narrazioni-il-ponte-aperto-a-meta",
+        "representations": {
+          "minimal": "Il ponte aperto a metà",
+          "synthetic": "Due persone arrivano insieme ai lati di un ponte che si è aperto a metà.",
+          "extended": "Due persone arrivano insieme ai lati di un ponte che si è aperto a metà. Sul parapetto ciascuno trova una metà diversa dello stesso cartello, e intanto l'acqua sale."
+        }
+      },
+      {
+        "id": "narrazioni-la-lettera-in-ritardo",
+        "representations": {
+          "minimal": "La lettera in ritardo",
+          "synthetic": "Una lettera arriva il giorno dopo il trasferimento della persona a cui è destinata.",
+          "extended": "Una lettera arriva il giorno dopo il trasferimento della persona a cui è destinata. Il nuovo inquilino riconosce il timbro della propria città, ma non il nome sul retro."
+        }
+      },
+      {
+        "id": "narrazioni-il-secondo-biglietto",
+        "representations": {
+          "minimal": "Il secondo biglietto",
+          "synthetic": "Alla biglietteria qualcuno ritira due posti e uno rimane vuoto.",
+          "extended": "Alla biglietteria qualcuno ritira due posti e uno rimane vuoto. A metà spettacolo arriva una persona con la stessa fila stampata, ma per la data di domani."
+        }
+      },
+      {
+        "id": "narrazioni-l-orchestra-senza-direttore",
+        "representations": {
+          "minimal": "L'orchestra senza direttore",
+          "synthetic": "Un gruppo comincia a suonare mentre il direttore deve ancora entrare.",
+          "extended": "Un gruppo comincia a suonare mentre il direttore deve ancora entrare. Chi siede in fondo prende il tempo dal respiro della prima fila."
+        }
+      },
+      {
+        "id": "narrazioni-la-stanza-che-si-accorcia",
+        "representations": {
+          "minimal": "La stanza che si accorcia",
+          "synthetic": "Ogni mattina una stanza è di un centimetro più corta.",
+          "extended": "Ogni mattina una stanza è di un centimetro più corta. La prima prova è il tappeto, che un giorno tocca la parete e il giorno dopo si piega."
+        }
+      },
+      {
+        "id": "narrazioni-invito-senza-ora",
+        "representations": {
+          "minimal": "Invito senza ora",
+          "synthetic": "Un invito indica il luogo ma lascia vuoto l'orario.",
+          "extended": "Un invito indica il luogo ma lascia vuoto l'orario. Gli invitati arrivano a momenti diversi e trovano significati differenti nello stesso allestimento."
+        }
+      },
+      {
+        "id": "narrazioni-la-fermata-spostata",
+        "representations": {
+          "minimal": "La fermata spostata",
+          "synthetic": "Una fermata d'autobus viene spostata dietro l'angolo durante la notte.",
+          "extended": "Una fermata d'autobus viene spostata dietro l'angolo durante la notte. Al mattino il gruppo attende nel punto familiare, mentre una sola persona vede arrivare l'autobus."
+        }
+      },
+      {
+        "id": "narrazioni-il-seme-nel-cappotto",
+        "representations": {
+          "minimal": "Il seme nel cappotto",
+          "synthetic": "Una persona trova un seme nella tasca di un cappotto ricevuto in prestito.",
+          "extended": "Una persona trova un seme nella tasca di un cappotto ricevuto in prestito. Chi ha prestato il cappotto ricorda il viaggio; chi trova il seme riconosce l'albero."
+        }
+      },
+      {
+        "id": "narrazioni-il-turno-dimenticato",
+        "representations": {
+          "minimal": "Il turno dimenticato",
+          "synthetic": "Due vicini credono ciascuno che tocchi all'altro spegnere la luce del cortile.",
+          "extended": "Due vicini credono ciascuno che tocchi all'altro spegnere la luce del cortile. La lampada resta accesa e diventa il punto di ritrovo di persone che non conoscono la regola."
+        }
+      },
+      {
+        "id": "narrazioni-la-parola-mancante",
+        "representations": {
+          "minimal": "La parola mancante",
+          "synthetic": "Una guida consegna una legenda in cui manca una sola parola.",
+          "extended": "Una guida consegna una legenda in cui manca una sola parola. Ogni visitatore la indovina diversamente ma tutti si fermano davanti allo stesso dettaglio."
+        }
+      },
+      {
+        "id": "narrazioni-l-archivio-sotto-la-pioggia",
+        "representations": {
+          "minimal": "L'archivio sotto la pioggia",
+          "synthetic": "L'acqua scioglie un'etichetta prima di raggiungere ciò che era nella scatola.",
+          "extended": "L'acqua scioglie un'etichetta prima di raggiungere ciò che era nella scatola. I fogli sono asciutti e completi; resta da capire in quale ordine si collegano agli altri."
+        }
+      },
+      {
+        "id": "narrazioni-l-ultimo-posto-in-fila",
+        "representations": {
+          "minimal": "L'ultimo posto in fila",
+          "synthetic": "Una persona tiene un posto a qualcuno che potrebbe non arrivare.",
+          "extended": "Una persona tiene un posto a qualcuno che potrebbe non arrivare. La coda comincia a muoversi quando quell'assenza ha già cambiato la posizione di tutti."
+        }
+      }
+    ]
+  }
+}

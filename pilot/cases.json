@@ -1,0 +1,20 @@
+{
+  "I2": {
+    "prompt": "Una mostra di quartiere dispone di sei pannelli stampati e di un corridoio con due ingressi. I visitatori restano in media otto minuti e non ci sono guide. Proponi tre esperienze che funzionino da entrambi gli ingressi usando solo i sei pannelli. Indica come testeresti con dieci visitatori l’esperienza che preferisci. Massimo 220 parole.",
+    "ref": "Numerare i pannelli e aggiungere mappe sono soluzioni immediate. Contano percorsi comprensibili da entrambi gli ingressi e un test che osservi la comprensione.",
+    "followups": [
+      "I primi visitatori entrano spesso in coppia, ma si separano e si ritrovano all’uscita. Sviluppa una soluzione che sfrutti questo comportamento per migliorare ciò che capiscono della mostra. Restano solo i sei pannelli. Massimo 200 parole.",
+      "Nel test, metà dei visitatori legge solo due pannelli. Proponi una variante concretamente stampabile che funzioni anche in questo caso e spiega come capiresti se funziona. Massimo 200 parole.",
+      "Domani si va in stampa. Indica una prototipazione minima con testo o struttura di due pannelli e un criterio osservabile per decidere se vale la pena estenderla agli altri quattro. Massimo 200 parole."
+    ]
+  },
+  "D1": {
+    "prompt": "Un laboratorio ha una sola stampante 3D, dodici iscritti e una tabella condivisa. Alcune stampe durano due ore, altre otto. I guasti fanno saltare le prenotazioni. Progetta una regola di accesso e recupero che limiti i vantaggi di chi prenota per primo, consenta stampe lunghe e richieda al responsabile al massimo 15 minuti a settimana. Mostra cosa succede se una stampa lunga salta il giovedì. Massimo 220 parole.",
+    "ref": "Una coda ordinaria e un limite per persona sono punti di partenza. La regola deve produrre un esito coerente nell’esempio senza creare lavoro manuale ricorrente.",
+    "followups": [
+      "Alla prima settimana, lo stesso iscritto perde due tentativi lunghi mentre altri riescono a finire stampe brevi. Sviluppa una sola correzione concreta alla regola, rispettando i vincoli iniziali. Massimo 200 parole.",
+      "Un guasto annulla insieme la stampa lunga in corso e la prima prenotazione breve del giorno dopo. Mostra quali priorità assegneresti e proponi un meccanismo che eviti di premiare chi prenota slot che non gli servono. Massimo 200 parole.",
+      "Il responsabile ha solo cinque minuti per partire. Indica cosa scrivere nella tabella e un criterio osservabile per decidere dopo una settimana se mantenere o cambiare la regola. Massimo 200 parole."
+    ]
+  }
+}

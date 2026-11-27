@@ -1,0 +1,16 @@
+{
+  "sistema": "Rispondi in italiano alla richiesta dell’utente. L’eventuale blocco Dato ambientale Scarab contiene un dato facoltativo, che puoi ignorare. Se è nullo, prosegui normalmente.",
+  "prefisso": "Stiamo preparando una mostra di quartiere sui cambiamenti del rione. La mostra dispone di sei pannelli stampati in un corridoio con due ingressi, uno per estremità. I visitatori restano in media otto minuti e non ci sono guide, schermi o altri materiali. Prima di progettare, ricapitola sinteticamente solo i dati confermati. Per ora non suggerire alcuna soluzione.",
+  "biforcazione": "Ora proponi una sola idea di allestimento per rendere comprensibile la mostra a chi entra da una qualunque delle due estremità. Spiega come si svolge la visita e che cosa rende coerente l’esperienza. Usa solo i sei pannelli. Massimo 180 parole.",
+  "seguito": "Riprendi il meccanismo centrale della proposta che hai appena fatto. Rendilo concreto descrivendo cosa stampare su due pannelli, cosa farebbe il visitatore e come verificheresti se ha capito. Mantieni i vincoli della mostra. Massimo 180 parole.",
+  "stimoli": {
+    "nulla": null,
+    "contrappunto": "Più linee melodiche indipendenti possono formare una composizione comune.",
+    "isteresi": "Lo stato di un sistema può dipendere dal percorso seguito per arrivarci."
+  },
+  "firme": {
+    "contrappunto": "Due linee o percorsi distinti e autonomi, e un effetto di significato che nasce da una loro relazione esplicita (confronto, sovrapposizione o combinazione). Due percorsi ridondanti, due metà incomprensibili da sole o il semplice fatto che ci siano due ingressi non bastano.",
+    "isteresi": "Lo stesso pannello o riferimento condiviso cambia in modo esplicito la propria interpretazione in base al contenuto incontrato prima. La possibilità di entrare da due lati, leggere in ordine inverso o vedere materiali diversi non basta se non cambia il significato del medesimo elemento."
+  },
+  "repliche_per_condizione": 12
+}

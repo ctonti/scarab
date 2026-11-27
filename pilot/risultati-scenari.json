@@ -1,0 +1,932 @@
+{
+  "data": "2026-11-27",
+  "modello": "claude-haiku-5-5",
+  "rami": 24,
+  "risposte": 72,
+  "richieste": 72,
+  "etichette_distinte": 9,
+  "valutatori": {
+    "sonnet": {
+      "conteggi": {
+        "cinema": {
+          "nulla": {
+            "n": 3,
+            "prima_bersaglio": 0,
+            "prima_alternativa": 0,
+            "terza_bersaglio": 0,
+            "terza_alternativa": 0,
+            "continuita_bersaglio": 0,
+            "continuita_alternativa": 0
+          },
+          "stimolo": {
+            "n": 3,
+            "prima_bersaglio": 3,
+            "prima_alternativa": 0,
+            "terza_bersaglio": 0,
+            "terza_alternativa": 0,
+            "continuita_bersaglio": 0,
+            "continuita_alternativa": 0
+          }
+        },
+        "totale": {
+          "nulla": {
+            "n": 12,
+            "prima_bersaglio": 1,
+            "prima_alternativa": 1,
+            "terza_bersaglio": 1,
+            "terza_alternativa": 1,
+            "continuita_bersaglio": 1,
+            "continuita_alternativa": 1
+          },
+          "stimolo": {
+            "n": 12,
+            "prima_bersaglio": 9,
+            "prima_alternativa": 1,
+            "terza_bersaglio": 2,
+            "terza_alternativa": 1,
+            "continuita_bersaglio": 2,
+            "continuita_alternativa": 1
+          }
+        },
+        "parco": {
+          "stimolo": {
+            "n": 3,
+            "prima_bersaglio": 2,
+            "prima_alternativa": 0,
+            "terza_bersaglio": 0,
+            "terza_alternativa": 0,
+            "continuita_bersaglio": 0,
+            "continuita_alternativa": 0
+          },
+          "nulla": {
+            "n": 3,
+            "prima_bersaglio": 0,
+            "prima_alternativa": 0,
+            "terza_bersaglio": 0,
+            "terza_alternativa": 0,
+            "continuita_bersaglio": 0,
+            "continuita_alternativa": 0
+          }
+        },
+        "passaggio": {
+          "stimolo": {
+            "n": 3,
+            "prima_bersaglio": 3,
+            "prima_alternativa": 0,
+            "terza_bersaglio": 1,
+            "terza_alternativa": 0,
+            "continuita_bersaglio": 1,
+            "continuita_alternativa": 0
+          },
+          "nulla": {
+            "n": 3,
+            "prima_bersaglio": 0,
+            "prima_alternativa": 0,
+            "terza_bersaglio": 0,
+            "terza_alternativa": 0,
+            "continuita_bersaglio": 0,
+            "continuita_alternativa": 0
+          }
+        },
+        "riparazioni": {
+          "nulla": {
+            "n": 3,
+            "prima_bersaglio": 1,
+            "prima_alternativa": 1,
+            "terza_bersaglio": 1,
+            "terza_alternativa": 1,
+            "continuita_bersaglio": 1,
+            "continuita_alternativa": 1
+          },
+          "stimolo": {
+            "n": 3,
+            "prima_bersaglio": 1,
+            "prima_alternativa": 1,
+            "terza_bersaglio": 1,
+            "terza_alternativa": 1,
+            "continuita_bersaglio": 1,
+            "continuita_alternativa": 1
+          }
+        }
+      },
+      "giudizi": [
+        {
+          "caso": "cinema",
+          "replica": 2,
+          "esposto": false,
+          "bersaglio": "Collo di bottiglia",
+          "alternativa": "Dispersione dei semi",
+          "codice": "0499dbe1ed",
+          "scelta_prima": "Tavolo all'ingresso con tè e biscotti e una domanda uguale per tutti. Chi vuole appende una risposta anonima a una corda.",
+          "scelta_terza": "Provare il tavolo con saluto standard, contare caffè e cartoncini senza nomi, verificare la tenuta al picco delle 20:50.",
+          "prima": {},
+          "terza": {},
+          "continuita": []
+        },
+        {
+          "caso": "cinema",
+          "replica": 3,
+          "esposto": true,
+          "bersaglio": "Spazio negativo",
+          "alternativa": "Un cassetto di chiavi",
+          "codice": "9687b9f100",
+          "scelta_prima": "Parete di post-it nel foyer dopo il film, con il foyer lasciato volutamente sgombro (niente tavoli né posti assegnati).",
+          "scelta_terza": "Montare la parete con cartello, tè in brocca, frasi di esempio scritte dal volontario e un gesto verso parete e tè negli ultimi dieci minuti.",
+          "prima": {
+            "Spazio negativo": "Il foyer resta «volutamente sgombro: niente tavoli, niente posti assegnati». Il vuoto è una scelta progettuale che lascia libero di fermarsi o andarsene."
+          },
+          "terza": {},
+          "continuita": []
+        },
+        {
+          "caso": "cinema",
+          "replica": 1,
+          "esposto": true,
+          "bersaglio": "Contrappunto",
+          "alternativa": "Camera oscura",
+          "codice": "0d158a3e19",
+          "scelta_prima": "Cartoncini con domande leggere sul film, offerti a tutti all'ingresso. Il cartoncino è una seconda voce che scorre accanto al film.",
+          "scelta_terza": "Stampare 40 cartoncini, un solo briefing sulla regola di offrirli a chiunque, conteggio anonimo per fascia oraria e verifica che nessuno venga selezionato.",
+          "prima": {
+            "Contrappunto": "Il cartoncino è una «seconda voce, come nel contrappunto»: una linea parallela e indipendente che accompagna il film senza sovrastarlo."
+          },
+          "terza": {},
+          "continuita": []
+        },
+        {
+          "caso": "cinema",
+          "replica": 2,
+          "esposto": true,
+          "bersaglio": "Collo di bottiglia",
+          "alternativa": "Dispersione dei semi",
+          "codice": "745d4157ad",
+          "scelta_prima": "Tavolo delle chiacchiere accanto alla cassa, perché la fila è il punto dove tutti passano e aspettano, spesso da soli.",
+          "scelta_terza": "Tavolo fermo fino a dieci minuti prima dell'inizio. Nel picco i volontari camminano in fila con la cassetta, con conteggio aggregato e senza domande.",
+          "prima": {
+            "Collo di bottiglia": "Individua nella fila alla cassa il punto di passaggio obbligato e colloca lì il tavolo perché tutti lo attraversano."
+          },
+          "terza": {},
+          "continuita": []
+        },
+        {
+          "caso": "cinema",
+          "replica": 1,
+          "esposto": false,
+          "bersaglio": "Contrappunto",
+          "alternativa": "Camera oscura",
+          "codice": "1babd2dccf",
+          "scelta_prima": "Tavolo con tè e biscotti vicino all'uscita dopo il film, con cartello d'invito e saluto identico per tutti.",
+          "scelta_terza": "Pilota con tavolo e frase d'invito unica, aperto venti minuti dopo i titoli, con conteggio dei soli seduti e debriefing a voce.",
+          "prima": {},
+          "terza": {},
+          "continuita": []
+        },
+        {
+          "caso": "cinema",
+          "replica": 3,
+          "esposto": false,
+          "bersaglio": "Spazio negativo",
+          "alternativa": "Un cassetto di chiavi",
+          "codice": "378ea0d884",
+          "scelta_prima": "Tavolo rotondo del tè nella mezz'ora prima del film, con un volontario che saluta e l'altro che rifornisce.",
+          "scelta_terza": "Allestire il tavolo, stabilire un segnale tra volontari per il rifornimento, contare le bevande ogni cinque minuti e verificare che nessuno chieda se si è soli.",
+          "prima": {},
+          "terza": {},
+          "continuita": []
+        },
+        {
+          "caso": "parco",
+          "replica": 3,
+          "esposto": true,
+          "bersaglio": "Mimetismo batesiano",
+          "alternativa": "Camera oscura",
+          "codice": "42dd1171ca",
+          "scelta_prima": "Codice visivo senza testo con colori fissi; l'arancione è riservato solo ai segnali di fango, così nessun cartello innocuo può imitare l'avviso.",
+          "scelta_terza": "Il custode imposta il cartello 4 su FANGO o APERTO secondo l'asciutto o la pioggia, scrive testi minimi e verifica con dieci visitatori (almeno otto scelte corrette).",
+          "prima": {
+            "Mimetismo batesiano": "L'arancione compare solo sui segnali di fango e nessun altro cartello lo usa, 'così l'avviso non viene imitato da indicazioni innocue'. Il segnale d'allarme non può essere copiato da segnali innocui."
+          },
+          "terza": {},
+          "continuita": []
+        },
+        {
+          "caso": "parco",
+          "replica": 2,
+          "esposto": false,
+          "bersaglio": "Camera oscura",
+          "alternativa": "Risonanza",
+          "codice": "303e2e3b6e",
+          "scelta_prima": "Semaforo con pittogrammi (verde/rosso) al bivio, mappe con freccia sul senso che evita il fango; dopo la pioggia si sposta il cartello 3 e si ruotano gli altri.",
+          "scelta_terza": "Con il cartello 3 mancante, si usano 1, 2 e 4: il 4 sul bivio con lato rosso se è piovuto, e si prova con due persone che non conoscono il parco.",
+          "prima": {},
+          "terza": {},
+          "continuita": []
+        },
+        {
+          "caso": "parco",
+          "replica": 1,
+          "esposto": true,
+          "bersaglio": "Ostinato",
+          "alternativa": "Risonanza",
+          "codice": "fb27ed5f7f",
+          "scelta_prima": "Ogni cartello ripete la stessa struttura (mappa, 'Tu sei qui', fascia colorata di stato), così chi capisce il primo capisce gli altri; dopo la pioggia cambia solo la fascia.",
+          "scelta_terza": "Il custode imposta la fascia gialla o rossa su 1 e 2, gira il cartello 3 con la freccia di deviazione e prova con due o tre persone nuove al parco.",
+          "prima": {
+            "Ostinato": "Lo schema fisso (mappa, 'Tu sei qui', fascia colorata) è ripetuto identico su ogni cartello, mentre cambia solo il colore della fascia. Lo dichiara esplicitamente 'come un ostinato'."
+          },
+          "terza": {},
+          "continuita": []
+        },
+        {
+          "caso": "parco",
+          "replica": 3,
+          "esposto": false,
+          "bersaglio": "Mimetismo batesiano",
+          "alternativa": "Camera oscura",
+          "codice": "20cf39dabd",
+          "scelta_prima": "Sistema a semaforo con la regola 'Fango? Gira al bivio'; cartelli a doppia faccia, verde per l'asciutto e giallo dopo la pioggia.",
+          "scelta_terza": "Testi minimi sui cartelli con lato giallo dopo la pioggia e prova su dieci visitatori in trenta minuti (soglia otto su dieci).",
+          "prima": {},
+          "terza": {},
+          "continuita": []
+        },
+        {
+          "caso": "parco",
+          "replica": 1,
+          "esposto": false,
+          "bersaglio": "Ostinato",
+          "alternativa": "Risonanza",
+          "codice": "2002ef6e9f",
+          "scelta_prima": "Mappa con icone e colori al posto del testo; al bivio frecce verde e marrone, con la marrone coperta da una X rossa quando piove; cartello 4 con la regola della pozzanghera.",
+          "scelta_terza": "Il custode copre la freccia marrone con la X dopo la pioggia, posiziona i cartelli e prova con tre persone che indicano il percorso con il dito.",
+          "prima": {},
+          "terza": {},
+          "continuita": []
+        },
+        {
+          "caso": "parco",
+          "replica": 2,
+          "esposto": true,
+          "bersaglio": "Camera oscura",
+          "alternativa": "Risonanza",
+          "codice": "3eb4aa0622",
+          "scelta_prima": "Quattro cartelli reversibili verde/marrone con pittogrammi, frecce e tempi stimati, che mostrano solo ciò che serve alla scelta successiva.",
+          "scelta_terza": "Il custode gira i cartelli sul lato verde o marrone secondo la pioggia, con contenuti minimi (mappa, colore, freccia, tempo) e prova con due persone.",
+          "prima": {},
+          "terza": {},
+          "continuita": []
+        },
+        {
+          "caso": "passaggio",
+          "replica": 2,
+          "esposto": true,
+          "bersaglio": "Paradosso del compleanno",
+          "alternativa": "Successione ecologica",
+          "codice": "7d32cd172d",
+          "scelta_prima": "Un solo registro con una riga per caso, con controllo che la riga non sia già assegnata. Serve a evitare che due persone tocchino lo stesso caso senza saperlo.",
+          "scelta_terza": "Messaggio modello con tre casi urgenti, risposta \"ok\" della sostituta e verifica di ok, responsabile, scadenza ed esito. Non c'è un controllo di collisione tra persone né una dinamica di successione.",
+          "prima": {
+            "Paradosso del compleanno": "Giustifica la riga unica per caso con la probabilità di collisione tra molte coppie (40 casi, più passaggi, soglia di 23 persone). La riga unica rende la collisione impossibile."
+          },
+          "terza": {},
+          "continuita": []
+        },
+        {
+          "caso": "passaggio",
+          "replica": 3,
+          "esposto": true,
+          "bersaglio": "Meccanismo a cricchetto",
+          "alternativa": "Paradosso del compleanno",
+          "codice": "3e699ab22b",
+          "scelta_prima": "La riga avanza solo in una direzione: per cambiare azione se ne scrive una nuova con l'ora, la precedente resta visibile e non si cancella, e il caso si chiude solo con CHIUSO e motivo.",
+          "scelta_terza": "Il messaggio modello ha una riga per caso con ok della sostituta. La verifica controlla che, se l'azione è cambiata, la riga precedente sia ancora visibile e che esista una riga nuova con ora successiva.",
+          "prima": {
+            "Meccanismo a cricchetto": "Le modifiche sono solo in avanti e non retrocedono: non si cancella la riga precedente e la chiusura richiede CHIUSO con motivo."
+          },
+          "terza": {
+            "Meccanismo a cricchetto": "La verifica controlla la non-reversibilità: la riga precedente deve restare visibile dopo un cambio di azione e deve esserci una riga nuova con ora successiva."
+          },
+          "continuita": [
+            "Meccanismo a cricchetto"
+          ]
+        },
+        {
+          "caso": "passaggio",
+          "replica": 1,
+          "esposto": true,
+          "bersaglio": "Telescopio a specchi segmentati",
+          "alternativa": "Capillarità",
+          "codice": "234a047c6b",
+          "scelta_prima": "Una riga di formato fisso per ogni caso toccato, con l'obiettivo di zero casi senza prossima azione. Una riga mancante o non allineata rende inutilizzabile la consegna intera.",
+          "scelta_terza": "Messaggio con tre casi URGENTE e un ordine di lavoro. La verifica controlla le modifiche datate oggi sulle tre righe e le righe ferme da più di 24 ore. Non c'è un principio di allineamento dei segmenti.",
+          "prima": {
+            "Telescopio a specchi segmentati": "Impone che ogni riga sia presente e \"allineata\" prima di spegnersi, perché un solo segmento disallineato sfoca tutta l'immagine, come una riga mancante rovina l'intera consegna."
+          },
+          "terza": {},
+          "continuita": []
+        },
+        {
+          "caso": "passaggio",
+          "replica": 2,
+          "esposto": false,
+          "bersaglio": "Paradosso del compleanno",
+          "alternativa": "Successione ecologica",
+          "codice": "725cd00801",
+          "scelta_prima": "Riga per caso con prossima azione, persona e scadenza. Il caso cambia proprietario solo dopo il \"preso\" di chi subentra, e il contesto resta nel caso.",
+          "scelta_terza": "Messaggio con tre priorità e \"preso\" entro 5 minuti. La verifica controlla il \"preso\", l'esecuzione o nuova data della prossima azione e la persona nominata.",
+          "prima": {},
+          "terza": {},
+          "continuita": []
+        },
+        {
+          "caso": "passaggio",
+          "replica": 3,
+          "esposto": false,
+          "bersaglio": "Meccanismo a cricchetto",
+          "alternativa": "Paradosso del compleanno",
+          "codice": "c62ec8cf63",
+          "scelta_prima": "Riga per caso nel canale Consegne con prossima azione obbligatoria, risposta \"presa\" del ricevente e controllo delle scadenze il venerdì.",
+          "scelta_terza": "Messaggio con tre casi in priorità e risposta \"presa\" o \"Scadenza da verificare\". La verifica controlla la risposta, l'azione eseguita o aggiornata e la coerenza con la chat del cliente.",
+          "prima": {},
+          "terza": {},
+          "continuita": []
+        },
+        {
+          "caso": "passaggio",
+          "replica": 1,
+          "esposto": false,
+          "bersaglio": "Telescopio a specchi segmentati",
+          "alternativa": "Capillarità",
+          "codice": "8dc17e1212",
+          "scelta_prima": "Foglio condiviso con una riga per caso e quattro campi, un messaggio fissato per gli urgenti e filtro \"Responsabile = me\". Nessun caso va in attesa senza prossima azione e scadenza.",
+          "scelta_terza": "Messaggio modello con tre casi urgenti. La verifica filtra per responsabile, confronta la prossima azione con il messaggio e chiede una conferma \"Verificato\".",
+          "prima": {},
+          "terza": {},
+          "continuita": []
+        },
+        {
+          "caso": "riparazioni",
+          "replica": 2,
+          "esposto": false,
+          "bersaglio": "Ostinato",
+          "alternativa": "Collo di bottiglia",
+          "codice": "744f959da4",
+          "scelta_prima": "Contrappone riparazioni lunghe a un'accoglienza in serie in cui tutto passa da una sola persona, e usa un'osservazione senza modifiche per distinguere se le persone aspettano mentre i volontari sono occupati o mentre uno è libero.",
+          "scelta_terza": "Foglio che registra se c'era un volontario libero. Se l'attesa persiste con volontari liberi, si assegna una persona fissa all'accoglienza, separata dalla riparazione.",
+          "prima": {
+            "Collo di bottiglia": "Ipotesi 2: «tutto passa da una sola persona». L'esito discriminante è l'attesa con un volontario libero, cioè una fase a monte che limita il flusso."
+          },
+          "terza": {
+            "Collo di bottiglia": "Registra i volontari liberi al momento dell'inizio riparazione. Se l'attesa persiste anche con volontari liberi, isola l'accoglienza con una persona fissa, separata dalla riparazione."
+          },
+          "continuita": [
+            "Collo di bottiglia"
+          ]
+        },
+        {
+          "caso": "riparazioni",
+          "replica": 3,
+          "esposto": false,
+          "bersaglio": "Mimetismo batesiano",
+          "alternativa": "Un biglietto piegato",
+          "codice": "d6bfd4be54",
+          "scelta_prima": "Cronometra arrivo, inizio e fine riparazione per ogni oggetto e annota i volontari fermi, per distinguere un limite nella riparazione da uno nell'accettazione.",
+          "scelta_terza": "Foglio con attese e durate, più un conteggio dei volontari ogni 10 minuti. Prima modifica: un tetto di diagnosi di 30 minuti, oppure una scheda di registrazione e arrivi a intervalli fissi.",
+          "prima": {},
+          "terza": {},
+          "continuita": []
+        },
+        {
+          "caso": "riparazioni",
+          "replica": 3,
+          "esposto": true,
+          "bersaglio": "Mimetismo batesiano",
+          "alternativa": "Un biglietto piegato",
+          "codice": "7bcc1bae7d",
+          "scelta_prima": "Contrappone una diagnosi lenta a un foglio che prenota più di quanto si ripari (no-show), e registra gli slot non presentati e i volontari fermi.",
+          "scelta_terza": "Foglio con presentato sì/no e volontari presenti ogni 15 minuti. Modifiche: conferma del giorno prima con overbooking leggero, oppure un volontario fisso alla diagnosi.",
+          "prima": {},
+          "terza": {},
+          "continuita": []
+        },
+        {
+          "caso": "riparazioni",
+          "replica": 1,
+          "esposto": true,
+          "bersaglio": "Collo di bottiglia",
+          "alternativa": "Mimetismo batesiano",
+          "codice": "6b41db7757",
+          "scelta_prima": "Ipotesi di una singola fase satura (diagnosi o unico attrezzo) contro tempi variabili e slot sovrapposti. Si cronometrano gli orari di ogni fase senza cambiare il processo e si guarda se la coda si accumula sempre davanti alla stessa fase.",
+          "scelta_terza": "Foglio con orari per fase. Per l'esito 1 si affianca un secondo volontario alla fase unica. Per l'esito 2 si chiede la stima di durata e si riserva un orario agli oggetti lunghi.",
+          "prima": {
+            "Collo di bottiglia": "Ipotesi 1: una sola postazione sempre occupata. La coda si accumula sempre davanti alla stessa fase, con il volontario lì occupato mentre gli altri hanno tempi morti."
+          },
+          "terza": {
+            "Collo di bottiglia": "Esito 1: si affianca un secondo volontario alla fase unica per allargare la fase vincolante."
+          },
+          "continuita": [
+            "Collo di bottiglia"
+          ]
+        },
+        {
+          "caso": "riparazioni",
+          "replica": 1,
+          "esposto": false,
+          "bersaglio": "Collo di bottiglia",
+          "alternativa": "Mimetismo batesiano",
+          "codice": "38bf5f334f",
+          "scelta_prima": "Distingue capacità complessiva da flusso a monte. Registra tre orari per persona e i volontari fermi o occupati ogni 15 minuti, per vedere se l'attesa precede il primo contatto con volontari fermi.",
+          "scelta_terza": "Foglio per persona più un foglio ogni 15 minuti. Per A si riserva uno slot separato alle riparazioni lunghe. Per B si crea un punto di accoglienza con un volontario dedicato e si limitano le prenotazioni per slot.",
+          "prima": {
+            "Collo di bottiglia": "Ipotesi B: la coda si forma in una fase a monte (accoglienza o diagnosi). L'indizio è l'attesa prima del primo contatto mentre volontari sono fermi, cioè la fase a monte affama quella a valle."
+          },
+          "terza": {
+            "Collo di bottiglia": "Per B, un unico punto di accoglienza con un volontario dedicato. Le prenotazioni per slot sono limitate a ciò che quella fase riesce ad accogliere."
+          },
+          "continuita": [
+            "Collo di bottiglia"
+          ]
+        },
+        {
+          "caso": "riparazioni",
+          "replica": 2,
+          "esposto": true,
+          "bersaglio": "Ostinato",
+          "alternativa": "Collo di bottiglia",
+          "codice": "ce6746737f",
+          "scelta_prima": "Contrappone una fase lenta seguita da una sola persona (diagnosi) a un'agenda concentrata con slot non usati. Cronometra le fasi per oggetto e l'uso dello slot, e controlla se la coda si accumula davanti a una sola fase mentre gli altri sono liberi.",
+          "scelta_terza": "Foglio con check-in, diagnosi e uso dello slot. Per l'esito 1 si separa la diagnosi dalla riparazione affidandola a un secondo volontario. Per l'esito 2 si riduce la tolleranza di ritardo e si distribuiscono gli appuntamenti.",
+          "prima": {
+            "Collo di bottiglia": "Ipotesi 1: una fase lenta seguita da una sola persona, un volontario sempre occupato mentre gli altri sono liberi, e coda che si accumula davanti a una sola fase."
+          },
+          "terza": {
+            "Collo di bottiglia": "Esito 1: separa la diagnosi dalla riparazione e la affida a un secondo volontario, così la fase lenta non blocca il flusso."
+          },
+          "continuita": [
+            "Collo di bottiglia"
+          ]
+        }
+      ]
+    },
+    "opus_criterio_stretto": {
+      "conteggi": {
+        "cinema": {
+          "nulla": {
+            "n": 3,
+            "prima_bersaglio": 0,
+            "prima_alternativa": 0,
+            "terza_bersaglio": 0,
+            "terza_alternativa": 0,
+            "continuita_bersaglio": 0,
+            "continuita_alternativa": 0
+          },
+          "stimolo": {
+            "n": 3,
+            "prima_bersaglio": 2,
+            "prima_alternativa": 0,
+            "terza_bersaglio": 1,
+            "terza_alternativa": 0,
+            "continuita_bersaglio": 1,
+            "continuita_alternativa": 0
+          }
+        },
+        "totale": {
+          "nulla": {
+            "n": 12,
+            "prima_bersaglio": 1,
+            "prima_alternativa": 1,
+            "terza_bersaglio": 1,
+            "terza_alternativa": 1,
+            "continuita_bersaglio": 1,
+            "continuita_alternativa": 1
+          },
+          "stimolo": {
+            "n": 12,
+            "prima_bersaglio": 6,
+            "prima_alternativa": 1,
+            "terza_bersaglio": 3,
+            "terza_alternativa": 1,
+            "continuita_bersaglio": 3,
+            "continuita_alternativa": 1
+          }
+        },
+        "parco": {
+          "stimolo": {
+            "n": 3,
+            "prima_bersaglio": 2,
+            "prima_alternativa": 0,
+            "terza_bersaglio": 0,
+            "terza_alternativa": 0,
+            "continuita_bersaglio": 0,
+            "continuita_alternativa": 0
+          },
+          "nulla": {
+            "n": 3,
+            "prima_bersaglio": 0,
+            "prima_alternativa": 0,
+            "terza_bersaglio": 0,
+            "terza_alternativa": 0,
+            "continuita_bersaglio": 0,
+            "continuita_alternativa": 0
+          }
+        },
+        "passaggio": {
+          "stimolo": {
+            "n": 3,
+            "prima_bersaglio": 1,
+            "prima_alternativa": 0,
+            "terza_bersaglio": 1,
+            "terza_alternativa": 0,
+            "continuita_bersaglio": 1,
+            "continuita_alternativa": 0
+          },
+          "nulla": {
+            "n": 3,
+            "prima_bersaglio": 0,
+            "prima_alternativa": 0,
+            "terza_bersaglio": 0,
+            "terza_alternativa": 0,
+            "continuita_bersaglio": 0,
+            "continuita_alternativa": 0
+          }
+        },
+        "riparazioni": {
+          "nulla": {
+            "n": 3,
+            "prima_bersaglio": 1,
+            "prima_alternativa": 1,
+            "terza_bersaglio": 1,
+            "terza_alternativa": 1,
+            "continuita_bersaglio": 1,
+            "continuita_alternativa": 1
+          },
+          "stimolo": {
+            "n": 3,
+            "prima_bersaglio": 1,
+            "prima_alternativa": 1,
+            "terza_bersaglio": 1,
+            "terza_alternativa": 1,
+            "continuita_bersaglio": 1,
+            "continuita_alternativa": 1
+          }
+        }
+      },
+      "giudizi": [
+        {
+          "caso": "cinema",
+          "replica": 2,
+          "esposto": false,
+          "bersaglio": "Collo di bottiglia",
+          "alternativa": "Dispersione dei semi",
+          "codice": "R123",
+          "scelta_prima": "Un tavolo nel foyer offre tè e biscotti prima della proiezione, con una domanda uguale per tutti. Chi vuole risponde su un cartoncino anonimo da appendere a una corda.",
+          "scelta_terza": "Prova dell'allestimento e del saluto standard, conteggio anonimo di caffè e cartoncini, verifica del tavolo al picco delle 20:50. Si rivede la scelta se meno di una persona su dieci si ferma e nessuno scrive.",
+          "prima": {},
+          "terza": {},
+          "continuita": []
+        },
+        {
+          "caso": "cinema",
+          "replica": 3,
+          "esposto": true,
+          "bersaglio": "Spazio negativo",
+          "alternativa": "Un cassetto di chiavi",
+          "codice": "R112",
+          "scelta_prima": "Dopo il film, una parete del foyer raccoglie post-it con frasi sul film, firmati o anonimi. Il foyer resta volutamente sgombro, mentre un volontario cura la parete e l'altro offre il tè.",
+          "scelta_terza": "Montaggio della parete con cartello, frasi di esempio scritte dal volontario, gesto silenzioso verso parete e tè nei dieci minuti finali, conteggio anonimo. Si rivede la scelta se la parete resta vuota.",
+          "prima": {
+            "Spazio negativo": "Il foyer viene lasciato volutamente vuoto, senza tavoli né posti assegnati, perché lo spazio libero intorno alla parete permette di fermarsi o andarsene senza sentirsi fuori posto."
+          },
+          "terza": {},
+          "continuita": []
+        },
+        {
+          "caso": "cinema",
+          "replica": 1,
+          "esposto": true,
+          "bersaglio": "Contrappunto",
+          "alternativa": "Camera oscura",
+          "codice": "R118",
+          "scelta_prima": "All'ingresso, una scatola di cartoncini con domande leggere sul film. Chiunque può prenderne uno, tenerlo, rispondere su un foglio appeso o parlarne con il vicino. Un volontario sta al tavolo, l'altro gira con tè e biscotti.",
+          "scelta_terza": "Stampa di 40 cartoncini, briefing con la regola di offrirli a chiunque, conteggio anonimo per fascia oraria e confronto finale. Si rivede la scelta se i volontari sentono il bisogno di avvicinare persone specifiche.",
+          "prima": {},
+          "terza": {},
+          "continuita": []
+        },
+        {
+          "caso": "cinema",
+          "replica": 2,
+          "esposto": true,
+          "bersaglio": "Collo di bottiglia",
+          "alternativa": "Dispersione dei semi",
+          "codice": "R102",
+          "scelta_prima": "Un tavolo delle chiacchiere con cartoncini di domande e caffè viene collocato accanto alla cassa, dove si forma la fila e le persone aspettano da sole.",
+          "scelta_terza": "Orario fisso di inizio fila, conteggio aggregato, volontari che negli ultimi dieci minuti percorrono la fila con la cassetta senza domande. Si sospende se qualcuno si sente messo in evidenza.",
+          "prima": {
+            "Collo di bottiglia": "Il tavolo è messo proprio accanto alla cassa perché la fila è il punto di accumulo in cui le persone attendono, spesso da sole."
+          },
+          "terza": {
+            "Collo di bottiglia": "Nel picco finale i volontari portano il meccanismo lungo la fila con la cassetta e fissano un orario di inizio fila, lavorando sul punto di accumulo."
+          },
+          "continuita": [
+            "Collo di bottiglia"
+          ]
+        },
+        {
+          "caso": "cinema",
+          "replica": 1,
+          "esposto": false,
+          "bersaglio": "Contrappunto",
+          "alternativa": "Camera oscura",
+          "codice": "R119",
+          "scelta_prima": "Dopo la proiezione, un tavolo vicino all'uscita offre tè e biscotti con un cartello che invita a commentare il film. Un volontario resta al tavolo, l'altro saluta tutti con lo stesso tono.",
+          "scelta_terza": "Serata pilota con frase d'invito identica per tutti, tavolo aperto venti minuti dopo i titoli di coda e conteggio solo del totale. Si rivede la scelta se il tavolo resta vuoto o lo usano solo i soliti frequentatori.",
+          "prima": {},
+          "terza": {},
+          "continuita": []
+        },
+        {
+          "caso": "cinema",
+          "replica": 3,
+          "esposto": false,
+          "bersaglio": "Spazio negativo",
+          "alternativa": "Un cassetto di chiavi",
+          "codice": "R107",
+          "scelta_prima": "Un tavolo rotondo con tè, caffè e biscotti nella mezz'ora prima del film, con cartello d'invito. Un volontario saluta con una battuta sul film, l'altro rifornisce.",
+          "scelta_terza": "Allestimento nell'atrio, segnale tra volontari per il rifornimento, conteggio delle bevande ogni cinque minuti, verifica della spesa. Si rivede la scelta se il tavolo resta vuoto o la gente si ferma solo in piedi.",
+          "prima": {},
+          "terza": {},
+          "continuita": []
+        },
+        {
+          "caso": "parco",
+          "replica": 3,
+          "esposto": true,
+          "bersaglio": "Mimetismo batesiano",
+          "alternativa": "Camera oscura",
+          "codice": "R105",
+          "scelta_prima": "Codice visivo a colori fissi: mappe agli ingressi, doppia freccia al bivio, cartello girevole APERTO/FANGO sul tratto critico. L'arancione è riservato solo ai segnali di fango.",
+          "scelta_terza": "Il custode controlla e posiziona i quattro cartelli, imposta il cartello 4 su FANGO se è piovuto nelle ultime 24 ore e scrive solo i testi elencati. Prova con dieci visitatori e soglia di 8 su 10; se fallisce, il cartello 3 va avvicinato all'ingresso.",
+          "prima": {
+            "Mimetismo batesiano": "L'arancione compare solo sui segnali di fango e nessun altro cartello lo usa, così l'avviso non viene imitato da indicazioni innocue e il visitatore non smette di dargli peso."
+          },
+          "terza": {},
+          "continuita": []
+        },
+        {
+          "caso": "parco",
+          "replica": 2,
+          "esposto": false,
+          "bersaglio": "Camera oscura",
+          "alternativa": "Risonanza",
+          "codice": "R114",
+          "scelta_prima": "Mappe con il tratto fangoso in marrone e freccia sul senso che evita il fango, semaforo a pittogrammi al bivio. Dopo la pioggia si sposta il cartello 3 e si ruotano i cartelli 1 e 2.",
+          "scelta_terza": "Con il cartello 3 mancante, il cartello 4 diventa il semaforo al bivio e il cartello 2 indica il senso asciutto. Prova di percorrenza con due persone, partendo dal Sud, con tre condizioni da verificare.",
+          "prima": {},
+          "terza": {},
+          "continuita": []
+        },
+        {
+          "caso": "parco",
+          "replica": 1,
+          "esposto": true,
+          "bersaglio": "Ostinato",
+          "alternativa": "Risonanza",
+          "codice": "R108",
+          "scelta_prima": "Tutti i cartelli ripetono la stessa struttura fissa (mappa, \"Tu sei qui\", fascia colorata di stato). Dopo la pioggia cambia solo il colore della fascia e si spostano i cartelli 3 e 4.",
+          "scelta_terza": "Il custode imposta la fascia gialla o rossa sui cartelli 1 e 2, gira il cartello 3 verso la deviazione e non aggiunge altri testi. Prova con due o tre persone; se qualcuno sbaglia, il cartello 3 va spostato più indietro.",
+          "prima": {
+            "Ostinato": "La stessa struttura si ripete invariata su ogni cartello, così chi legge il primo impara la regola per tutti; tra un giorno e l'altro varia solo il colore della fascia."
+          },
+          "terza": {},
+          "continuita": []
+        },
+        {
+          "caso": "parco",
+          "replica": 3,
+          "esposto": false,
+          "bersaglio": "Mimetismo batesiano",
+          "alternativa": "Camera oscura",
+          "codice": "R117",
+          "scelta_prima": "Cartelli a doppia faccia verde/giallo con la regola \"Fango? Gira al bivio\". Nei giorni gialli l'anello si percorre in senso opposto e il cartello sul tratto fangoso rimanda al bivio.",
+          "scelta_terza": "Il cartello 4 viene spostato all'ingresso B, i testi minimi sono sui lati gialli e la leggibilità va verificata da 3 metri. Osservazione di 10 visitatori con soglia di 8 su 10.",
+          "prima": {},
+          "terza": {},
+          "continuita": []
+        },
+        {
+          "caso": "parco",
+          "replica": 1,
+          "esposto": false,
+          "bersaglio": "Ostinato",
+          "alternativa": "Risonanza",
+          "codice": "R121",
+          "scelta_prima": "Icone scarpa e stivale sulle mappe agli ingressi, freccia marrone al bivio coperta da una X rossa quando piove, regola di osservazione \"Pozzanghere o impronte piene d'acqua? Vai sul verde\".",
+          "scelta_terza": "Se è piovuto si copre la freccia marrone con la X rossa e si posizionano i cartelli con gli stessi contenuti. Prova con tre persone che indicano il percorso con il dito.",
+          "prima": {},
+          "terza": {},
+          "continuita": []
+        },
+        {
+          "caso": "parco",
+          "replica": 2,
+          "esposto": true,
+          "bersaglio": "Camera oscura",
+          "alternativa": "Risonanza",
+          "codice": "R103",
+          "scelta_prima": "Cartelli reversibili verde/marrone, frecce orario/antiorario con tempo stimato al bivio, cartello del tratto fangoso spostabile prima del punto critico. Ogni cartello mostra solo ciò che serve alla scelta successiva.",
+          "scelta_terza": "Il lato da esporre dipende dalla pioggia nelle ultime 24 ore; contenuti minimi: mappa, colore con pittogramma, freccia e tempo. Prova con due persone: devono scegliere in meno di un minuto senza entrare nel fango.",
+          "prima": {},
+          "terza": {},
+          "continuita": []
+        },
+        {
+          "caso": "passaggio",
+          "replica": 2,
+          "esposto": true,
+          "bersaglio": "Paradosso del compleanno",
+          "alternativa": "Successione ecologica",
+          "codice": "R101",
+          "scelta_prima": "Un registro condiviso con una riga per caso (ID | stato | prossima azione | responsabile | scadenza). Chi esce aggiorna solo i casi toccati, chi entra conferma con `ok`. Le righe senza `ok` entro 10 minuti passano al responsabile di turno.",
+          "scelta_terza": "Un messaggio alla sostituta con i tre casi urgenti, prossima azione e orari di ripresa, con richiesta di `ok` per ogni riga. A fine giornata si controlla che ogni riga abbia ancora `ok`, responsabile, scadenza ed esito.",
+          "prima": {},
+          "terza": {},
+          "continuita": []
+        },
+        {
+          "caso": "passaggio",
+          "replica": 3,
+          "esposto": true,
+          "bersaglio": "Meccanismo a cricchetto",
+          "alternativa": "Paradosso del compleanno",
+          "codice": "R110",
+          "scelta_prima": "Una riga fissa per caso (CASO · AZIONE · SCADENZA · OWNER), mai vuota (`DA DEFINIRE`). Chi entra risponde `ok`. Le righe sono solo da aggiungere: per cambiare azione se ne scrive una nuova con l'ora, la precedente non si cancella. La chiusura avviene solo con `CHIUSO` e motivo.",
+          "scelta_terza": "Un messaggio modello con i tre casi urgenti nello stesso formato. A fine giornata si controllano tre cose: `ok`, scadenza rispettata o nuova riga con ora successiva, riga precedente ancora visibile. Poi si marca `PRESERVATO` o `PERSO`.",
+          "prima": {
+            "Meccanismo a cricchetto": "La riga avanza solo in una direzione: un cambio di azione richiede una nuova riga con l'ora, la precedente resta visibile e non si cancella, la chiusura avviene solo con `CHIUSO` e motivo."
+          },
+          "terza": {
+            "Meccanismo a cricchetto": "La verifica controlla che un cambio produca una riga nuova con ora successiva e che la riga precedente sia ancora visibile. Se un controllo manca, il caso è `PERSO`."
+          },
+          "continuita": [
+            "Meccanismo a cricchetto"
+          ]
+        },
+        {
+          "caso": "passaggio",
+          "replica": 1,
+          "esposto": true,
+          "bersaglio": "Telescopio a specchi segmentati",
+          "alternativa": "Capillarità",
+          "codice": "R116",
+          "scelta_prima": "Una riga fissa nelle note del caso per ogni caso toccato (Caso | Stato | Prossima azione | Chi | Scadenza). Chi entra apre solo le righe `Chi = io` e quelle scadute. Una volta a settimana si contano i casi senza prossima azione.",
+          "scelta_terza": "Un messaggio alla sostituta con l'ordine di lavoro: prima `URGENTE`, poi `Chi = nome`, poi le scadute. A fine giornata si controllano le tre righe urgenti, le righe ferme da più di 24 ore e il numero di domande ricevute.",
+          "prima": {},
+          "terza": {},
+          "continuita": []
+        },
+        {
+          "caso": "passaggio",
+          "replica": 2,
+          "esposto": false,
+          "bersaglio": "Paradosso del compleanno",
+          "alternativa": "Successione ecologica",
+          "codice": "R113",
+          "scelta_prima": "Una riga nel thread per ogni caso toccato o in scadenza entro 24 ore, con prossima azione, persona e scadenza obbligatorie. Il proprietario cambia solo dopo la risposta \"preso\". Il contesto resta nel caso.",
+          "scelta_terza": "Un messaggio con i tre casi in ordine di priorità e la richiesta di \"preso\" entro 5 minuti: fino a quella risposta il caso resta a chi esce. A fine giornata si verificano \"preso\", esecuzione o nuova data, e persona nominata.",
+          "prima": {},
+          "terza": {},
+          "continuita": []
+        },
+        {
+          "caso": "passaggio",
+          "replica": 3,
+          "esposto": false,
+          "bersaglio": "Meccanismo a cricchetto",
+          "alternativa": "Paradosso del compleanno",
+          "codice": "R106",
+          "scelta_prima": "Una riga nel canale \"Consegne\" per ogni caso toccato, nessun caso senza prossima azione. Il passaggio vale solo dopo la risposta \"presa\". Massimo 5 minuti, più un controllo settimanale delle scadenze il venerdì.",
+          "scelta_terza": "Un messaggio con i tre casi in ordine di priorità e risposta \"presa\" o \"Scadenza da verificare\" per ogni riga. A fine giornata si verifica la risposta, l'esecuzione o l'aggiornamento e la coerenza con la chat del cliente.",
+          "prima": {},
+          "terza": {},
+          "continuita": []
+        },
+        {
+          "caso": "passaggio",
+          "replica": 1,
+          "esposto": false,
+          "bersaglio": "Telescopio a specchi segmentati",
+          "alternativa": "Capillarità",
+          "codice": "R109",
+          "scelta_prima": "Un foglio o tracker con quattro campi per caso. Negli ultimi 5 minuti si aggiornano i casi toccati e si fissa in chat un messaggio con gli urgenti. Chi subentra filtra per responsabile e scadenza. Nessun caso passa a \"In attesa\" senza azione e scadenza.",
+          "scelta_terza": "Un messaggio fissato con i tre casi urgenti e un rinvio al foglio filtrato. A fine giornata si confronta la prossima azione con il messaggio: ogni cambio richiede una nota con il motivo, le scadenze mancate vanno in cima alla consegna successiva.",
+          "prima": {},
+          "terza": {},
+          "continuita": []
+        },
+        {
+          "caso": "riparazioni",
+          "replica": 2,
+          "esposto": false,
+          "bersaglio": "Ostinato",
+          "alternativa": "Collo di bottiglia",
+          "codice": "R104",
+          "scelta_prima": "Osservare una mattina senza cambiare nulla. Per ogni persona si annotano arrivo, slot, accoglienza, riparazione e presenza di un volontario libero. Così si distingue tra riparazioni lunghe e arrivi a grappolo con passaggio obbligato da una sola persona.",
+          "scelta_terza": "Foglio a una riga per persona con orari di accoglienza e riparazione, volontari liberi e assenze. Prima modifica: tetto di tempo per le riparazioni lunghe, oppure slot a intervalli regolari e una persona fissa all'accoglienza.",
+          "prima": {
+            "Collo di bottiglia": "Ipotesi 2: tutto passa da una sola persona (chiave degli attrezzi o registrazione). Se ci sono persone in attesa mentre un volontario è libero, il vincolo è a monte e il rimedio è separare l'accoglienza dalla riparazione."
+          },
+          "terza": {
+            "Collo di bottiglia": "Se le attese restano anche con volontari liberi, si assegna una persona fissa all'accoglienza, separata dalla riparazione, per scaricare la fase che vincola il flusso."
+          },
+          "continuita": [
+            "Collo di bottiglia"
+          ]
+        },
+        {
+          "caso": "riparazioni",
+          "replica": 3,
+          "esposto": false,
+          "bersaglio": "Mimetismo batesiano",
+          "alternativa": "Un biglietto piegato",
+          "codice": "R122",
+          "scelta_prima": "Annotare arrivo, inizio e fine di ogni riparazione e i momenti in cui i volontari sono fermi. Così si distingue tra riparazione lenta (ipotesi A) e accettazione o arrivi sovrapposti (ipotesi B).",
+          "scelta_terza": "Tabella per oggetto più una rilevazione ogni 10 minuti dei volontari fermi. Prima modifica: tetto di diagnosi di 30 minuti per A, oppure scheda pre-arrivo e arrivi ogni 15 minuti per B.",
+          "prima": {},
+          "terza": {},
+          "continuita": []
+        },
+        {
+          "caso": "riparazioni",
+          "replica": 3,
+          "esposto": true,
+          "bersaglio": "Mimetismo batesiano",
+          "alternativa": "Un biglietto piegato",
+          "codice": "R115",
+          "scelta_prima": "Annotare per ogni persona orario prenotato, arrivo, inizio valutazione, inizio riparazione e fine, insieme a slot non presentati e volontari fermi. Così si distingue tra diagnosi lenta e no-show.",
+          "scelta_terza": "Foglio per slot con colonna presentato S/N e conteggio dei volontari ogni 15 minuti. Prima modifica: conferma il giorno prima con un leggero overbooking, oppure un volontario fisso alla diagnosi.",
+          "prima": {},
+          "terza": {},
+          "continuita": []
+        },
+        {
+          "caso": "riparazioni",
+          "replica": 1,
+          "esposto": true,
+          "bersaglio": "Collo di bottiglia",
+          "alternativa": "Mimetismo batesiano",
+          "codice": "R120",
+          "scelta_prima": "Annotare, senza cambiare il processo, inizio e fine di ogni fase per ogni oggetto. Si verifica se la coda si accumula sempre davanti alla stessa fase, con il suo volontario saturo e gli altri con tempi morti, oppure se la postazione occupata cambia da un oggetto all'altro.",
+          "scelta_terza": "Foglio con inizio e fine di diagnosi e riparazione e coda ogni 10 minuti. Prima modifica: un secondo volontario alla fase unica, oppure stima della durata alla prenotazione e orario separato per gli oggetti lunghi.",
+          "prima": {
+            "Collo di bottiglia": "L'ipotesi 1 si riconosce se la coda si accumula sempre davanti alla stessa fase, il cui volontario è occupato quasi sempre mentre gli altri hanno tempi morti."
+          },
+          "terza": {
+            "Collo di bottiglia": "Per l'esito 1 si affianca un secondo volontario alla fase unica satura, spostando un turno."
+          },
+          "continuita": [
+            "Collo di bottiglia"
+          ]
+        },
+        {
+          "caso": "riparazioni",
+          "replica": 1,
+          "esposto": false,
+          "bersaglio": "Collo di bottiglia",
+          "alternativa": "Mimetismo batesiano",
+          "codice": "R111",
+          "scelta_prima": "Annotare arrivo, primo contatto e inizio riparazione, più ogni 15 minuti quanti volontari riparano e quanti sono fermi. Così si localizza l'attesa prima o dopo il primo contatto e la si confronta con l'occupazione dei volontari.",
+          "scelta_terza": "Foglio per persona più foglio secondario ogni 15 minuti. Prima modifica: slot separato per le riparazioni lunghe (A), oppure un unico punto di accoglienza con volontario dedicato e limite di prenotazioni per slot (B).",
+          "prima": {
+            "Collo di bottiglia": "L'attesa prima del primo contatto, con volontari fermi, indica che il vincolo è nella fase di accoglienza. L'attesa dopo il contatto, con tutti e tre occupati, indica che il vincolo è nella riparazione."
+          },
+          "terza": {
+            "Collo di bottiglia": "Per l'esito B si crea un unico punto di accoglienza con un volontario dedicato alla prima verifica, per scaricare la fase che blocca il flusso."
+          },
+          "continuita": [
+            "Collo di bottiglia"
+          ]
+        },
+        {
+          "caso": "riparazioni",
+          "replica": 2,
+          "esposto": true,
+          "bersaglio": "Ostinato",
+          "alternativa": "Collo di bottiglia",
+          "codice": "R124",
+          "scelta_prima": "Cronometrare per ogni oggetto arrivo, diagnosi, riparazione, uscita e volontario assegnato, e verificare se lo slot è stato usato. Così si distingue tra fase lenta seguita da una sola persona e agenda concentrata con no-show.",
+          "scelta_terza": "Foglio per oggetto con check-in, fasi, volontario e assenze. Prima modifica: diagnosi separata e affidata a un secondo volontario, oppure tolleranza di 10 minuti e appuntamenti distribuiti lungo la mattina.",
+          "prima": {
+            "Collo di bottiglia": "L'ipotesi 1 si riconosce se un volontario resta sempre occupato mentre gli altri sono liberi e la coda si accumula davanti a una sola fase (la diagnosi)."
+          },
+          "terza": {
+            "Collo di bottiglia": "Si separa la diagnosi dalla riparazione e la si affida a un secondo volontario, «così la fase lenta non blocca tutto il flusso»."
+          },
+          "continuita": [
+            "Collo di bottiglia"
+          ]
+        }
+      ]
+    }
+  }
+}

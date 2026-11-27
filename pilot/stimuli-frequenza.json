@@ -1,0 +1,30 @@
+{
+  "fenomeni_fisici": [
+    "Isteresi", "Capillarità", "Risonanza", "Diffusione termica", "Attrito statico",
+    "Interferenza", "Cristallizzazione", "Galleggiamento", "Polarizzazione ottica", "Cavitazione"
+  ],
+  "strutture_matematiche": [
+    "Invariante", "Paradosso del compleanno", "Collo di bottiglia", "Tassellazione",
+    "Punto fisso", "Ordine parziale", "Campionamento stratificato", "Albero ricoprente",
+    "Principio di inclusione-esclusione", "Cammino aleatorio"
+  ],
+  "pattern_naturali": [
+    "Dispersione dei semi", "Mimetismo batesiano", "Successione ecologica", "Simbiosi mutualistica",
+    "Migrazione stagionale", "Quiescenza dei semi", "Impollinazione incrociata", "Autotomia",
+    "Crescita modulare dei coralli", "Danza delle api"
+  ],
+  "musica_e_arte": [
+    "Contrappunto", "Spazio negativo", "Ostinato", "Prospettiva anamorfica", "Leitmotiv",
+    "Collage", "Chiaroscuro", "Modulazione armonica", "Canone a specchio", "Pentimento pittorico"
+  ],
+  "quotidianita": [
+    "Un ombrello condiviso", "Un cassetto di chiavi", "Un biglietto piegato",
+    "Una tazza sbeccata", "Un fermalibri inclinato", "Una bottiglia con due etichette",
+    "Un tappeto girato", "Una sedia lasciata fuori", "Un guanto spaiato", "Un segnalibro di stoffa"
+  ],
+  "tecnologie": [
+    "Meccanismo a cricchetto", "Camera oscura", "Telescopio a specchi segmentati",
+    "Nastro perforato", "Diodo", "Ridondanza a maggioranza", "Orologio ad acqua",
+    "Frizione centrifuga", "Serratura a combinazione", "Memoria a nuclei magnetici"
+  ]
+}

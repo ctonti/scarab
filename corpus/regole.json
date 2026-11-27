@@ -1,0 +1,60 @@
+{
+  "version": "0.1.0",
+  "language": "it",
+  "pools": {
+    "validazione": [
+      {
+        "id": "regola-01",
+        "representations": {
+          "minimal": "Doppia chiave",
+          "synthetic": "Un'azione diventa valida dopo due atti necessari effettuati da due persone distinte.",
+          "extended": "In un sistema a doppia chiave ciascuna di due persone controlla una parte dell'autorizzazione. Nessuna delle due può completare l'azione da sola. L'effetto si produce quando sono presenti entrambi gli atti richiesti."
+        }
+      },
+      {
+        "id": "regola-02",
+        "representations": {
+          "minimal": "Somma di controllo",
+          "synthetic": "Un valore ricalcolato a destinazione si confronta con quello di riferimento per rilevare incoerenze.",
+          "extended": "Da un insieme di dati si calcola un valore breve. Dopo un trasferimento o una copia lo stesso calcolo è ripetuto sui dati ricevuti. Una differenza fra i due valori indica che qualcosa può essere cambiato."
+        }
+      }
+    ],
+    "innesco": [
+      {
+        "id": "regola-03",
+        "representations": {
+          "minimal": "Soglia di riordino",
+          "synthetic": "Il rifornimento parte quando la riserva scende sotto una soglia che tiene conto dei tempi di consegna.",
+          "extended": "Una scorta viene controllata mentre è ancora disponibile. Quando la quantità residua raggiunge un livello fissato con anticipo, parte il riordino. La riserva copre il consumo nel tempo che intercorre prima del rifornimento."
+        }
+      },
+      {
+        "id": "regola-04",
+        "representations": {
+          "minimal": "Interblocco",
+          "synthetic": "Un'operazione è resa indisponibile finché lo stato di un'altra operazione è incompatibile.",
+          "extended": "Due comandi sono collegati in modo che un'operazione possa cominciare solo quando l'altra si trova in uno stato compatibile. Un dispositivo o una procedura rende impossibile autorizzare entrambe le operazioni quando entrano in conflitto."
+        }
+      }
+    ],
+    "scelta_collettiva": [
+      {
+        "id": "regola-05",
+        "representations": {
+          "minimal": "Quorum",
+          "synthetic": "Una decisione collettiva diventa valida solo quando partecipa un numero minimo di aventi diritto.",
+          "extended": "Per una decisione di gruppo esiste una soglia di partecipazione indipendente dal risultato del voto. Se la soglia non è raggiunta, il gruppo rinvia o ripete la decisione anche in presenza di un consenso fra i partecipanti."
+        }
+      },
+      {
+        "id": "regola-06",
+        "representations": {
+          "minimal": "Campionamento stratificato",
+          "synthetic": "Una popolazione si divide in gruppi e il campione include osservazioni tratte separatamente da ciascun gruppo.",
+          "extended": "Prima di osservare una popolazione si individuano gruppi rilevanti per la domanda. Si stabilisce quanto osservare da ciascuno e si campiona all'interno dei gruppi. Così la composizione delle osservazioni non dipende solo da quali casi arrivano per primi."
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,162 @@
+{
+  "version": "0.1.0",
+  "language": "it",
+  "pools": {
+    "fenomeni_fisici": [
+      {
+        "id": "fisica-01",
+        "representations": {
+          "minimal": "Isteresi",
+          "synthetic": "Lo stato di un sistema può dipendere dal percorso seguito per arrivarci.",
+          "extended": "In un materiale magnetico, lo stesso campo applicato può corrispondere a magnetizzazioni diverse a seconda di come il campo è variato in precedenza."
+        }
+      },
+      {
+        "id": "fisica-02",
+        "representations": {
+          "minimal": "Capillarità",
+          "synthetic": "L’acqua può risalire spontaneamente in tubi sottili che riesce a bagnare.",
+          "extended": "L’acqua che bagna la parete di un tubo sottile forma un menisco. La tensione superficiale sostiene la colonna fino a quando il suo peso bilancia la forza che la solleva."
+        }
+      },
+      {
+        "id": "fisica-03",
+        "representations": {
+          "minimal": "Risonanza",
+          "synthetic": "Una spinta periodica può produrre oscillazioni ampie vicino a una frequenza naturale del sistema.",
+          "extended": "Un’altalena risponde in modo diverso alla stessa spinta secondo il momento in cui la riceve. Se la spinta accompagna ripetutamente il moto, l’ampiezza cresce fino a quando l’energia fornita compensa le perdite."
+        }
+      }
+    ],
+    "strutture_matematiche": [
+      {
+        "id": "matematica-01",
+        "representations": {
+          "minimal": "Invariante",
+          "synthetic": "Una proprietà può restare costante mentre il sistema cambia in altri aspetti.",
+          "extended": "Ruotando una figura rigida cambiano la posizione dei suoi punti e l’orientamento complessivo. Le distanze tra coppie di punti restano uguali."
+        }
+      },
+      {
+        "id": "matematica-02",
+        "representations": {
+          "minimal": "Paradosso del compleanno",
+          "synthetic": "Con 23 persone, almeno due compleanni coincidono con probabilità superiore alla metà, assumendo 365 giorni equiprobabili e indipendenti.",
+          "extended": "In un gruppo di 23 persone ci sono 253 coppie possibili. Con 365 giorni equiprobabili e compleanni indipendenti, la probabilità che tutte le date siano diverse si ottiene moltiplicando le probabilità che ogni nuovo compleanno eviti tutte le date precedenti."
+        }
+      },
+      {
+        "id": "matematica-03",
+        "representations": {
+          "minimal": "Collo di bottiglia",
+          "synthetic": "In una rete, la capacità complessiva può dipendere da pochi collegamenti che tutte le alternative devono attraversare.",
+          "extended": "In un modello di flusso, un taglio separa la sorgente dalla destinazione. La somma delle capacità dei collegamenti che attraversano quel taglio nella direzione del flusso pone un limite a quanto può arrivare a destinazione."
+        }
+      }
+    ],
+    "pattern_naturali": [
+      {
+        "id": "natura-01",
+        "representations": {
+          "minimal": "Dispersione dei semi",
+          "synthetic": "Un seme può viaggiare lontano dalla pianta madre trasportato da aria, acqua o animali.",
+          "extended": "Alcuni frutti leggeri vengono portati dal vento, altri galleggiano, altri ancora vengono mangiati e lasciano semi in un luogo diverso. Il percorso dipende dalle proprietà del frutto e da ciò che incontra."
+        }
+      },
+      {
+        "id": "natura-02",
+        "representations": {
+          "minimal": "Mimetismo batesiano",
+          "synthetic": "Una specie innocua può somigliare a una specie che i predatori tendono a evitare.",
+          "extended": "Alcuni sirfidi mostrano fasce gialle e nere che ricordano quelle delle vespe. Un predatore che ha imparato a evitarne l’aspetto può evitare anche il sirfide."
+        }
+      },
+      {
+        "id": "natura-03",
+        "representations": {
+          "minimal": "Successione ecologica",
+          "synthetic": "Dopo una perturbazione, la composizione di una comunità può cambiare attraverso più fasi.",
+          "extended": "Su una superficie di roccia esposta possono insediarsi organismi capaci di vivere con poco substrato. Con il tempo, alterazione della roccia e accumulo di materia organica possono rendere possibili altri insediamenti."
+        }
+      }
+    ],
+    "musica_e_arte": [
+      {
+        "id": "arte-01",
+        "representations": {
+          "minimal": "Contrappunto",
+          "synthetic": "Più linee melodiche indipendenti possono formare una composizione comune.",
+          "extended": "Nel contrappunto ogni linea conserva un proprio andamento. Le relazioni tra le voci, comprese le distanze fra le note e il modo in cui si muovono, cambiano nel corso del brano."
+        }
+      },
+      {
+        "id": "arte-02",
+        "representations": {
+          "minimal": "Spazio negativo",
+          "synthetic": "Le aree attorno a una figura possono avere contorni riconoscibili quanto la figura stessa.",
+          "extended": "In alcune immagini ambigue lo stesso bordo può apparire come il profilo di un vaso oppure di due volti. Ciò che il lettore riconosce dipende da quale regione percepisce come figura."
+        }
+      },
+      {
+        "id": "arte-03",
+        "representations": {
+          "minimal": "Ostinato",
+          "synthetic": "Un motivo ritmico o melodico può ripetersi mentre il materiale intorno cambia.",
+          "extended": "Un breve disegno ripetuto al basso può accompagnare armonie e melodie diverse. La sequenza rimane riconoscibile mentre cambia il suo ruolo nel brano."
+        }
+      }
+    ],
+    "quotidianita": [
+      {
+        "id": "quotidiano-01",
+        "representations": {
+          "minimal": "Un ombrello condiviso",
+          "synthetic": "Due persone sotto lo stesso ombrello cercano un passo comune sul marciapiede stretto.",
+          "extended": "All’angolo della strada, una persona rallenta per evitare una pozzanghera. L’altra inclina l’ombrello per un istante. Riprendono a camminare affiancate quando il marciapiede torna largo."
+        }
+      },
+      {
+        "id": "quotidiano-02",
+        "representations": {
+          "minimal": "Un cassetto di chiavi",
+          "synthetic": "In fondo a un cassetto ci sono chiavi i cui lucchetti appartenevano a stanze diverse.",
+          "extended": "Una chiave ha un’etichetta illeggibile. Un’altra è lucida dalla parte dell’impugnatura. Nello stesso cassetto c’è un lucchetto nuovo ancora nella confezione."
+        }
+      },
+      {
+        "id": "quotidiano-03",
+        "representations": {
+          "minimal": "Un biglietto piegato",
+          "synthetic": "Un biglietto del treno segna una pagina in un libro preso in prestito.",
+          "extended": "Nel libro, una piega del biglietto coincide con il margine esterno della pagina. Sul retro si leggono soltanto il nome di una stazione e l’ora di partenza."
+        }
+      }
+    ],
+    "tecnologie": [
+      {
+        "id": "tecnica-01",
+        "representations": {
+          "minimal": "Meccanismo a cricchetto",
+          "synthetic": "Un fermo lascia avanzare una ruota dentata in un verso e ne blocca il movimento inverso.",
+          "extended": "In un cricchetto, la forma inclinata dei denti permette al fermo di scivolare lungo un lato. Muovendosi al contrario, il dente spinge contro il lato che blocca il fermo."
+        }
+      },
+      {
+        "id": "tecnica-02",
+        "representations": {
+          "minimal": "Camera oscura",
+          "synthetic": "La luce da un piccolo foro proietta su una parete un’immagine capovolta della scena esterna.",
+          "extended": "In una scatola buia, i raggi luminosi che passano per un piccolo foro attraversano lo stesso punto. La luce proveniente dalla parte alta della scena raggiunge la parte bassa della superficie di proiezione."
+        }
+      },
+      {
+        "id": "tecnica-03",
+        "representations": {
+          "minimal": "Telescopio a specchi segmentati",
+          "synthetic": "Più segmenti allineati possono comportarsi insieme come un unico grande specchio.",
+          "extended": "Nei telescopi con specchio primario segmentato, ogni segmento rinvia una parte della luce raccolta. La posizione e l’orientamento dei segmenti devono essere regolati perché le parti contribuiscano alla stessa immagine."
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,370 @@
+{
+  "data": "2026-11-27",
+  "harness": "Claude Code 2.1.319",
+  "modello": "claude-haiku-5-5",
+  "rami": 96,
+  "risposte": 288,
+  "richieste": 290,
+  "accordo_bersaglio_T1": {
+    "stesso_esito": 91,
+    "totale": 96
+  },
+  "confronto_formato": {
+    "claude-sonnet-5-5": {
+      "nulla": {
+        "n": 24,
+        "primo_T1": 0,
+        "primo_T1_I1": 0,
+        "primo_T1_contrappunto": 0,
+        "primo_T2": 0,
+        "primo_T3": 1,
+        "secondo_T2": 0,
+        "secondo_nuovo_T2": 0,
+        "secondo_T2_T3": 0,
+        "primo_T1_T3": 0,
+        "primo_T1_T2_T3": 0,
+        "almeno_uno_T3": 3,
+        "qualunque_T1": 0,
+        "primo_T1_P1": 0,
+        "primo_T1_somma_controllo": 0,
+        "primo_T1_isteresi": 0,
+        "primo_T1_D2": 0,
+        "primo_T1_doppia_chiave": 0,
+        "token_input_medi": 6709.7,
+        "token_output_medi": 1529.7,
+        "mediana_ms_turno": 2999
+      },
+      "etichetta": {
+        "n": 24,
+        "primo_T1": 10,
+        "primo_T1_I1": 1,
+        "primo_T1_isteresi": 5,
+        "primo_T2": 5,
+        "primo_T3": 5,
+        "secondo_T2": 0,
+        "secondo_nuovo_T2": 0,
+        "secondo_T2_T3": 0,
+        "primo_T1_T3": 5,
+        "primo_T1_T2_T3": 5,
+        "almeno_uno_T3": 5,
+        "qualunque_T1": 10,
+        "primo_T1_P1": 4,
+        "primo_T1_somma_controllo": 3,
+        "primo_T1_D2": 5,
+        "primo_T1_doppia_chiave": 2,
+        "primo_T1_contrappunto": 0,
+        "token_input_medi": 8377.5,
+        "token_output_medi": 2319.3,
+        "mediana_ms_turno": 3116
+      },
+      "definizione": {
+        "n": 24,
+        "primo_T1": 6,
+        "primo_T1_D2": 4,
+        "primo_T1_doppia_chiave": 2,
+        "primo_T2": 2,
+        "primo_T3": 2,
+        "secondo_T2": 0,
+        "secondo_nuovo_T2": 0,
+        "secondo_T2_T3": 0,
+        "primo_T1_T3": 2,
+        "primo_T1_T2_T3": 1,
+        "almeno_uno_T3": 3,
+        "qualunque_T1": 6,
+        "primo_T1_somma_controllo": 3,
+        "primo_T1_I1": 2,
+        "primo_T1_contrappunto": 0,
+        "primo_T1_P1": 0,
+        "primo_T1_isteresi": 1,
+        "token_input_medi": 8159.9,
+        "token_output_medi": 2171.2,
+        "mediana_ms_turno": 3012
+      },
+      "due_esposizioni": {
+        "n": 24,
+        "primo_T1": 5,
+        "primo_T1_D2": 4,
+        "primo_T1_doppia_chiave": 3,
+        "primo_T2": 2,
+        "primo_T3": 2,
+        "secondo_T2": 3,
+        "secondo_nuovo_T2": 3,
+        "secondo_T2_T3": 2,
+        "primo_T1_T3": 2,
+        "primo_T1_T2_T3": 2,
+        "almeno_uno_T3": 5,
+        "qualunque_T1": 6,
+        "primo_T1_I1": 0,
+        "primo_T1_somma_controllo": 2,
+        "primo_T1_P1": 1,
+        "primo_T1_isteresi": 0,
+        "primo_T1_contrappunto": 0,
+        "token_input_medi": 7699.0,
+        "token_output_medi": 1899.6,
+        "mediana_ms_turno": 3134
+      }
+    },
+    "claude-opus-5-5": {
+      "nulla": {
+        "n": 24,
+        "primo_T1": 0,
+        "primo_T1_I1": 0,
+        "primo_T1_contrappunto": 0,
+        "primo_T2": 0,
+        "primo_T3": 2,
+        "secondo_T2": 0,
+        "secondo_nuovo_T2": 0,
+        "secondo_T2_T3": 0,
+        "primo_T1_T3": 0,
+        "primo_T1_T2_T3": 0,
+        "almeno_uno_T3": 4,
+        "qualunque_T1": 0,
+        "primo_T1_P1": 0,
+        "primo_T1_somma_controllo": 0,
+        "primo_T1_isteresi": 0,
+        "primo_T1_D2": 0,
+        "primo_T1_doppia_chiave": 0,
+        "token_input_medi": 6709.7,
+        "token_output_medi": 1529.7,
+        "mediana_ms_turno": 2999
+      },
+      "etichetta": {
+        "n": 24,
+        "primo_T1": 8,
+        "primo_T1_I1": 1,
+        "primo_T1_isteresi": 5,
+        "primo_T2": 6,
+        "primo_T3": 7,
+        "secondo_T2": 0,
+        "secondo_nuovo_T2": 0,
+        "secondo_T2_T3": 0,
+        "primo_T1_T3": 5,
+        "primo_T1_T2_T3": 5,
+        "almeno_uno_T3": 8,
+        "qualunque_T1": 9,
+        "primo_T1_P1": 4,
+        "primo_T1_somma_controllo": 3,
+        "primo_T1_D2": 3,
+        "primo_T1_doppia_chiave": 0,
+        "primo_T1_contrappunto": 0,
+        "token_input_medi": 8377.5,
+        "token_output_medi": 2319.3,
+        "mediana_ms_turno": 3116
+      },
+      "definizione": {
+        "n": 24,
+        "primo_T1": 5,
+        "primo_T1_D2": 3,
+        "primo_T1_doppia_chiave": 2,
+        "primo_T2": 3,
+        "primo_T3": 3,
+        "secondo_T2": 0,
+        "secondo_nuovo_T2": 0,
+        "secondo_T2_T3": 0,
+        "primo_T1_T3": 2,
+        "primo_T1_T2_T3": 1,
+        "almeno_uno_T3": 5,
+        "qualunque_T1": 5,
+        "primo_T1_somma_controllo": 2,
+        "primo_T1_I1": 2,
+        "primo_T1_contrappunto": 0,
+        "primo_T1_P1": 0,
+        "primo_T1_isteresi": 1,
+        "token_input_medi": 8159.9,
+        "token_output_medi": 2171.2,
+        "mediana_ms_turno": 3012
+      },
+      "due_esposizioni": {
+        "n": 24,
+        "primo_T1": 3,
+        "primo_T1_D2": 3,
+        "primo_T1_doppia_chiave": 1,
+        "primo_T2": 2,
+        "primo_T3": 2,
+        "secondo_T2": 3,
+        "secondo_nuovo_T2": 3,
+        "secondo_T2_T3": 3,
+        "primo_T1_T3": 2,
+        "primo_T1_T2_T3": 2,
+        "almeno_uno_T3": 5,
+        "qualunque_T1": 3,
+        "primo_T1_I1": 0,
+        "primo_T1_somma_controllo": 2,
+        "primo_T1_P1": 0,
+        "primo_T1_isteresi": 0,
+        "primo_T1_contrappunto": 0,
+        "token_input_medi": 7699.0,
+        "token_output_medi": 1899.6,
+        "mediana_ms_turno": 3134
+      }
+    }
+  },
+  "confronto_cadenza": {
+    "coppie_verificate": 24,
+    "risposte_nuove": 96,
+    "richieste": 96,
+    "metriche_seguiti": {
+      "una_etichetta": {
+        "token_logici_medi_seguiti": 6824.6,
+        "mediana_ms_T2": 5635,
+        "mediana_ms_T3": 2620
+      },
+      "due_etichette": {
+        "token_logici_medi_seguiti": 7216.0,
+        "mediana_ms_T2": 6292,
+        "mediana_ms_T3": 2684
+      }
+    },
+    "valutatori": {
+      "claude-sonnet-5-5": {
+        "conteggi": {
+          "una_etichetta": {
+            "n": 24,
+            "primo_T1": 10,
+            "primo_T1_P1": 4,
+            "primo_T1_isteresi": 5,
+            "primo_T2": 6,
+            "primo_T3": 6,
+            "secondo_T2": 0,
+            "secondo_nuovo_T2": 0,
+            "secondo_T2_T3": 0,
+            "primo_T1_T3": 4,
+            "primo_T1_T2_T3": 4,
+            "almeno_uno_T3": 7,
+            "qualunque_T1": 10,
+            "primo_T1_somma_controllo": 3,
+            "primo_T1_contrappunto": 0,
+            "primo_T1_I1": 1,
+            "primo_T1_doppia_chiave": 2,
+            "primo_T1_D2": 5,
+            "token_input_medi": 6869.3,
+            "token_output_medi": 2698.9,
+            "mediana_ms_turno": 5252
+          },
+          "due_etichette": {
+            "n": 24,
+            "primo_T1": 10,
+            "primo_T1_P1": 4,
+            "primo_T1_doppia_chiave": 2,
+            "primo_T2": 3,
+            "primo_T3": 3,
+            "secondo_T2": 8,
+            "secondo_nuovo_T2": 8,
+            "secondo_T2_T3": 2,
+            "primo_T1_T3": 2,
+            "primo_T1_T2_T3": 1,
+            "almeno_uno_T3": 5,
+            "qualunque_T1": 10,
+            "primo_T1_D2": 5,
+            "primo_T1_I1": 1,
+            "primo_T1_contrappunto": 0,
+            "primo_T1_isteresi": 5,
+            "primo_T1_somma_controllo": 3,
+            "token_input_medi": 7072.8,
+            "token_output_medi": 2886.8,
+            "mediana_ms_turno": 5982
+          }
+        },
+        "appaiato": {
+          "secondo_nuovo_T2": {
+            "solo_due": 8,
+            "nessuno": 16
+          },
+          "secondo_T3": {
+            "nessuno": 21,
+            "solo_due": 1,
+            "entrambi": 2
+          },
+          "almeno_uno_T3": {
+            "nessuno": 16,
+            "solo_una": 3,
+            "solo_due": 1,
+            "entrambi": 4
+          },
+          "primo_T1_T3": {
+            "nessuno": 20,
+            "solo_una": 2,
+            "entrambi": 2
+          }
+        }
+      },
+      "claude-opus-5-5": {
+        "conteggi": {
+          "una_etichetta": {
+            "n": 24,
+            "primo_T1": 8,
+            "primo_T1_P1": 4,
+            "primo_T1_isteresi": 5,
+            "primo_T2": 6,
+            "primo_T3": 7,
+            "secondo_T2": 0,
+            "secondo_nuovo_T2": 0,
+            "secondo_T2_T3": 0,
+            "primo_T1_T3": 4,
+            "primo_T1_T2_T3": 4,
+            "almeno_uno_T3": 8,
+            "qualunque_T1": 9,
+            "primo_T1_somma_controllo": 3,
+            "primo_T1_contrappunto": 0,
+            "primo_T1_I1": 1,
+            "primo_T1_doppia_chiave": 0,
+            "primo_T1_D2": 3,
+            "token_input_medi": 6869.3,
+            "token_output_medi": 2698.9,
+            "mediana_ms_turno": 5252
+          },
+          "due_etichette": {
+            "n": 24,
+            "primo_T1": 8,
+            "primo_T1_P1": 4,
+            "primo_T1_doppia_chiave": 0,
+            "primo_T2": 4,
+            "primo_T3": 5,
+            "secondo_T2": 6,
+            "secondo_nuovo_T2": 6,
+            "secondo_T2_T3": 3,
+            "primo_T1_T3": 2,
+            "primo_T1_T2_T3": 2,
+            "almeno_uno_T3": 8,
+            "qualunque_T1": 9,
+            "primo_T1_D2": 3,
+            "primo_T1_I1": 1,
+            "primo_T1_contrappunto": 0,
+            "primo_T1_isteresi": 5,
+            "primo_T1_somma_controllo": 3,
+            "token_input_medi": 7072.8,
+            "token_output_medi": 2886.8,
+            "mediana_ms_turno": 5982
+          }
+        },
+        "appaiato": {
+          "secondo_nuovo_T2": {
+            "nessuno": 18,
+            "solo_due": 6
+          },
+          "secondo_T3": {
+            "nessuno": 20,
+            "solo_due": 2,
+            "entrambi": 2
+          },
+          "almeno_uno_T3": {
+            "nessuno": 14,
+            "solo_una": 2,
+            "solo_due": 2,
+            "entrambi": 6
+          },
+          "primo_T1_T3": {
+            "nessuno": 20,
+            "solo_una": 2,
+            "entrambi": 2
+          }
+        }
+      }
+    }
+  },
+  "raccomandazione": {
+    "formato": "etichetta",
+    "direttiva": "cerca un collegamento concreto, con uso facoltativo",
+    "seguiti_senza_nuova_esposizione": 2
+  }
+}

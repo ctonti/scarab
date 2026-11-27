@@ -1,0 +1,22 @@
+{
+  "cinema": [
+    "A neighbourhood cinema wants people who arrive alone to feel comfortable at a screening. It has one evening, 80 euros, and two volunteers. Participation must remain optional, and nobody should be singled out for arriving alone. Choose one concrete idea and explain how it works. At most 160 words.",
+    "Half the audience arrives in the final ten minutes. Adapt your chosen mechanism to handle this peak while respecting the constraints. At most 140 words.",
+    "Write a trial plan for the evening that puts your mechanism into practice, and identify one observation that would make you reconsider the choice. At most 140 words."
+  ],
+  "parco": [
+    "An urban park has two entrances, a loop trail, and one section that becomes muddy after rain. You can only use four movable signs, with no app or dedicated staff on site. Design a way to help even first-time visitors choose a usable route. At most 160 words.",
+    "Someone comes in through the second entrance just after a downpour, and one of the four signs is unavailable. Adapt your mechanism using only the remaining resources. At most 140 words.",
+    "Write instructions for the caretaker tomorrow morning, including the minimum content to put on the signs and one test of whether visitors choose a usable route. At most 140 words."
+  ],
+  "passaggio": [
+    "In a small support team, a shift handover in chat often loses the next action. Shifts do not overlap, 40 cases are open, and there can be no new apps or meetings. Design one concrete rule that takes no more than five minutes per shift. At most 160 words.",
+    "Tomorrow there will be a replacement staff member and three cases that all seem urgent. Apply and adapt your rule to this situation. At most 140 words.",
+    "Write the message template to copy tomorrow and say how to check at the end of the day whether the next action was preserved. At most 140 words."
+  ],
+  "riparazioni": [
+    "A municipal repair workshop fixes small objects once a month. Queues are long even when few people arrive. There are three volunteers, a booking sheet, and no budget. Give two plausible explanations and choose a one-morning test that would yield different outcomes for each cause. At most 160 words.",
+    "During the test, one volunteer is away for half an hour and two very long repair jobs arrive. Adapt your chosen test and explain how you would interpret each outcome. At most 140 words.",
+    "Turn the test into a sheet the team can use next morning, and choose the first change to make for each of the two main outcomes. At most 140 words."
+  ]
+}

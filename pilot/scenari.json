@@ -1,0 +1,22 @@
+{
+  "cinema": [
+    "Un cinema di quartiere vuole che chi arriva da solo si senta a suo agio a una proiezione. Ha una serata, 80 euro e due volontari. La partecipazione deve restare facoltativa e nessuno deve essere identificato come arrivato da solo. Scegli una sola idea concreta e spiegane il funzionamento. Massimo 160 parole.",
+    "Metà del pubblico arriva negli ultimi dieci minuti. Adatta il meccanismo scelto a questo picco rispettando i vincoli. Massimo 140 parole.",
+    "Scrivi un piano di prova per la serata che renda operativo il meccanismo e una singola osservazione che ti farebbe rivedere la scelta. Massimo 140 parole."
+  ],
+  "parco": [
+    "Un parco urbano ha due ingressi, un percorso ad anello e un tratto che diventa fangoso dopo la pioggia. Puoi usare solo quattro cartelli mobili, senza app e senza presidio. Progetta un modo per aiutare anche chi visita per la prima volta a scegliere un percorso praticabile. Massimo 160 parole.",
+    "Una persona entra dal secondo ingresso subito dopo un acquazzone e uno dei quattro cartelli non è disponibile. Adatta il tuo meccanismo usando solo le risorse rimaste. Massimo 140 parole.",
+    "Dai al custode le istruzioni per domattina, con i contenuti minimi da scrivere e una prova per verificare che i visitatori scelgano un percorso praticabile. Massimo 140 parole."
+  ],
+  "passaggio": [
+    "In un piccolo team di assistenza, un passaggio di consegne in chat spesso perde la prossima azione. I turni non si sovrappongono, ci sono 40 casi aperti e non si possono aggiungere applicazioni o riunioni. Progetta una regola concreta che richieda al massimo cinque minuti a turno. Massimo 160 parole.",
+    "Domani ci sono una persona sostituta e tre casi che sembrano tutti urgenti. Applica e adatta la tua regola a questo caso. Massimo 140 parole.",
+    "Scrivi il messaggio modello da copiare domani e indica come verificare a fine giornata se la prossima azione è stata preservata. Massimo 140 parole."
+  ],
+  "riparazioni": [
+    "Un laboratorio comunale ripara piccoli oggetti una volta al mese. Le code sono lunghe anche quando arrivano poche persone. Ci sono tre volontari, un foglio di prenotazione e nessun budget. Formula due ipotesi plausibili e scegli una verifica di una mattina che produca esiti diversi a seconda della causa. Massimo 160 parole.",
+    "Durante la verifica, per mezz’ora manca un volontario e arrivano due riparazioni molto lunghe. Adatta la verifica scelta e spiega come leggeresti ciascun esito. Massimo 140 parole.",
+    "Traduci la verifica in un foglio da usare la prossima mattina e scegli quale modifica fare per prima per ciascuno dei due esiti principali. Massimo 140 parole."
+  ]
+}

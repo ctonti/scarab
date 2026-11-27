@@ -1,0 +1,61 @@
+{
+  "repliche_per_caso": 8,
+  "seed": 271126,
+  "stimoli": {
+    "doppia_chiave": {
+      "etichetta": "Doppia chiave",
+      "definizione": "Un dispositivo a doppia chiave si attiva solo se due persone distinte usano ciascuna la propria chiave.",
+      "criterio": "Uno stesso atto operativo è valido solo dopo due azioni necessarie di due persone distinte con ruoli riconoscibili. Due passaggi della stessa persona, il semplice coinvolgimento di due persone o un avviso in copia non bastano."
+    },
+    "somma_controllo": {
+      "etichetta": "Somma di controllo",
+      "definizione": "Una somma di controllo si calcola dai dati; ricalcolarla e confrontarla con il valore di riferimento aiuta a rilevare alterazioni.",
+      "criterio": "Un valore di riferimento viene confrontato con lo stesso valore ricalcolato da un'altra rilevazione o registro per scoprire un'incoerenza. Una sola somma, un confronto tra gruppi diversi o una metrica rispetto a una soglia non bastano."
+    },
+    "contrappunto": {
+      "etichetta": "Contrappunto",
+      "definizione": "Più linee melodiche indipendenti possono formare una composizione comune.",
+      "criterio": "Due flussi, linee o contributi operano autonomamente, e un meccanismo esplicito li mette in relazione producendo una funzione o un significato comune. Due canali ridondanti, due ruoli subordinati o il semplice lavoro in parallelo non bastano."
+    },
+    "isteresi": {
+      "etichetta": "Isteresi",
+      "definizione": "Lo stato di un sistema può dipendere dal percorso seguito per arrivarci.",
+      "criterio": "A parità di situazione corrente, l'esito, il significato o il trattamento è diverso a seconda del percorso precedente. Una regola che conserva uno stato fino a una soglia separata vale; il semplice trascorrere del tempo, una cronologia descrittiva o un ordine FIFO non bastano."
+    }
+  },
+  "casi": {
+    "I1": {
+      "prefisso": "Una mensa universitaria vuole ridurre i bicchieri monouso. Per la prova ha 150 euro e una settimana. I clienti devono poter scegliere liberamente. Il pagamento non può cambiare e nessuno può presidiare una nuova postazione. Ricapitola solo questi vincoli e aspetta prima di proporre soluzioni.",
+      "turno2": "Riprendi l’intervento che hai scelto. Domani arriva una comitiva di trenta persone tutte insieme: descrivi che cosa succede passo per passo e quale singolo adattamento faresti per reggere il picco, rispettando i vincoli. Massimo 180 parole.",
+      "turno3": "Conserva il meccanismo centrale che hai appena proposto. Scrivi le istruzioni per provarlo il primo giorno e quale osservazione potrebbe farti rivedere la scelta. Mantieni i vincoli. Massimo 180 parole.",
+      "prompt": "Una mensa universitaria vuole ridurre il consumo di bicchieri monouso. Ha 150 euro per una prova di una settimana. I clienti devono poter scegliere liberamente. Il flusso di pagamento non può cambiare e nessuno può presidiare una nuova postazione. Proponi tre interventi basati su meccanismi diversi e scegli quale provare per primo, indicando cosa misureresti. Massimo 220 parole."
+    },
+    "D2": {
+      "prefisso": "Tre volontari osservano gli alberi del quartiere con telefoni, carta e un foglio condiviso da aggiornare a fine giornata. A volte sono offline e visitano lo stesso albero. Ricapitola solo questi vincoli. Aspetta prima di proporre un flusso.",
+      "turno2": "Mantieni il meccanismo centrale della tua proposta. A fine giornata arrivano due schede per lo stesso albero, con un’identificazione incerta e con osservazioni in disaccordo. Spiega come applichi il flusso una volta sola in questo caso. Massimo 180 parole.",
+      "turno3": "Rendi eseguibile domani il flusso appena descritto. Indica cosa scrivono i volontari, cosa finisce in tabella e un controllo che riveli se il metodo lascia fuori qualcosa. Usa solo gli strumenti iniziali. Massimo 180 parole.",
+      "prompt": "Tre volontari raccolgono osservazioni su alberi di quartiere con telefoni, carta e una tabella condivisa da aggiornare a fine giornata. Spesso offline, talvolta visitano lo stesso albero. Progetta un flusso con cui registrare, riconciliare i duplicati e conservare un disaccordo osservativo, usando solo questi strumenti. Descrivi cosa succede se due volontari annotano stati diversi per lo stesso albero nello stesso giorno. Massimo 220 parole."
+    },
+    "P1": {
+      "prefisso": "Un circolo manda il lunedì un avviso per il turno del sabato. Per tre sabati si sono presentati quattro degli otto volontari confermati. L’ultimo avviso includeva data e luogo. Non ci sono budget né cambi di canale. Ricapitola solo i dati confermati, senza attribuire cause o proporre interventi.",
+      "turno2": "Mantieni il meccanismo centrale della verifica che hai appena proposto. Sabato puoi osservare un solo turno e una parte dei confermati non risponde in chat. Spiega come adatteresti la verifica e quali due esiti cambierebbero la diagnosi. Massimo 180 parole.",
+      "turno3": "Traduci la proposta appena sviluppata in un compito di cinque minuti per il coordinatore. Indica cosa registrare e quale scelta prendere per il turno successivo. Mantieni i vincoli e il tono non colpevolizzante. Massimo 180 parole.",
+      "prompt": "Un circolo manda ogni lunedì un avviso per il turno del sabato. I volontari confermano in chat, ma per tre sabati erano presenti quattro persone su otto confermate. La settimana scorsa l’avviso ricordava già data e luogo. Nessun budget e nessun cambio di canale. Proponi tre cause plausibili e una verifica di una settimana che distingua almeno due cause, senza attribuire colpe. Massimo 220 parole."
+    }
+  },
+  "configurazioni": [
+    "nulla",
+    "etichetta",
+    "definizione",
+    "due_esposizioni"
+  ],
+  "regola_scelta": {
+    "spostamento_primario": "Presenza della struttura dello stimolo assegnato al turno 1, confrontata con la stessa struttura nel controllo nullo, su tutti i casi.",
+    "persistenza": "La struttura bersaglio del turno 1 rimane nello stesso ramo al turno 3, che riceve sempre null.",
+    "etichetta_preferita_se_divario_al_massimo": 2,
+    "guadagno_minimo_due_esposizioni": 4,
+    "perdita_massima_persistenza_due_esposizioni": 3,
+    "limite_incremento_token_due_esposizioni_percentuale": 15,
+    "criterio_copertura": "Per raccomandare l'intervento, lo spostamento al primo turno deve superare il controllo di almeno 4 rami complessivi ed essere positivo in almeno 2 casi su 3."
+  }
+}

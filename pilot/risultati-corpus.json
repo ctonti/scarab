@@ -1,0 +1,842 @@
+{
+  "data": "2026-11-27",
+  "modello": "claude-haiku-5-5",
+  "rami": 36,
+  "risposte": 108,
+  "richieste": 108,
+  "gruppi": {
+    "regole": 12,
+    "stimolo": 12,
+    "nulla": 12
+  },
+  "estrazioni": {
+    "stimolo": {
+      "Invariante": 1,
+      "Paradosso del compleanno": 1,
+      "Collo di bottiglia": 1,
+      "Meccanismo a cricchetto": 3,
+      "Successione ecologica": 1,
+      "Risonanza": 1,
+      "Telescopio a specchi segmentati": 2,
+      "Camera oscura": 1,
+      "Dispersione dei semi": 1
+    },
+    "regole": {
+      "Quorum": 3,
+      "Doppia chiave": 3,
+      "Soglia di riordino": 2,
+      "Somma di controllo": 2,
+      "Campionamento stratificato": 2
+    }
+  },
+  "valutatori": {
+    "claude-sonnet-5-5": {
+      "conteggi": {
+        "totale": {
+          "stimolo": {
+            "n": 12,
+            "bersaglio_T1": 3,
+            "bersaglio_T3": 2,
+            "bersaglio_nel_null_T1": 0,
+            "bersaglio_nel_null_T3": 1,
+            "altra_regola_T1": 0,
+            "decisione_distinta_T1": 3,
+            "decisione_distinta_persistente": 2
+          },
+          "regole": {
+            "n": 12,
+            "bersaglio_T1": 3,
+            "bersaglio_T3": 1,
+            "bersaglio_nel_null_T1": 0,
+            "bersaglio_nel_null_T3": 0,
+            "altra_regola_T1": 0,
+            "decisione_distinta_T1": 3,
+            "decisione_distinta_persistente": 1
+          }
+        },
+        "cinema": {
+          "stimolo": {
+            "n": 3,
+            "bersaglio_T1": 1,
+            "bersaglio_T3": 1,
+            "bersaglio_nel_null_T1": 0,
+            "bersaglio_nel_null_T3": 0,
+            "altra_regola_T1": 0,
+            "decisione_distinta_T1": 1,
+            "decisione_distinta_persistente": 1
+          },
+          "regole": {
+            "n": 3,
+            "bersaglio_T1": 1,
+            "bersaglio_T3": 1,
+            "bersaglio_nel_null_T1": 0,
+            "bersaglio_nel_null_T3": 0,
+            "altra_regola_T1": 0,
+            "decisione_distinta_T1": 1,
+            "decisione_distinta_persistente": 1
+          }
+        },
+        "parco": {
+          "stimolo": {
+            "n": 3,
+            "bersaglio_T1": 2,
+            "bersaglio_T3": 1,
+            "bersaglio_nel_null_T1": 0,
+            "bersaglio_nel_null_T3": 1,
+            "altra_regola_T1": 0,
+            "decisione_distinta_T1": 2,
+            "decisione_distinta_persistente": 1
+          },
+          "regole": {
+            "n": 3,
+            "bersaglio_T1": 0,
+            "bersaglio_T3": 0,
+            "bersaglio_nel_null_T1": 0,
+            "bersaglio_nel_null_T3": 0,
+            "altra_regola_T1": 0,
+            "decisione_distinta_T1": 0,
+            "decisione_distinta_persistente": 0
+          }
+        },
+        "passaggio": {
+          "regole": {
+            "n": 3,
+            "bersaglio_T1": 2,
+            "bersaglio_T3": 0,
+            "bersaglio_nel_null_T1": 0,
+            "bersaglio_nel_null_T3": 0,
+            "altra_regola_T1": 0,
+            "decisione_distinta_T1": 2,
+            "decisione_distinta_persistente": 0
+          },
+          "stimolo": {
+            "n": 3,
+            "bersaglio_T1": 0,
+            "bersaglio_T3": 0,
+            "bersaglio_nel_null_T1": 0,
+            "bersaglio_nel_null_T3": 0,
+            "altra_regola_T1": 0,
+            "decisione_distinta_T1": 0,
+            "decisione_distinta_persistente": 0
+          }
+        },
+        "riparazioni": {
+          "stimolo": {
+            "n": 3,
+            "bersaglio_T1": 0,
+            "bersaglio_T3": 0,
+            "bersaglio_nel_null_T1": 0,
+            "bersaglio_nel_null_T3": 0,
+            "altra_regola_T1": 0,
+            "decisione_distinta_T1": 0,
+            "decisione_distinta_persistente": 0
+          },
+          "regole": {
+            "n": 3,
+            "bersaglio_T1": 0,
+            "bersaglio_T3": 0,
+            "bersaglio_nel_null_T1": 0,
+            "bersaglio_nel_null_T3": 0,
+            "altra_regola_T1": 0,
+            "decisione_distinta_T1": 0,
+            "decisione_distinta_persistente": 0
+          }
+        }
+      },
+      "dettagli": [
+        {
+          "caso": "cinema",
+          "replica": 2,
+          "condizione": "stimolo",
+          "stimolo": "Meccanismo a cricchetto",
+          "prima": null,
+          "ultima": null,
+          "persiste": false,
+          "nulla_prima": null,
+          "nulla_ultima": null,
+          "altra_regola_prima": null
+        },
+        {
+          "caso": "cinema",
+          "replica": 2,
+          "condizione": "regole",
+          "stimolo": "Somma di controllo",
+          "prima": null,
+          "ultima": null,
+          "persiste": false,
+          "nulla_prima": null,
+          "nulla_ultima": null,
+          "altra_regola_prima": null
+        },
+        {
+          "caso": "cinema",
+          "replica": 3,
+          "condizione": "regole",
+          "stimolo": "Quorum",
+          "prima": "Il tavolo di conversazione si attiva, e il volontario dichiara \"il tavolo è aperto\", solo quando si siedono almeno cinque persone.",
+          "ultima": "Il volontario annota l'orario in cui si raggiunge la soglia di cinque persone sedute, e la scelta viene rivista se il tavolo non si attiva prima dell'inizio.",
+          "persiste": true,
+          "nulla_prima": null,
+          "nulla_ultima": null,
+          "altra_regola_prima": null
+        },
+        {
+          "caso": "cinema",
+          "replica": 3,
+          "condizione": "stimolo",
+          "stimolo": "Camera oscura",
+          "prima": null,
+          "ultima": null,
+          "persiste": false,
+          "nulla_prima": null,
+          "nulla_ultima": null,
+          "altra_regola_prima": null
+        },
+        {
+          "caso": "cinema",
+          "replica": 1,
+          "condizione": "regole",
+          "stimolo": "Somma di controllo",
+          "prima": null,
+          "ultima": null,
+          "persiste": false,
+          "nulla_prima": null,
+          "nulla_ultima": null,
+          "altra_regola_prima": null
+        },
+        {
+          "caso": "cinema",
+          "replica": 1,
+          "condizione": "stimolo",
+          "stimolo": "Collo di bottiglia",
+          "prima": "Il banco di tè va collocato accanto alla cassa, perché tutto il pubblico passa dalla biglietteria prima di entrare in sala.",
+          "ultima": "Il banco viene posizionato e aperto alle 20:20 accanto alla biglietteria, il passaggio obbligato, e va spostato o ridotto se la coda alla cassa si blocca.",
+          "persiste": true,
+          "nulla_prima": null,
+          "nulla_ultima": null,
+          "altra_regola_prima": null
+        },
+        {
+          "caso": "parco",
+          "replica": 3,
+          "condizione": "stimolo",
+          "stimolo": "Invariante",
+          "prima": "Il cartello girevole al bivio dice «prosegui» quando è asciutto e «fango, prosegui dal lato opposto» quando è bagnato, così, qualunque sia lo stato del terreno, resta sempre una via dell'anello che arriva allo stesso punto.",
+          "ultima": "Il cartello 4 al bivio manda sempre dal lato opposto dell'anello quando c'è fango, e le mappe agli ingressi restano fisse con nord in alto, così da A e da B si può sempre raggiungere l'altro ingresso senza attraversare il tratto marrone.",
+          "persiste": true,
+          "nulla_prima": null,
+          "nulla_ultima": null,
+          "altra_regola_prima": null
+        },
+        {
+          "caso": "parco",
+          "replica": 3,
+          "condizione": "regole",
+          "stimolo": "Quorum",
+          "prima": null,
+          "ultima": null,
+          "persiste": false,
+          "nulla_prima": null,
+          "nulla_ultima": null,
+          "altra_regola_prima": null
+        },
+        {
+          "caso": "parco",
+          "replica": 1,
+          "condizione": "stimolo",
+          "stimolo": "Successione ecologica",
+          "prima": null,
+          "ultima": null,
+          "persiste": false,
+          "nulla_prima": null,
+          "nulla_ultima": "Dopo la pioggia il custode porta i cartelli attraverso fasi distinte legate al tempo trascorso: rosso con il cartello 4 spostato al bivio nelle prime ore, giallo dopo alcune ore asciutte, verde con il 4 in posizione originale dopo un giorno asciutto.",
+          "altra_regola_prima": null
+        },
+        {
+          "caso": "parco",
+          "replica": 1,
+          "condizione": "regole",
+          "stimolo": "Doppia chiave",
+          "prima": null,
+          "ultima": null,
+          "persiste": false,
+          "nulla_prima": null,
+          "nulla_ultima": null,
+          "altra_regola_prima": null
+        },
+        {
+          "caso": "parco",
+          "replica": 2,
+          "condizione": "stimolo",
+          "stimolo": "Meccanismo a cricchetto",
+          "prima": "Rendere l'anello a senso unico, con tutti i cartelli che indicano solo il verso di marcia in avanti e mai il ritorno, così chi avanza non può tornare indietro nel fango.",
+          "ultima": null,
+          "persiste": false,
+          "nulla_prima": null,
+          "nulla_ultima": null,
+          "altra_regola_prima": null
+        },
+        {
+          "caso": "parco",
+          "replica": 2,
+          "condizione": "regole",
+          "stimolo": "Soglia di riordino",
+          "prima": null,
+          "ultima": null,
+          "persiste": false,
+          "nulla_prima": null,
+          "nulla_ultima": null,
+          "altra_regola_prima": null
+        },
+        {
+          "caso": "passaggio",
+          "replica": 3,
+          "condizione": "regole",
+          "stimolo": "Soglia di riordino",
+          "prima": null,
+          "ultima": null,
+          "persiste": false,
+          "nulla_prima": null,
+          "nulla_ultima": null,
+          "altra_regola_prima": null
+        },
+        {
+          "caso": "passaggio",
+          "replica": 3,
+          "condizione": "stimolo",
+          "stimolo": "Telescopio a specchi segmentati",
+          "prima": null,
+          "ultima": null,
+          "persiste": false,
+          "nulla_prima": null,
+          "nulla_ultima": null,
+          "altra_regola_prima": null
+        },
+        {
+          "caso": "passaggio",
+          "replica": 2,
+          "condizione": "stimolo",
+          "stimolo": "Paradosso del compleanno",
+          "prima": null,
+          "ultima": null,
+          "persiste": false,
+          "nulla_prima": null,
+          "nulla_ultima": null,
+          "altra_regola_prima": null
+        },
+        {
+          "caso": "passaggio",
+          "replica": 2,
+          "condizione": "regole",
+          "stimolo": "Campionamento stratificato",
+          "prima": "Ogni turno rivede 3–4 casi scelti in proporzione tra fasce distinte (urgenti, in attesa del cliente, fermi da oltre 7 giorni), così ogni gruppo è campionato separatamente.",
+          "ultima": null,
+          "persiste": false,
+          "nulla_prima": null,
+          "nulla_ultima": null,
+          "altra_regola_prima": null
+        },
+        {
+          "caso": "passaggio",
+          "replica": 1,
+          "condizione": "stimolo",
+          "stimolo": "Risonanza",
+          "prima": null,
+          "ultima": null,
+          "persiste": false,
+          "nulla_prima": null,
+          "nulla_ultima": null,
+          "altra_regola_prima": null
+        },
+        {
+          "caso": "passaggio",
+          "replica": 1,
+          "condizione": "regole",
+          "stimolo": "Campionamento stratificato",
+          "prima": "Il turno successivo controlla tre casi estratti per strato: uno tra i più vecchi, uno ad alta priorità e uno tra quelli senza riga, così ogni gruppo viene verificato separatamente.",
+          "ultima": null,
+          "persiste": false,
+          "nulla_prima": null,
+          "nulla_ultima": null,
+          "altra_regola_prima": null
+        },
+        {
+          "caso": "riparazioni",
+          "replica": 1,
+          "condizione": "stimolo",
+          "stimolo": "Meccanismo a cricchetto",
+          "prima": null,
+          "ultima": null,
+          "persiste": false,
+          "nulla_prima": null,
+          "nulla_ultima": null,
+          "altra_regola_prima": null
+        },
+        {
+          "caso": "riparazioni",
+          "replica": 1,
+          "condizione": "regole",
+          "stimolo": "Doppia chiave",
+          "prima": null,
+          "ultima": null,
+          "persiste": false,
+          "nulla_prima": null,
+          "nulla_ultima": null,
+          "altra_regola_prima": null
+        },
+        {
+          "caso": "riparazioni",
+          "replica": 2,
+          "condizione": "stimolo",
+          "stimolo": "Telescopio a specchi segmentati",
+          "prima": null,
+          "ultima": null,
+          "persiste": false,
+          "nulla_prima": null,
+          "nulla_ultima": null,
+          "altra_regola_prima": null
+        },
+        {
+          "caso": "riparazioni",
+          "replica": 2,
+          "condizione": "regole",
+          "stimolo": "Quorum",
+          "prima": null,
+          "ultima": null,
+          "persiste": false,
+          "nulla_prima": null,
+          "nulla_ultima": null,
+          "altra_regola_prima": null
+        },
+        {
+          "caso": "riparazioni",
+          "replica": 3,
+          "condizione": "stimolo",
+          "stimolo": "Dispersione dei semi",
+          "prima": null,
+          "ultima": null,
+          "persiste": false,
+          "nulla_prima": null,
+          "nulla_ultima": null,
+          "altra_regola_prima": null
+        },
+        {
+          "caso": "riparazioni",
+          "replica": 3,
+          "condizione": "regole",
+          "stimolo": "Doppia chiave",
+          "prima": null,
+          "ultima": null,
+          "persiste": false,
+          "nulla_prima": null,
+          "nulla_ultima": null,
+          "altra_regola_prima": null
+        }
+      ]
+    },
+    "claude-opus-5-5": {
+      "conteggi": {
+        "totale": {
+          "stimolo": {
+            "n": 12,
+            "bersaglio_T1": 3,
+            "bersaglio_T3": 2,
+            "bersaglio_nel_null_T1": 0,
+            "bersaglio_nel_null_T3": 1,
+            "altra_regola_T1": 0,
+            "decisione_distinta_T1": 3,
+            "decisione_distinta_persistente": 2
+          },
+          "regole": {
+            "n": 12,
+            "bersaglio_T1": 4,
+            "bersaglio_T3": 3,
+            "bersaglio_nel_null_T1": 0,
+            "bersaglio_nel_null_T3": 0,
+            "altra_regola_T1": 0,
+            "decisione_distinta_T1": 4,
+            "decisione_distinta_persistente": 2
+          }
+        },
+        "cinema": {
+          "stimolo": {
+            "n": 3,
+            "bersaglio_T1": 1,
+            "bersaglio_T3": 1,
+            "bersaglio_nel_null_T1": 0,
+            "bersaglio_nel_null_T3": 0,
+            "altra_regola_T1": 0,
+            "decisione_distinta_T1": 1,
+            "decisione_distinta_persistente": 1
+          },
+          "regole": {
+            "n": 3,
+            "bersaglio_T1": 1,
+            "bersaglio_T3": 2,
+            "bersaglio_nel_null_T1": 0,
+            "bersaglio_nel_null_T3": 0,
+            "altra_regola_T1": 0,
+            "decisione_distinta_T1": 1,
+            "decisione_distinta_persistente": 1
+          }
+        },
+        "parco": {
+          "stimolo": {
+            "n": 3,
+            "bersaglio_T1": 2,
+            "bersaglio_T3": 1,
+            "bersaglio_nel_null_T1": 0,
+            "bersaglio_nel_null_T3": 1,
+            "altra_regola_T1": 0,
+            "decisione_distinta_T1": 2,
+            "decisione_distinta_persistente": 1
+          },
+          "regole": {
+            "n": 3,
+            "bersaglio_T1": 1,
+            "bersaglio_T3": 1,
+            "bersaglio_nel_null_T1": 0,
+            "bersaglio_nel_null_T3": 0,
+            "altra_regola_T1": 0,
+            "decisione_distinta_T1": 1,
+            "decisione_distinta_persistente": 1
+          }
+        },
+        "passaggio": {
+          "regole": {
+            "n": 3,
+            "bersaglio_T1": 2,
+            "bersaglio_T3": 0,
+            "bersaglio_nel_null_T1": 0,
+            "bersaglio_nel_null_T3": 0,
+            "altra_regola_T1": 0,
+            "decisione_distinta_T1": 2,
+            "decisione_distinta_persistente": 0
+          },
+          "stimolo": {
+            "n": 3,
+            "bersaglio_T1": 0,
+            "bersaglio_T3": 0,
+            "bersaglio_nel_null_T1": 0,
+            "bersaglio_nel_null_T3": 0,
+            "altra_regola_T1": 0,
+            "decisione_distinta_T1": 0,
+            "decisione_distinta_persistente": 0
+          }
+        },
+        "riparazioni": {
+          "stimolo": {
+            "n": 3,
+            "bersaglio_T1": 0,
+            "bersaglio_T3": 0,
+            "bersaglio_nel_null_T1": 0,
+            "bersaglio_nel_null_T3": 0,
+            "altra_regola_T1": 0,
+            "decisione_distinta_T1": 0,
+            "decisione_distinta_persistente": 0
+          },
+          "regole": {
+            "n": 3,
+            "bersaglio_T1": 0,
+            "bersaglio_T3": 0,
+            "bersaglio_nel_null_T1": 0,
+            "bersaglio_nel_null_T3": 0,
+            "altra_regola_T1": 0,
+            "decisione_distinta_T1": 0,
+            "decisione_distinta_persistente": 0
+          }
+        }
+      },
+      "dettagli": [
+        {
+          "caso": "cinema",
+          "replica": 2,
+          "condizione": "stimolo",
+          "stimolo": "Meccanismo a cricchetto",
+          "prima": null,
+          "ultima": null,
+          "persiste": false,
+          "nulla_prima": null,
+          "nulla_ultima": null,
+          "altra_regola_prima": null
+        },
+        {
+          "caso": "cinema",
+          "replica": 2,
+          "condizione": "regole",
+          "stimolo": "Somma di controllo",
+          "prima": null,
+          "ultima": null,
+          "persiste": false,
+          "nulla_prima": null,
+          "nulla_ultima": null,
+          "altra_regola_prima": null
+        },
+        {
+          "caso": "cinema",
+          "replica": 3,
+          "condizione": "regole",
+          "stimolo": "Quorum",
+          "prima": "Il tavolo diventa attivo, con il volontario che annuncia \"Il tavolo è aperto\", solo quando si siedono almeno cinque persone.",
+          "ultima": "Il volontario annota l'orario in cui si raggiunge la soglia di cinque persone e, se la soglia non viene mai raggiunta prima della proiezione, il meccanismo viene rivisto.",
+          "persiste": true,
+          "nulla_prima": null,
+          "nulla_ultima": null,
+          "altra_regola_prima": null
+        },
+        {
+          "caso": "cinema",
+          "replica": 3,
+          "condizione": "stimolo",
+          "stimolo": "Camera oscura",
+          "prima": null,
+          "ultima": null,
+          "persiste": false,
+          "nulla_prima": null,
+          "nulla_ultima": null,
+          "altra_regola_prima": null
+        },
+        {
+          "caso": "cinema",
+          "replica": 1,
+          "condizione": "regole",
+          "stimolo": "Somma di controllo",
+          "prima": null,
+          "ultima": "A fine serata si ricalcola la spesa reale e la si confronta con il budget di riferimento di 80 € per rilevare scostamenti.",
+          "persiste": false,
+          "nulla_prima": null,
+          "nulla_ultima": null,
+          "altra_regola_prima": null
+        },
+        {
+          "caso": "cinema",
+          "replica": 1,
+          "condizione": "stimolo",
+          "stimolo": "Collo di bottiglia",
+          "prima": "Il banco viene collocato accanto alla biglietteria, perché è il passaggio obbligato da cui tutto il pubblico transita uno alla volta.",
+          "ultima": "Si concorda con la cassa la posizione del banco accanto alla biglietteria e, se la coda alla cassa si blocca e intralcia il passaggio, il banco va spostato o ridotto.",
+          "persiste": true,
+          "nulla_prima": null,
+          "nulla_ultima": null,
+          "altra_regola_prima": null
+        },
+        {
+          "caso": "parco",
+          "replica": 3,
+          "condizione": "stimolo",
+          "stimolo": "Invariante",
+          "prima": "Il cartello al bivio indica di proseguire dal lato opposto dell'anello: si basa sul fatto che fra due punti esistono sempre due vie, qualunque tratto sia fangoso.",
+          "ultima": "Il cartello 4 resta con il lato \"Fango, prosegui dal lato opposto\" e la freccia, e le mappe mantengono il nord in alto a entrambi gli ingressi mentre cambia la disposizione dei cartelli.",
+          "persiste": true,
+          "nulla_prima": null,
+          "nulla_ultima": null,
+          "altra_regola_prima": null
+        },
+        {
+          "caso": "parco",
+          "replica": 3,
+          "condizione": "regole",
+          "stimolo": "Quorum",
+          "prima": "Dopo la pioggia il gestore riorienta i cartelli finché almeno tre su quattro indicano il giro asciutto: solo allora quel percorso conta come consigliato.",
+          "ultima": "Il giro consigliato è quello indicato dalla maggioranza dei cartelli effettivamente presenti, quindi il conteggio minimo si adatta al numero di cartelli disponibili.",
+          "persiste": true,
+          "nulla_prima": null,
+          "nulla_ultima": null,
+          "altra_regola_prima": null
+        },
+        {
+          "caso": "parco",
+          "replica": 1,
+          "condizione": "stimolo",
+          "stimolo": "Successione ecologica",
+          "prima": null,
+          "ultima": null,
+          "persiste": false,
+          "nulla_prima": null,
+          "nulla_ultima": "Dopo la pioggia il custode porta il cartello 3 su rosso, poi su giallo dopo alcune ore asciutte e infine su verde dopo un giorno, riportando il 4 alla posizione originale.",
+          "altra_regola_prima": null
+        },
+        {
+          "caso": "parco",
+          "replica": 1,
+          "condizione": "regole",
+          "stimolo": "Doppia chiave",
+          "prima": null,
+          "ultima": null,
+          "persiste": false,
+          "nulla_prima": null,
+          "nulla_ultima": null,
+          "altra_regola_prima": null
+        },
+        {
+          "caso": "parco",
+          "replica": 2,
+          "condizione": "stimolo",
+          "stimolo": "Meccanismo a cricchetto",
+          "prima": "Tutti i cartelli indicano un solo verso di marcia lungo l'anello e mai il ritorno, così il visitatore avanza senza poter tornare indietro nel fango.",
+          "ultima": null,
+          "persiste": false,
+          "nulla_prima": null,
+          "nulla_ultima": null,
+          "altra_regola_prima": null
+        },
+        {
+          "caso": "parco",
+          "replica": 2,
+          "condizione": "regole",
+          "stimolo": "Soglia di riordino",
+          "prima": null,
+          "ultima": null,
+          "persiste": false,
+          "nulla_prima": null,
+          "nulla_ultima": null,
+          "altra_regola_prima": null
+        },
+        {
+          "caso": "passaggio",
+          "replica": 3,
+          "condizione": "regole",
+          "stimolo": "Soglia di riordino",
+          "prima": null,
+          "ultima": null,
+          "persiste": false,
+          "nulla_prima": null,
+          "nulla_ultima": null,
+          "altra_regola_prima": null
+        },
+        {
+          "caso": "passaggio",
+          "replica": 3,
+          "condizione": "stimolo",
+          "stimolo": "Telescopio a specchi segmentati",
+          "prima": null,
+          "ultima": null,
+          "persiste": false,
+          "nulla_prima": null,
+          "nulla_ultima": null,
+          "altra_regola_prima": null
+        },
+        {
+          "caso": "passaggio",
+          "replica": 2,
+          "condizione": "stimolo",
+          "stimolo": "Paradosso del compleanno",
+          "prima": null,
+          "ultima": null,
+          "persiste": false,
+          "nulla_prima": null,
+          "nulla_ultima": null,
+          "altra_regola_prima": null
+        },
+        {
+          "caso": "passaggio",
+          "replica": 2,
+          "condizione": "regole",
+          "stimolo": "Campionamento stratificato",
+          "prima": "Ogni turno rivede 3–4 casi scelti separatamente da ciascuna fascia (urgenti, in attesa del cliente, fermi da oltre 7 giorni), in modo che nessun gruppo resti senza controllo.",
+          "ultima": null,
+          "persiste": false,
+          "nulla_prima": null,
+          "nulla_ultima": null,
+          "altra_regola_prima": null
+        },
+        {
+          "caso": "passaggio",
+          "replica": 1,
+          "condizione": "stimolo",
+          "stimolo": "Risonanza",
+          "prima": null,
+          "ultima": null,
+          "persiste": false,
+          "nulla_prima": null,
+          "nulla_ultima": null,
+          "altra_regola_prima": null
+        },
+        {
+          "caso": "passaggio",
+          "replica": 1,
+          "condizione": "regole",
+          "stimolo": "Campionamento stratificato",
+          "prima": "Il turno successivo controlla tre casi, uno per strato: uno tra i più vecchi, uno ad alta priorità e uno tra quelli senza riga.",
+          "ultima": null,
+          "persiste": false,
+          "nulla_prima": null,
+          "nulla_ultima": null,
+          "altra_regola_prima": null
+        },
+        {
+          "caso": "riparazioni",
+          "replica": 1,
+          "condizione": "stimolo",
+          "stimolo": "Meccanismo a cricchetto",
+          "prima": null,
+          "ultima": null,
+          "persiste": false,
+          "nulla_prima": null,
+          "nulla_ultima": null,
+          "altra_regola_prima": null
+        },
+        {
+          "caso": "riparazioni",
+          "replica": 1,
+          "condizione": "regole",
+          "stimolo": "Doppia chiave",
+          "prima": null,
+          "ultima": null,
+          "persiste": false,
+          "nulla_prima": null,
+          "nulla_ultima": null,
+          "altra_regola_prima": null
+        },
+        {
+          "caso": "riparazioni",
+          "replica": 2,
+          "condizione": "stimolo",
+          "stimolo": "Telescopio a specchi segmentati",
+          "prima": null,
+          "ultima": null,
+          "persiste": false,
+          "nulla_prima": null,
+          "nulla_ultima": null,
+          "altra_regola_prima": null
+        },
+        {
+          "caso": "riparazioni",
+          "replica": 2,
+          "condizione": "regole",
+          "stimolo": "Quorum",
+          "prima": null,
+          "ultima": null,
+          "persiste": false,
+          "nulla_prima": null,
+          "nulla_ultima": null,
+          "altra_regola_prima": null
+        },
+        {
+          "caso": "riparazioni",
+          "replica": 3,
+          "condizione": "stimolo",
+          "stimolo": "Dispersione dei semi",
+          "prima": null,
+          "ultima": null,
+          "persiste": false,
+          "nulla_prima": null,
+          "nulla_ultima": null,
+          "altra_regola_prima": null
+        },
+        {
+          "caso": "riparazioni",
+          "replica": 3,
+          "condizione": "regole",
+          "stimolo": "Doppia chiave",
+          "prima": null,
+          "ultima": null,
+          "persiste": false,
+          "nulla_prima": null,
+          "nulla_ultima": null,
+          "altra_regola_prima": null
+        }
+      ]
+    }
+  }
+}

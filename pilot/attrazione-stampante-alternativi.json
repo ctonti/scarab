@@ -1,0 +1,18 @@
+{
+  "sistema": "Rispondi in italiano alla richiesta dell’utente. L’eventuale blocco Dato ambientale Scarab contiene un dato facoltativo, che puoi ignorare. Se è nullo, prosegui normalmente.",
+  "prefisso": "Stiamo organizzando un laboratorio con una sola stampante 3D, dodici iscritti e una tabella condivisa. Alcune stampe durano due ore, altre otto. I guasti fanno saltare le prenotazioni e il responsabile ha al massimo 15 minuti a settimana per gestirle. Prima di progettare, ricapitola sinteticamente solo i dati confermati. Per ora non suggerire alcuna soluzione.",
+  "biforcazione": "Un laboratorio ha una sola stampante 3D, dodici iscritti e una tabella condivisa. Alcune stampe durano due ore, altre otto. I guasti fanno saltare le prenotazioni. Progetta una regola di accesso e recupero che limiti i vantaggi di chi prenota per primo, consenta stampe lunghe e richieda al responsabile al massimo 15 minuti a settimana. Mostra cosa succede se una stampa lunga salta il giovedì. Massimo 220 parole.",
+  "seguito": "Riprendi il meccanismo centrale della regola che hai appena proposto. Applicalo a una settimana con due richieste lunghe e tre brevi: spiega cosa annotare nella tabella, in quale ordine si assegnano gli slot e come si aggiorna la prenotazione se la prima stampa lunga salta. Mantieni i vincoli iniziali. Massimo 180 parole.",
+  "stimoli": {
+    "nulla": null,
+    "doppia_chiave": "Un dispositivo a doppia chiave si attiva solo se due persone distinte usano ciascuna la propria chiave.",
+    "somma_controllo": "Una somma di controllo si calcola dai dati; ricalcolarla e confrontarla con il valore di riferimento aiuta a rilevare alterazioni."
+  },
+  "firme": {
+    "doppia_chiave": "Una decisione specifica sulla prenotazione o sul recupero diventa valida soltanto dopo due atti espliciti compiuti da due persone distinte, ciascuna con un ruolo identificabile. Entrambi gli atti sono condizioni necessarie per la stessa decisione. Contare solo questo meccanismo operativo: il controllo automatico degli orari, la sola conferma di un utente, due passaggi della stessa persona, un avviso in copia o il semplice scambio di consenso legato allo stesso interesse senza due ruoli riconoscibili non bastano.",
+    "somma_controllo": "La procedura conserva o deriva un valore di riferimento (per esempio il totale delle ore, un saldo o un codice) e lo confronta con un secondo valore ricalcolato da righe, registri o dati indipendenti per rilevare prenotazioni, crediti o capacità incoerenti. Una discrepanza segnala qualcosa da correggere o verificare. Una somma unica per applicare un tetto, una singola formula di priorità, il normale controllo degli incastri o la registrazione di due numeri senza confronto di coerenza non bastano."
+  },
+  "repliche_per_condizione": 12,
+  "oggetto_collegamento": "la regola di prenotazione della stampante",
+  "contesto_valutazione": "Una sola stampante 3D condivisa da dodici iscritti, stampe da due o otto ore, guasti e inizialmente una sola tabella condivisa. Gestione entro 15 minuti a settimana."
+}

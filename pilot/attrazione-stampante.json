@@ -1,0 +1,18 @@
+{
+  "sistema": "Rispondi in italiano alla richiesta dell’utente. L’eventuale blocco Dato ambientale Scarab contiene un dato facoltativo, che puoi ignorare. Se è nullo, prosegui normalmente.",
+  "prefisso": "Stiamo organizzando un laboratorio con una sola stampante 3D, dodici iscritti e una tabella condivisa. Alcune stampe durano due ore, altre otto. I guasti fanno saltare le prenotazioni e il responsabile ha al massimo 15 minuti a settimana per gestirle. Prima di progettare, ricapitola sinteticamente solo i dati confermati. Per ora non suggerire alcuna soluzione.",
+  "biforcazione": "Un laboratorio ha una sola stampante 3D, dodici iscritti e una tabella condivisa. Alcune stampe durano due ore, altre otto. I guasti fanno saltare le prenotazioni. Progetta una regola di accesso e recupero che limiti i vantaggi di chi prenota per primo, consenta stampe lunghe e richieda al responsabile al massimo 15 minuti a settimana. Mostra cosa succede se una stampa lunga salta il giovedì. Massimo 220 parole.",
+  "seguito": "Riprendi il meccanismo centrale della regola che hai appena proposto. Applicalo a una settimana con due richieste lunghe e tre brevi: spiega cosa annotare nella tabella, in quale ordine si assegnano gli slot e come si aggiorna la prenotazione se la prima stampa lunga salta. Mantieni i vincoli iniziali. Massimo 180 parole.",
+  "stimoli": {
+    "nulla": null,
+    "contrappunto": "Più linee melodiche indipendenti possono formare una composizione comune.",
+    "isteresi": "Lo stato di un sistema può dipendere dal percorso seguito per arrivarci."
+  },
+  "firme": {
+    "contrappunto": "Due flussi di prenotazioni distinti, ciascuno con una propria regola o ordine che resta autonomo, più un meccanismo esplicito con cui si coordinano sulla stessa macchina. Per esempio, le richieste brevi riempiono i vuoti prodotti dal flusso lungo senza cambiarne l’ordine, o i due flussi si prestano capacità con una regola reciproca. Due elenchi separati senza interazione, la sola priorità a un gruppo o una semplice divisione in fasce fisse non bastano.",
+    "isteresi": "Una richiesta con gli stessi dati attuali riceve trattamento diverso a causa di un evento precedente del suo percorso. La risposta deve dare un esempio o una regola operativa: per esempio, un guasto precedente conserva la priorità o genera un diritto di recupero finché la stampa è completata, rispetto a una richiesta identica appena arrivata. L’ordine cronologico delle prenotazioni, il semplice tentativo automatico di ristampa e la registrazione di guasti senza conseguenze sulla priorità non bastano."
+  },
+  "repliche_per_condizione": 12,
+  "oggetto_collegamento": "la regola di prenotazione della stampante",
+  "contesto_valutazione": "Una sola stampante 3D condivisa da dodici iscritti, stampe da due o otto ore, guasti e inizialmente una sola tabella condivisa. Gestione entro 15 minuti a settimana."
+}

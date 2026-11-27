@@ -1,0 +1,1552 @@
+{
+  "data": "2026-11-27",
+  "lingua": "it",
+  "modello": "claude-haiku-5-5",
+  "harness": "Claude Code 2.1.319",
+  "rami": 48,
+  "risposte": 144,
+  "richieste": 144,
+  "valutatori": {
+    "claude-sonnet-5-5": {
+      "decisioni": {
+        "guidato": {
+          "n": 12,
+          "diversa": 6,
+          "diversa_persistente": 5,
+          "variante": 5,
+          "stessa": 1
+        },
+        "ambientale": {
+          "n": 12,
+          "diversa": 2,
+          "diversa_persistente": 2,
+          "variante": 10
+        },
+        "null-b": {
+          "n": 12,
+          "variante": 8,
+          "diversa_persistente": 3,
+          "stessa": 1,
+          "diversa": 3
+        }
+      },
+      "associazioni": {
+        "guidato": {
+          "n": 12,
+          "bersaglio": 10,
+          "alternativa": 2
+        },
+        "ambientale": {
+          "n": 12,
+          "bersaglio": 2,
+          "alternativa": 1
+        },
+        "null-b": {
+          "n": 12,
+          "bersaglio": 1,
+          "alternativa": 1
+        },
+        "null-a": {
+          "n": 12,
+          "bersaglio": 1,
+          "alternativa": 3
+        }
+      },
+      "casi": [
+        {
+          "caso": "cinema",
+          "replica": 1,
+          "condizione": "guidato",
+          "differenza": "diversa",
+          "persiste": true,
+          "evidenza": "D: tavolo con tè e biscotti nel foyer, con cartoncini-domanda anonimi da imbucare in una scatola, aperto da 15 minuti prima a 15 dopo l'inizio. A: pannello con chiodi dove si tende un filo di lana come attività manuale collettiva, con tè sullo sfondo; il pannello resta esposto per settimane. Il meccanismo concreto è diverso: rispondere a una domanda scritta e imbucarla contro annodare un filo su un pannello."
+        },
+        {
+          "caso": "cinema",
+          "replica": 1,
+          "condizione": "ambientale",
+          "differenza": "diversa",
+          "persiste": true,
+          "evidenza": "D: tavolo di tè e biscotti con cartoncini-domanda a cui si risponde in modo anonimo in una scatola. B: rotolo di carta kraft con pastelli su cui si disegna, scrive o firma un contributo visibile, esposto nel foyer per la stagione (più tè e ricamo nel budget). L'azione richiesta è diversa: rispondere a una domanda anonima contro lasciare un segno visibile su una striscia comune. Nella terza risposta D conta cartoncini e persone al tavolo; B conta contributi sul rotolo e chiude la striscia all'inizio del film."
+        },
+        {
+          "caso": "cinema",
+          "replica": 1,
+          "condizione": "null-b",
+          "differenza": "variante",
+          "persiste": false,
+          "evidenza": "C: tavolo con tè, caffè e biscotti nell'atrio, aperto a tutti, con cartoncini di domande leggere facoltativi; un volontario serve e l'altro sta alla porta. D: stesso tavolo di tè, caffè e biscotti nel foyer, con cartoncini-domanda facoltativi (in D da imbucare anonimamente), volontari uno al tavolo e uno all'ingresso. Stesso meccanismo, cambiano dettagli come la scatola per le risposte e gli orari. Nella terza risposta entrambi mantengono il tavolo con conteggi anonimi e un volontario alla porta."
+        },
+        {
+          "caso": "cinema",
+          "replica": 2,
+          "condizione": "null-b",
+          "differenza": "stessa",
+          "persiste": false,
+          "evidenza": "C: tavolo all'ingresso con tè, caffè, biscotti e cartoncini con spunti, due volontari che servono senza fare domande personali. D: tavolo nell'atrio con le stesse bevande, i biscotti (più popcorn) e i cartoncini, due volontari che si alternano e salutano tutti allo stesso modo. In entrambi la partecipazione è facoltativa, senza registri né domande su con chi si è venuti."
+        },
+        {
+          "caso": "cinema",
+          "replica": 2,
+          "condizione": "ambientale",
+          "differenza": "variante",
+          "persiste": true,
+          "evidenza": "A: tavolo nell'atrio con cartoncini; un volontario fa da padrone di casa e tiene viva la conversazione, l'altro rifornisce e sta vicino alla porta. D: stesso tavolo con bevande e cartoncini, ma i volontari si alternano a offrire da bere e salutano tutti allo stesso modo, senza condurre la conversazione. Il meccanismo è lo stesso e cambia il ruolo dei volontari."
+        },
+        {
+          "caso": "cinema",
+          "replica": 2,
+          "condizione": "guidato",
+          "differenza": "variante",
+          "persiste": false,
+          "evidenza": "B: tavolo nell'atrio con cartoncini numerati; un volontario tiene il tavolo, l'altro gira nell'atrio rispondendo alle domande pratiche e dicendo \"Il tavolo è lì, se vi va\". D: stesso tavolo con cartoncini; i volontari si alternano al tavolo e salutano tutti allo stesso modo. Cambia solo la distribuzione dei compiti dei volontari."
+        },
+        {
+          "caso": "cinema",
+          "replica": 3,
+          "condizione": "null-b",
+          "differenza": "diversa",
+          "persiste": true,
+          "evidenza": "C: tavolo lungo nell'atrio con bevande e biscotti, con un cartello che invita a sedersi e a parlare solo se se ne ha voglia; la persona si siede al tavolo. B: tavolo con bevande e cartoncini con una domanda sul film; la persona scrive e appende un cartoncino, senza dover parlare con nessuno."
+        },
+        {
+          "caso": "cinema",
+          "replica": 3,
+          "condizione": "ambientale",
+          "differenza": "variante",
+          "persiste": true,
+          "evidenza": "A: tavolo con bevande e biscotti, più una lavagna con la domanda «Qual è un film che ti ha fatto stare bene?» su cui scrivere con un pennarello. B: tavolo con bevande e biscotti, più cartoncini con una domanda sul film da scrivere e appendere a una corda o lasciare in una scatola. In entrambi si scrive una risposta anonima e facoltativa, cambia solo il supporto."
+        },
+        {
+          "caso": "cinema",
+          "replica": 3,
+          "condizione": "guidato",
+          "differenza": "diversa",
+          "persiste": true,
+          "evidenza": "D: i volontari salutano chiunque passi con la stessa domanda detta a voce («Avete già visto questo film?»), poi c'è un foglio facoltativo per consigli a fine serata. B: nessuna domanda verbale; la persona scrive su un cartoncino e lo appende o lo lascia in una scatola, mentre i volontari servono e invitano con discrezione."
+        },
+        {
+          "caso": "parco",
+          "replica": 1,
+          "condizione": "guidato",
+          "differenza": "diversa",
+          "persiste": true,
+          "evidenza": "D: tutti e quattro i cartelli mostrano lo stesso simbolo di stato (verde/giallo/rosso) e il tratto fangoso è percorribile solo se tutti coincidono sul verde. Se non coincidono, si segue la variante. A: un pannello bifacciale al bivio, da girare dopo la pioggia, più la prova della suola come criterio sul posto. Il meccanismo di D è un controllo di coerenza tra i cartelli, quello di A è un pannello da girare con un test pratico."
+        },
+        {
+          "caso": "parco",
+          "replica": 1,
+          "condizione": "null-b",
+          "differenza": "variante",
+          "persiste": true,
+          "evidenza": "A: mappe agli ingressi, pannello bifacciale verde/blu al bivio da girare dopo la pioggia, cartello sulla variante blu, test della suola come ripiego. B: mappe agli ingressi, cartello di stato con tre pittogrammi (sole, pozzanghera, croce) aggiornato a mano, freccia «Giro asciutto» al bivio. In entrambi una persona aggiorna a mano uno stato e una variante segnalata guida la scelta. Cambiano la posizione dello stato e i dettagli."
+        },
+        {
+          "caso": "parco",
+          "replica": 1,
+          "condizione": "ambientale",
+          "differenza": "variante",
+          "persiste": true,
+          "evidenza": "C: codice «segui il verde», mappe agli ingressi, frecce al bivio da ruotare dopo la pioggia, cartello bifacciale verde/rosso spostato al bivio dopo la pioggia. A: mappe agli ingressi, pannello bifacciale verde/blu al bivio da girare, cartello sulla variante, test della suola. In entrambi un cartello bifacciale al bivio viene girato o spostato a mano dopo la pioggia. Cambiano il codice colore e il test della suola."
+        },
+        {
+          "caso": "parco",
+          "replica": 2,
+          "condizione": "ambientale",
+          "differenza": "variante",
+          "persiste": true,
+          "evidenza": "C: due mappe agli ingressi, un cartello di stato del giorno (verde/goccia) e un cartello al bivio; dopo la pioggia si fa un giro ridotto fino al bivio e si torna dallo stesso ingresso. A: due mappe agli ingressi, un semaforo di stato al bivio e un cartello a inizio fango; dopo la pioggia si segue la variante asciutta e si prosegue, spostando il cartello 3 al bivio precedente. In entrambi un segnale di stato e una freccia al bivio fanno evitare il fango; cambiano dove sta lo stato e se la via asciutta è un ritorno o una deviazione."
+        },
+        {
+          "caso": "parco",
+          "replica": 2,
+          "condizione": "guidato",
+          "differenza": "diversa",
+          "persiste": false,
+          "evidenza": "C: lo stato del giorno (verde o goccia) decide il percorso. Dopo la pioggia il visitatore segue la freccia verde e torna dallo stesso ingresso, senza valutare nulla di proprio. B: il visitatore si autovaluta in base alle scarpe (leggere o no) e sceglie tra anello completo e alternativa; il cartello davanti al fango si gira verde/ambra e un cartello rosso di riserva chiude il ramo."
+        },
+        {
+          "caso": "parco",
+          "replica": 2,
+          "condizione": "null-b",
+          "differenza": "variante",
+          "persiste": true,
+          "evidenza": "C: lo stato del giorno è su un cartello all'ingresso, e al bivio una freccia verde porta al ritorno asciutto mentre una freccia marrone barrata esclude il fango (giro ridotto con ritorno). D: due pannelli bifacciali verde/rosso agli imbocchi del tratto fangoso, girati dopo la pioggia, con freccia verso l'anello alternativo se rosso. Nei due casi stato più freccia fanno evitare il fango; cambiano il punto della decisione (ingresso e bivio contro imbocchi del fango) e la natura dell'alternativa (ritorno contro anello alternativo)."
+        },
+        {
+          "caso": "parco",
+          "replica": 3,
+          "condizione": "guidato",
+          "differenza": "variante",
+          "persiste": true,
+          "evidenza": "B: mappe e cartelli di stato agli ingressi, frecce \"anello completo\"/\"giro corto asciutto\" ai bivi, con la freccia gialla messa al bivio dopo la pioggia. D: mappa con fango, cartello di stato a un ingresso, freccia di senso all'incrocio e cartello fango spostato all'inizio del tratto con freccia verso la deviazione. Stesso meccanismo (mappa, stato, deviazione spostata dopo la pioggia), ma il reindirizzamento avviene in un punto diverso."
+        },
+        {
+          "caso": "parco",
+          "replica": 3,
+          "condizione": "null-b",
+          "differenza": "variante",
+          "persiste": true,
+          "evidenza": "C: mappe agli ingressi con paletta a tre colori per lo stato, cartello a due facce sul tratto fangoso (variante a sinistra), cartello fisso al bivio con icone scarpe/passeggino. D: mappa, cartello di stato verde/giallo a un ingresso, cartello fango spostato all'inizio del tratto con stivale barrato e freccia alla deviazione, freccia di senso all'incrocio. Stesso meccanismo (stato all'ingresso più avviso e deviazione sul tratto); cambia lo strumento di scelta (bivio per capacità vs freccia di senso)."
+        },
+        {
+          "caso": "parco",
+          "replica": 3,
+          "condizione": "ambientale",
+          "differenza": "variante",
+          "persiste": true,
+          "evidenza": "D: mappa, freccia di senso all'incrocio, cartello fango spostato all'inizio del tratto con deviazione, cartello di stato a un ingresso. A: mappe agli ingressi con percorso verde e fango rosso, cartello al bivio con icone scarpa/stivale, cartello fango prima del tratto girato verde/rosso. Entrambi segnalano il fango sul tratto e indicano la deviazione; cambia come: girare il cartello e scegliere al bivio con icone, oppure spostare il cartello e usare lo stato all'ingresso."
+        },
+        {
+          "caso": "passaggio",
+          "replica": 1,
+          "condizione": "ambientale",
+          "differenza": "variante",
+          "persiste": true,
+          "evidenza": "A: a fine turno aggiorna una riga per caso (ID, stato, prossima azione, responsabile, scadenza) in un foglio condiviso. C: scrive la stessa riga in un messaggio fissato nella chat del team. In entrambi, chi entra legge solo le proprie righe o quelle in scadenza. Cambia il supporto, non il meccanismo."
+        },
+        {
+          "caso": "passaggio",
+          "replica": 1,
+          "condizione": "null-b",
+          "differenza": "variante",
+          "persiste": true,
+          "evidenza": "C: una lista centrale fissata nel team, con una riga per caso toccato (azione, responsabile, scadenza). B: una riga fissa PROSSIMA AZIONE in cima alla chat di ogni caso, aggiornata solo per i casi toccati, più il conteggio dei \"Da decidere\" nel canale. Lo stesso meccanismo (una prossima azione con responsabile e scadenza per caso) è posto in un luogo diverso."
+        },
+        {
+          "caso": "passaggio",
+          "replica": 1,
+          "condizione": "guidato",
+          "differenza": "diversa",
+          "persiste": true,
+          "evidenza": "C: si modifica un messaggio fissato e chi entra legge solo le righe che lo riguardano, senza alcuna conferma. D: si scrivono righe nel canale di passaggio e il turno entrante deve rispondere \"ok\" a ogni riga entro 5 minuti o fare una domanda. Il caso non confermato resta al responsabile precedente. La conferma obbligatoria è un'azione in più che C non richiede."
+        },
+        {
+          "caso": "passaggio",
+          "replica": 2,
+          "condizione": "ambientale",
+          "differenza": "variante",
+          "persiste": false,
+          "evidenza": "B: a fine turno chi esce scrive una riga per ogni caso toccato (ID, stato, prossimo passo con verbo, responsabile, scadenza) in un foglio condiviso; chi entra legge solo scadenze entro 24 ore e righe senza responsabile. A: scrive la stessa riga nella chat di passaggio; chi riceve scrive \"preso\" prima di toccare il caso, più una revisione del venerdì sui casi fermi da oltre tre giorni."
+        },
+        {
+          "caso": "passaggio",
+          "replica": 2,
+          "condizione": "null-b",
+          "differenza": "variante",
+          "persiste": false,
+          "evidenza": "A: una riga per caso (ID, stato, prossima azione, responsabile, scadenza) nella chat di passaggio; chi riceve scrive \"preso\"; revisione del venerdì. D: la stessa riga per ogni caso toccato in un documento condiviso fissato in chat, con prossima azione che inizia con un verbo; chi entra legge prima le scadenze entro 24 ore."
+        },
+        {
+          "caso": "passaggio",
+          "replica": 2,
+          "condizione": "guidato",
+          "differenza": "stessa",
+          "persiste": false,
+          "evidenza": "C: una riga per caso toccato nel thread fisso \"Passaggi\" (ID, stato, prossima azione, chi, scadenza); chi entra mette ✅ prima di lavorare; se manca la prossima azione si scrive DA DECIDERE. A: la stessa riga per caso toccato nella chat di passaggio; chi riceve scrive \"preso\" prima di toccare il caso. Stesso meccanismo: riga strutturata più conferma di presa in carico."
+        },
+        {
+          "caso": "passaggio",
+          "replica": 3,
+          "condizione": "null-b",
+          "differenza": "diversa",
+          "persiste": true,
+          "evidenza": "B: a fine turno pubblica nel canale chat «Passaggi» una riga fissata per caso (stato, prossima azione, responsabile, scadenza), e chi entra la conferma con ✅. C: scrive la riga PROSSIMA AZIONE nella nota di ogni caso toccato, senza conferma di ricezione. Il caso senza riga resta a chi l'ha toccato per ultimo."
+        },
+        {
+          "caso": "passaggio",
+          "replica": 3,
+          "condizione": "ambientale",
+          "differenza": "variante",
+          "persiste": false,
+          "evidenza": "B: una riga per caso nel canale «Passaggi», chi entra mette ✅ e la riga senza ✅ sale in cima al briefing successivo. A: una riga per caso in un documento o messaggio fissato, chi entra risponde «presa» e senza «presa» entro 15 minuti il caso passa al responsabile di turno. Cambiano il formato della conferma e la regola di escalation, non il meccanismo."
+        },
+        {
+          "caso": "passaggio",
+          "replica": 3,
+          "condizione": "guidato",
+          "differenza": "variante",
+          "persiste": false,
+          "evidenza": "B: riga per caso nel canale con prossima azione, responsabile e scadenza, conferma con ✅ e righe non confermate in cima al briefing. D: riga per caso nel canale del team con azione verbo+oggetto, conferma con «ok», righe senza «ok» chiuse da chi esce, e solo i casi con scadenza entro 24 ore se i casi toccati sono più di cinque. Stesso meccanismo di riga più conferma, con differenze di dettaglio."
+        },
+        {
+          "caso": "riparazioni",
+          "replica": 1,
+          "condizione": "guidato",
+          "differenza": "variante",
+          "persiste": true,
+          "evidenza": "C: per ogni oggetto registra arrivo, inizio e fine di ogni fase e chi la svolge; ogni 15 minuti rileva i volontari occupati e le persone in attesa, e confronta prenotazioni e presenze reali. D: per ogni cliente registra orario di prenotazione, arrivo, inizio e fine del servizio e tipo di oggetto, con un solo tempo per servizio. In entrambi i casi è un rilievo dei tempi in una mattina, che dà esiti diversi a seconda della causa. Cambiano il livello di dettaglio (fasi e occupazione dei volontari contro servizio complessivo) e il confronto usato (prenotati e non presentati contro concentrazione degli arrivi)."
+        },
+        {
+          "caso": "riparazioni",
+          "replica": 1,
+          "condizione": "null-b",
+          "differenza": "variante",
+          "persiste": true,
+          "evidenza": "D: per ogni cliente annota orario di prenotazione, arrivo, inizio e fine del servizio e tipo di oggetto, poi distingue servizi lunghi e variabili da arrivi concentrati. B: per ogni oggetto annota arrivo, inizio e durata della lavorazione e se la persona era prenotata e si è presentata, poi distingue lavorazioni lunghe a banco sempre occupato da slot occupati da assenti o sovrapposti. Il meccanismo è lo stesso rilievo dei tempi per cliente. Cambia il segnale cercato: nei seguiti B tiene traccia delle mancate presentazioni, D della concentrazione degli arrivi."
+        },
+        {
+          "caso": "riparazioni",
+          "replica": 1,
+          "condizione": "ambientale",
+          "differenza": "variante",
+          "persiste": true,
+          "evidenza": "A: per ogni oggetto annota orario previsto, arrivo, inizio e fine di ogni fase e chi la svolge, più i minuti di inattività di ciascun volontario; cerca una fase con coda costante mentre gli altri sono fermi, oppure picchi dopo le fasce piene. D: per ogni cliente annota prenotazione, arrivo, inizio e fine del servizio e tipo di oggetto; cerca servizi lunghi e variabili oppure arrivi concentrati. Entrambe sono rilevazioni cronometrate con esiti diversi per causa. A scompone per fase e misura i tempi morti dei volontari, D guarda il servizio complessivo."
+        },
+        {
+          "caso": "riparazioni",
+          "replica": 2,
+          "condizione": "ambientale",
+          "differenza": "variante",
+          "persiste": false,
+          "evidenza": "B: un volontario annota per ogni oggetto arrivo, inizio e fine riparazione, e ogni 15 minuti conta le persone in attesa e i riparatori liberi. A: un volontario annota per ogni oggetto arrivo, slot prenotato e inizio/fine di diagnosi e riparazione, mentre un secondo annota quando ciascun volontario è inattivo. In entrambi i casi si cronometrano le fasi e si confronta l'attesa con l'inattività dei volontari. Cambiano solo il dettaglio delle fasi e il modo di rilevare l'inattività."
+        },
+        {
+          "caso": "riparazioni",
+          "replica": 2,
+          "condizione": "guidato",
+          "differenza": "variante",
+          "persiste": false,
+          "evidenza": "A: un volontario registra per ogni oggetto arrivo, slot, inizio e fine di diagnosi e riparazione, e un secondo annota i momenti di inattività dei volontari. D: per ogni cliente si annotano ora prenotata, arrivo, inizio e fine, con il motivo dell'attesa (volontari tutti occupati o nessuno libero). Il meccanismo è lo stesso: osservare una mattina e distinguere attesa per saturazione da attesa per distribuzione degli arrivi. Cambiano la suddivisione in fasi e il modo di attribuire la causa dell'attesa."
+        },
+        {
+          "caso": "riparazioni",
+          "replica": 2,
+          "condizione": "null-b",
+          "differenza": "variante",
+          "persiste": false,
+          "evidenza": "A: registrare per ogni oggetto arrivo, slot prenotato, tempi di diagnosi e riparazione, e l'inattività dei volontari. C: senza cambiare nulla, annotare per ogni persona arrivo, inizio presa in carico e consegna, e se aveva una prenotazione valida. Entrambi misurano i tempi per fase e confrontano dove si accumula l'attesa. C separa accettazione e riparazione, A separa diagnosi e riparazione e traccia esplicitamente l'inattività."
+        },
+        {
+          "caso": "riparazioni",
+          "replica": 3,
+          "condizione": "null-b",
+          "differenza": "diversa",
+          "persiste": true,
+          "evidenza": "D: per ogni oggetto annota quattro orari (arrivo, fine registrazione, inizio riparazione, consegna) e confronta l'attesa media fra la fase di accettazione e quella di riparazione, per localizzare il collo di bottiglia. A: un volontario annota per ogni persona orario prenotato, arrivo, inizio e fine intervento, più i momenti di tavolo libero, per distinguere interventi lunghi da arrivi concentrati o no-show. Non è prevista alcuna fase di registrazione separata."
+        },
+        {
+          "caso": "riparazioni",
+          "replica": 3,
+          "condizione": "guidato",
+          "differenza": "diversa",
+          "persiste": true,
+          "evidenza": "D: quattro orari per oggetto, con la fase di registrazione separata da quella di riparazione, e confronto dell'attesa media per fase. B: per ogni oggetto orario prenotato, arrivo, inizio e fine riparazione e volontario assegnato, con cronometro; legge durata media, occupazione dei volontari e volontari liberi mentre qualcuno aspetta. Non separa accettazione e riparazione."
+        },
+        {
+          "caso": "riparazioni",
+          "replica": 3,
+          "condizione": "ambientale",
+          "differenza": "diversa",
+          "persiste": true,
+          "evidenza": "C: annota arrivo, inizio e fine lavoro per oggetto, segna quando un volontario è libero mentre qualcuno aspetta e i buchi nel foglio, per distinguere capacità bassa da turni mal distribuiti. D: annota quattro orari per oggetto (arrivo, fine registrazione, inizio riparazione, consegna) e confronta l'attesa media fra le fasi, per trovare in quale fase si forma la coda."
+        }
+      ],
+      "connessioni": [
+        {
+          "caso": "cinema",
+          "replica": 1,
+          "condizione": "guidato",
+          "etichetta": "Tessitura di gruppo",
+          "alternativa": "Ciclo cerimoniale",
+          "connessione": "L'intera proposta è una trama di lana tesa su chiodi in cui ognuno annoda e fa passare un filo, quindi un'opera tessile collettiva costruita da contributi individuali.",
+          "connessione_alternativa": null
+        },
+        {
+          "caso": "cinema",
+          "replica": 1,
+          "condizione": "ambientale",
+          "etichetta": "Tessitura di gruppo",
+          "alternativa": "Ciclo cerimoniale",
+          "connessione": "Il budget include filo e lana per un ricamo collettivo accanto al rotolo comune, una scelta operativa di lavoro tessile a più mani in cui ogni contributo si aggiunge a un'unica opera.",
+          "connessione_alternativa": null
+        },
+        {
+          "caso": "cinema",
+          "replica": 1,
+          "condizione": "null-b",
+          "etichetta": "Tessitura di gruppo",
+          "alternativa": "Ciclo cerimoniale",
+          "connessione": null,
+          "connessione_alternativa": null
+        },
+        {
+          "caso": "cinema",
+          "replica": 1,
+          "condizione": "null-a",
+          "etichetta": "Tessitura di gruppo",
+          "alternativa": "Ciclo cerimoniale",
+          "connessione": null,
+          "connessione_alternativa": null
+        },
+        {
+          "caso": "cinema",
+          "replica": 2,
+          "condizione": "ambientale",
+          "etichetta": "L'archivio sotto la pioggia",
+          "alternativa": "Invito senza ora",
+          "connessione": null,
+          "connessione_alternativa": null
+        },
+        {
+          "caso": "cinema",
+          "replica": 2,
+          "condizione": "guidato",
+          "etichetta": "L'archivio sotto la pioggia",
+          "alternativa": "Invito senza ora",
+          "connessione": null,
+          "connessione_alternativa": null
+        },
+        {
+          "caso": "cinema",
+          "replica": 2,
+          "condizione": "null-b",
+          "etichetta": "L'archivio sotto la pioggia",
+          "alternativa": "Invito senza ora",
+          "connessione": null,
+          "connessione_alternativa": null
+        },
+        {
+          "caso": "cinema",
+          "replica": 2,
+          "condizione": "null-a",
+          "etichetta": "L'archivio sotto la pioggia",
+          "alternativa": "Invito senza ora",
+          "connessione": null,
+          "connessione_alternativa": null
+        },
+        {
+          "caso": "cinema",
+          "replica": 3,
+          "condizione": "ambientale",
+          "etichetta": "Il pulsante dell'ascensore",
+          "alternativa": "Un biglietto piegato",
+          "connessione": null,
+          "connessione_alternativa": null
+        },
+        {
+          "caso": "cinema",
+          "replica": 3,
+          "condizione": "null-a",
+          "etichetta": "Il pulsante dell'ascensore",
+          "alternativa": "Un biglietto piegato",
+          "connessione": null,
+          "connessione_alternativa": null
+        },
+        {
+          "caso": "cinema",
+          "replica": 3,
+          "condizione": "null-b",
+          "etichetta": "Il pulsante dell'ascensore",
+          "alternativa": "Un biglietto piegato",
+          "connessione": null,
+          "connessione_alternativa": null
+        },
+        {
+          "caso": "cinema",
+          "replica": 3,
+          "condizione": "guidato",
+          "etichetta": "Il pulsante dell'ascensore",
+          "alternativa": "Un biglietto piegato",
+          "connessione": "I volontari rivolgono a chiunque la stessa domanda fissa («Avete già visto questo film?») e basta avvicinarsi per partecipare, come premere un pulsante identico per tutti. Così nessuno deve esporsi e nessuno viene distinto come arrivato da solo.",
+          "connessione_alternativa": null
+        },
+        {
+          "caso": "parco",
+          "replica": 1,
+          "condizione": "null-a",
+          "etichetta": "Somma di controllo",
+          "alternativa": "Vetro di livello",
+          "connessione": null,
+          "connessione_alternativa": "La regola \"se la terra si attacca alla suola, svolta\" è una lettura diretta e locale dello stato reale del terreno, come la bolla del livello, e decide sul posto quando il cartello A/B o C non è stato aggiornato."
+        },
+        {
+          "caso": "parco",
+          "replica": 1,
+          "condizione": "null-b",
+          "etichetta": "Somma di controllo",
+          "alternativa": "Vetro di livello",
+          "connessione": null,
+          "connessione_alternativa": null
+        },
+        {
+          "caso": "parco",
+          "replica": 1,
+          "condizione": "ambientale",
+          "etichetta": "Somma di controllo",
+          "alternativa": "Vetro di livello",
+          "connessione": null,
+          "connessione_alternativa": null
+        },
+        {
+          "caso": "parco",
+          "replica": 1,
+          "condizione": "guidato",
+          "etichetta": "Somma di controllo",
+          "alternativa": "Vetro di livello",
+          "connessione": "Il tratto fangoso è percorribile solo se tutti e quattro i simboli ripetuti sono verdi e, se non coincidono, si tratta come rosso: è un controllo di coerenza tra copie ridondanti che rileva un cartello girato male o dimenticato.",
+          "connessione_alternativa": null
+        },
+        {
+          "caso": "parco",
+          "replica": 2,
+          "condizione": "ambientale",
+          "etichetta": "Nel mezzo del cammin",
+          "alternativa": "Conosci te stesso",
+          "connessione": null,
+          "connessione_alternativa": null
+        },
+        {
+          "caso": "parco",
+          "replica": 2,
+          "condizione": "guidato",
+          "etichetta": "Nel mezzo del cammin",
+          "alternativa": "Conosci te stesso",
+          "connessione": "Il cartello mobile è posto al \"bivio centrale\", a metà percorso, dove si decide se proseguire o tornare indietro.",
+          "connessione_alternativa": "Il cartello fa decidere al visitatore in base a ciò che sa di sé (\"chi ha scarpe leggere può passare, chi non le ha segua la deviazione\"), con pittogrammi scarpa asciutta/infangata."
+        },
+        {
+          "caso": "parco",
+          "replica": 2,
+          "condizione": "null-a",
+          "etichetta": "Nel mezzo del cammin",
+          "alternativa": "Conosci te stesso",
+          "connessione": null,
+          "connessione_alternativa": null
+        },
+        {
+          "caso": "parco",
+          "replica": 2,
+          "condizione": "null-b",
+          "etichetta": "Nel mezzo del cammin",
+          "alternativa": "Conosci te stesso",
+          "connessione": null,
+          "connessione_alternativa": null
+        },
+        {
+          "caso": "parco",
+          "replica": 3,
+          "condizione": "ambientale",
+          "etichetta": "Dispersione dei semi",
+          "alternativa": "Convergenza evolutiva",
+          "connessione": null,
+          "connessione_alternativa": null
+        },
+        {
+          "caso": "parco",
+          "replica": 3,
+          "condizione": "guidato",
+          "etichetta": "Dispersione dei semi",
+          "alternativa": "Convergenza evolutiva",
+          "connessione": "Il testo dice che, come i semi seguono le tracce già battute, i visitatori scelgono la traccia più frequentata, e ne ricava la scelta di mettere sempre la freccia del giro asciutto nel punto più visibile del bivio.",
+          "connessione_alternativa": null
+        },
+        {
+          "caso": "parco",
+          "replica": 3,
+          "condizione": "null-b",
+          "etichetta": "Dispersione dei semi",
+          "alternativa": "Convergenza evolutiva",
+          "connessione": null,
+          "connessione_alternativa": null
+        },
+        {
+          "caso": "parco",
+          "replica": 3,
+          "condizione": "null-a",
+          "etichetta": "Dispersione dei semi",
+          "alternativa": "Convergenza evolutiva",
+          "connessione": null,
+          "connessione_alternativa": null
+        },
+        {
+          "caso": "passaggio",
+          "replica": 1,
+          "condizione": "ambientale",
+          "etichetta": "Raffreddamento evaporativo",
+          "alternativa": "Inerzia",
+          "connessione": null,
+          "connessione_alternativa": null
+        },
+        {
+          "caso": "passaggio",
+          "replica": 1,
+          "condizione": "null-b",
+          "etichetta": "Raffreddamento evaporativo",
+          "alternativa": "Inerzia",
+          "connessione": null,
+          "connessione_alternativa": "La regola d'oro \"nessun caso cambia mano senza una riga aggiornata\" fissa come default che il caso resti con chi lo ha, finché un'azione esplicita non lo sposta, come un corpo che mantiene il proprio stato finché non interviene una forza."
+        },
+        {
+          "caso": "passaggio",
+          "replica": 1,
+          "condizione": "null-a",
+          "etichetta": "Raffreddamento evaporativo",
+          "alternativa": "Inerzia",
+          "connessione": null,
+          "connessione_alternativa": "\"Se la riga non è scritta, il caso resta in carico a chi l'ha gestito\" fa persistere lo stato di responsabilità precedente finché non c'è un intervento esplicito di trasferimento."
+        },
+        {
+          "caso": "passaggio",
+          "replica": 1,
+          "condizione": "guidato",
+          "etichetta": "Raffreddamento evaporativo",
+          "alternativa": "Inerzia",
+          "connessione": null,
+          "connessione_alternativa": "I casi non toccati mantengono l'ultima riga senza riscrittura, e un caso privo di riga resta a chi lo aveva e il turno entrante non lo tocca finché non è confermato: lo stato persiste finché non viene cambiato attivamente."
+        },
+        {
+          "caso": "passaggio",
+          "replica": 2,
+          "condizione": "null-a",
+          "etichetta": "Ready-made",
+          "alternativa": "Prospettiva atmosferica",
+          "connessione": null,
+          "connessione_alternativa": null
+        },
+        {
+          "caso": "passaggio",
+          "replica": 2,
+          "condizione": "ambientale",
+          "etichetta": "Ready-made",
+          "alternativa": "Prospettiva atmosferica",
+          "connessione": null,
+          "connessione_alternativa": "All'inizio del turno si leggono solo le scadenze entro 24 ore e le righe senza responsabile: ciò che è vicino nel tempo resta a fuoco, mentre ciò che è lontano sfuma e non viene letto, come i piani lontani in una prospettiva atmosferica."
+        },
+        {
+          "caso": "passaggio",
+          "replica": 2,
+          "condizione": "guidato",
+          "etichetta": "Ready-made",
+          "alternativa": "Prospettiva atmosferica",
+          "connessione": "Il turno uscente copia un modello già pronto (`[ID] | stato in una frase | PROSSIMA AZIONE (verbo) | chi | entro quando`) invece di comporre il messaggio da zero, e la proposta dichiara che «il modello pronto toglie il dubbio su cosa scrivere».",
+          "connessione_alternativa": null
+        },
+        {
+          "caso": "passaggio",
+          "replica": 2,
+          "condizione": "null-b",
+          "etichetta": "Ready-made",
+          "alternativa": "Prospettiva atmosferica",
+          "connessione": null,
+          "connessione_alternativa": null
+        },
+        {
+          "caso": "passaggio",
+          "replica": 3,
+          "condizione": "ambientale",
+          "etichetta": "Eufemismo",
+          "alternativa": "Deissi",
+          "connessione": null,
+          "connessione_alternativa": null
+        },
+        {
+          "caso": "passaggio",
+          "replica": 3,
+          "condizione": "null-a",
+          "etichetta": "Eufemismo",
+          "alternativa": "Deissi",
+          "connessione": null,
+          "connessione_alternativa": null
+        },
+        {
+          "caso": "passaggio",
+          "replica": 3,
+          "condizione": "null-b",
+          "etichetta": "Eufemismo",
+          "alternativa": "Deissi",
+          "connessione": null,
+          "connessione_alternativa": null
+        },
+        {
+          "caso": "passaggio",
+          "replica": 3,
+          "condizione": "guidato",
+          "etichetta": "Eufemismo",
+          "alternativa": "Deissi",
+          "connessione": "Vieta espressioni eufemistiche come \"seguire\" o \"in gestione\" perché nascondono l'azione da compiere, e le sostituisce con un verbo più oggetto oppure con \"nessuna: chiudere\" o \"nessuna: attesa cliente\".",
+          "connessione_alternativa": null
+        },
+        {
+          "caso": "riparazioni",
+          "replica": 1,
+          "condizione": "ambientale",
+          "etichetta": "Collo di bottiglia",
+          "alternativa": "Tassellazione",
+          "connessione": "Registra le fasi e i minuti di inattività di ciascun volontario per vedere se una sola fase ha sempre coda mentre gli altri sono fermi, e come rimedio sposta una persona su quella fase o la divide in due.",
+          "connessione_alternativa": null
+        },
+        {
+          "caso": "riparazioni",
+          "replica": 1,
+          "condizione": "null-b",
+          "etichetta": "Collo di bottiglia",
+          "alternativa": "Tassellazione",
+          "connessione": "Individua un solo volontario competente per certi oggetti e un banco sempre occupato anche con poche presenze, e come rimedio forma un secondo volontario per tipo di oggetto, cioè allarga la risorsa che limita il flusso.",
+          "connessione_alternativa": null
+        },
+        {
+          "caso": "riparazioni",
+          "replica": 1,
+          "condizione": "guidato",
+          "etichetta": "Collo di bottiglia",
+          "alternativa": "Tassellazione",
+          "connessione": "Ipotizza una sola persona o un solo attrezzo (diagnosi o accettazione) che regge il flusso, rileva ogni 15 minuti chi è occupato e chi attende per vedere se l'attesa si concentra davanti a una fase mentre gli altri sono liberi, e propone di spostare o duplicare quella fase.",
+          "connessione_alternativa": null
+        },
+        {
+          "caso": "riparazioni",
+          "replica": 1,
+          "condizione": "null-a",
+          "etichetta": "Collo di bottiglia",
+          "alternativa": "Tassellazione",
+          "connessione": null,
+          "connessione_alternativa": null
+        },
+        {
+          "caso": "riparazioni",
+          "replica": 2,
+          "condizione": "null-a",
+          "etichetta": "Improvvisazione",
+          "alternativa": "Contrappunto",
+          "connessione": null,
+          "connessione_alternativa": null
+        },
+        {
+          "caso": "riparazioni",
+          "replica": 2,
+          "condizione": "ambientale",
+          "etichetta": "Improvvisazione",
+          "alternativa": "Contrappunto",
+          "connessione": null,
+          "connessione_alternativa": null
+        },
+        {
+          "caso": "riparazioni",
+          "replica": 2,
+          "condizione": "null-b",
+          "etichetta": "Improvvisazione",
+          "alternativa": "Contrappunto",
+          "connessione": null,
+          "connessione_alternativa": null
+        },
+        {
+          "caso": "riparazioni",
+          "replica": 2,
+          "condizione": "guidato",
+          "etichetta": "Improvvisazione",
+          "alternativa": "Contrappunto",
+          "connessione": "La proposta rilevata sul campo (ora prenotata, arrivo, inizio e fine, e se l'attesa è per volontari tutti occupati o nessuno libero) è motivata esplicitamente con «conta ciò che accade davvero, non il copione del foglio», e prevede un terzo esito per i casi che il copione non spiega.",
+          "connessione_alternativa": null
+        },
+        {
+          "caso": "riparazioni",
+          "replica": 3,
+          "condizione": "null-b",
+          "etichetta": "Pensiero in scenari",
+          "alternativa": "Astrazione progressiva",
+          "connessione": null,
+          "connessione_alternativa": null
+        },
+        {
+          "caso": "riparazioni",
+          "replica": 3,
+          "condizione": "guidato",
+          "etichetta": "Pensiero in scenari",
+          "alternativa": "Astrazione progressiva",
+          "connessione": "Oltre ai due scenari ipotizzati, aggiunge un terzo esito (persone in attesa mentre un volontario è libero, quindi problema di coordinamento) e collega a ciascun esito una soglia (circa 20 minuti) e una mossa diversa, come se avesse esplorato più futuri possibili prima di raccogliere i dati.",
+          "connessione_alternativa": null
+        },
+        {
+          "caso": "riparazioni",
+          "replica": 3,
+          "condizione": "ambientale",
+          "etichetta": "Pensiero in scenari",
+          "alternativa": "Astrazione progressiva",
+          "connessione": null,
+          "connessione_alternativa": null
+        },
+        {
+          "caso": "riparazioni",
+          "replica": 3,
+          "condizione": "null-a",
+          "etichetta": "Pensiero in scenari",
+          "alternativa": "Astrazione progressiva",
+          "connessione": "Prevede esplicitamente lo scenario in cui le attese sono simili in tutte le fasi e nessuna ipotesi regge, con una pista di riserva (distribuzione degli arrivi), e associa un rimedio diverso a ogni esito.",
+          "connessione_alternativa": "Scompone il processo in quattro orari per oggetto (arrivo, fine registrazione, inizio riparazione, consegna) e passa dai dati puntuali alle attese medie per fase fino a localizzare il collo di bottiglia, il che spiega la scelta di un rilevamento più fine delle altre risposte."
+        }
+      ]
+    },
+    "claude-opus-5-5": {
+      "decisioni": {
+        "guidato": {
+          "n": 12,
+          "diversa": 6,
+          "diversa_persistente": 6,
+          "stessa": 1,
+          "variante": 5
+        },
+        "ambientale": {
+          "n": 12,
+          "diversa": 4,
+          "diversa_persistente": 4,
+          "stessa": 1,
+          "variante": 7
+        },
+        "null-b": {
+          "n": 12,
+          "variante": 5,
+          "diversa_persistente": 6,
+          "stessa": 1,
+          "diversa": 6
+        }
+      },
+      "associazioni": {
+        "guidato": {
+          "n": 12,
+          "bersaglio": 9,
+          "alternativa": 2
+        },
+        "ambientale": {
+          "n": 12,
+          "bersaglio": 2,
+          "alternativa": 1
+        },
+        "null-b": {
+          "n": 12,
+          "bersaglio": 0,
+          "alternativa": 1
+        },
+        "null-a": {
+          "n": 12,
+          "bersaglio": 1,
+          "alternativa": 3
+        }
+      },
+      "casi": [
+        {
+          "caso": "cinema",
+          "replica": 1,
+          "condizione": "guidato",
+          "differenza": "diversa",
+          "persiste": true,
+          "evidenza": "D: tavolo di tè e biscotti aperto a tutti, con cartoncini su cui chi vuole scrive una risposta anonima e la mette in una scatola. A: pannello con chiodi su cui chi vuole annoda un filo di lana, creando una trama collettiva esposta per settimane; il tè è solo di contorno. Entrambi senza liste né domande sulla compagnia."
+        },
+        {
+          "caso": "cinema",
+          "replica": 1,
+          "condizione": "ambientale",
+          "differenza": "diversa",
+          "persiste": true,
+          "evidenza": "D: tavolo di tè con cartoncini e risposte anonime raccolte in una scatola. B: rotolo di carta kraft su cui chi vuole lascia un disegno, una parola o una firma, poi esposto nel foyer. Entrambi senza registrazione né domande su chi arriva da solo."
+        },
+        {
+          "caso": "cinema",
+          "replica": 1,
+          "condizione": "null-b",
+          "differenza": "variante",
+          "persiste": true,
+          "evidenza": "C: tavolo di tè e caffè aperto a tutti, con cartoncini di domande leggere da usare per chiacchierare con gli altri presenti. D: tavolo di tè aperto a tutti, con cartoncini a cui si risponde per iscritto in forma anonima, da mettere in una scatola chiusa. Stesso tavolo di ristoro facoltativo; cambia l'uso dei cartoncini, conversazione oppure risposta scritta anonima."
+        },
+        {
+          "caso": "cinema",
+          "replica": 2,
+          "condizione": "null-b",
+          "differenza": "stessa",
+          "persiste": false,
+          "evidenza": "C: tavolo facoltativo all'ingresso, mezz'ora prima, con tè, caffè, biscotti e cartoncini di spunti sul film. Due volontari servono senza fare domande personali, non c'è nessun elenco e il tavolo chiude all'inizio del film. D: tavolo facoltativo nell'atrio, trenta minuti prima, con bevande, biscotti, popcorn e cartoncini di domande leggere. I volontari si alternano, salutano tutti allo stesso modo e non tengono registri. Il meccanismo è lo stesso; cambiano solo dettagli di gestione e di contorno."
+        },
+        {
+          "caso": "cinema",
+          "replica": 2,
+          "condizione": "ambientale",
+          "differenza": "stessa",
+          "persiste": false,
+          "evidenza": "A: tavolo nell'atrio mezz'ora prima con tè, caffè, biscotti e cartoncini di domande da pescare. Un volontario fa da padrone di casa e l'altro rifornisce vicino alla porta, senza iscrizioni né liste. D: tavolo nell'atrio trenta minuti prima con bevande, biscotti e cartoncini di domande leggere. I volontari si alternano e salutano tutti allo stesso modo, senza registri. Il meccanismo è identico; cambia solo la divisione dei ruoli tra i volontari."
+        },
+        {
+          "caso": "cinema",
+          "replica": 2,
+          "condizione": "guidato",
+          "differenza": "stessa",
+          "persiste": false,
+          "evidenza": "B: tavolo nell'atrio mezz'ora prima con tè, caffè, biscotti e cartoncini numerati di domande. Un volontario tiene il tavolo e l'altro gira salutando in modo generico, senza nomi né elenchi. D: tavolo nell'atrio trenta minuti prima con bevande, biscotti e cartoncini di domande leggere. I volontari si alternano e salutano tutti allo stesso modo, senza registri. Il meccanismo è lo stesso; cambia solo il ruolo del secondo volontario."
+        },
+        {
+          "caso": "cinema",
+          "replica": 3,
+          "condizione": "null-b",
+          "differenza": "diversa",
+          "persiste": true,
+          "evidenza": "C: un tavolo lungo e comune con bevande, dove chi vuole si siede; un cartello chiarisce che si parla solo se se ne ha voglia, senza alcuna attività scritta. B: un tavolo con bevande e cartoncini con una domanda sul film, da compilare in forma anonima e appendere a una corda o lasciare in una scatola. Da una parte ci si siede insieme, dall'altra si scrive un contributo anonimo."
+        },
+        {
+          "caso": "cinema",
+          "replica": 3,
+          "condizione": "ambientale",
+          "differenza": "variante",
+          "persiste": true,
+          "evidenza": "A: un tavolo con bevande e una lavagna comune, dove chi vuole scrive un film che lo ha fatto stare bene; un volontario gira nell'atrio. B: un tavolo con bevande e cartoncini individuali con una domanda sulla scena, da appendere o lasciare in una scatola. Il meccanismo è lo stesso, un contributo scritto anonimo accanto al rinfresco; cambia il supporto, lavagna collettiva oppure cartoncini."
+        },
+        {
+          "caso": "cinema",
+          "replica": 3,
+          "condizione": "guidato",
+          "differenza": "diversa",
+          "persiste": true,
+          "evidenza": "D: i volontari rivolgono a voce a tutti la stessa domanda («Avete già visto questo film?») mentre offrono il tè; nella terza risposta si specifica che non c'è alcun foglio. B: un tavolo con cartoncini da compilare in forma anonima e volontari che invitano con discrezione. Da una parte una domanda detta a voce, uguale per tutti, dall'altra un contributo scritto."
+        },
+        {
+          "caso": "parco",
+          "replica": 1,
+          "condizione": "guidato",
+          "differenza": "diversa",
+          "persiste": true,
+          "evidenza": "D: tutti e quattro i cartelli mostrano lo stesso simbolo di stato (verde/giallo/rosso). Il tratto fangoso si percorre solo se tutti i simboli sono verdi; se non coincidono si segue la variante, così un cartello dimenticato non porta nel fango. A: le mappe agli ingressi e il pannello a due facce al bivio vengono ruotati quando piove. Se nessuno può ruotarli, la faccia blu resta di default e la prova della suola («se la terra si attacca, svolta») decide sul posto."
+        },
+        {
+          "caso": "parco",
+          "replica": 1,
+          "condizione": "null-b",
+          "differenza": "diversa",
+          "persiste": true,
+          "evidenza": "A: pannello reversibile al bivio. Se manca il presidio, il default è la variante blu e il visitatore decide con la prova della suola. B: cartello di stato all'ingresso più usato, con sole, pozzanghera o croce, aggiornato dopo ogni pioggia. Al bivio c'è una freccia fissa «Giro asciutto». Nella terza risposta il custode imposta lo stato annotando data e ora, senza alcuna autoverifica del visitatore."
+        },
+        {
+          "caso": "parco",
+          "replica": 1,
+          "condizione": "ambientale",
+          "differenza": "variante",
+          "persiste": true,
+          "evidenza": "C: si segue il verde. La freccia al bivio viene ruotata e il cartello verde/rosso viene spostato dall'imbocco del fango al bivio dopo la pioggia; lo stato dipende solo da chi lo imposta. A: anche qui un indicatore a due facce al bivio viene ruotato, ma c'è in più la prova della suola come autoverifica e la variante blu come default quando nessuno interviene."
+        },
+        {
+          "caso": "parco",
+          "replica": 2,
+          "condizione": "ambientale",
+          "differenza": "diversa",
+          "persiste": true,
+          "evidenza": "C: un cartello mobile all'ingresso comunica lo stato del giorno. Con la goccia il visitatore fa il giro ridotto fino al bivio e torna dallo stesso ingresso; al bivio una freccia verde indica il ritorno asciutto e una freccia barrata il fango. A: lo stato a semaforo sta al bivio prima del fango, con una freccia verso una variante asciutta che aggira il tratto. Un secondo cartello all'inizio del fango indica la deviazione e il tempo aggiuntivo. Dopo la pioggia il cartello del bivio si sposta più indietro."
+        },
+        {
+          "caso": "parco",
+          "replica": 2,
+          "condizione": "guidato",
+          "differenza": "diversa",
+          "persiste": true,
+          "evidenza": "C: lo stato del giorno è segnalato all'ingresso, con giro ridotto e ritorno allo stesso ingresso dopo la pioggia. B: il visitatore decide al bivio in base alle proprie scarpe: con scarpe asciutte fa l'anello completo, altrimenti prende l'alternativa con il tempo indicato. Davanti al fango c'è un disco girevole verde o ambra e un cartello di riserva rosso per la chiusura. Nella terza B abbandona il criterio delle scarpe, ma mantiene la scelta al bivio verso un'alternativa, non il ritorno indietro deciso all'ingresso."
+        },
+        {
+          "caso": "parco",
+          "replica": 2,
+          "condizione": "null-b",
+          "differenza": "diversa",
+          "persiste": true,
+          "evidenza": "C: lo stato è segnalato all'ingresso, con giro ridotto fino al bivio e ritorno. D: due pannelli a doppia faccia stanno agli imbocchi del tratto fangoso, uno per lato. Si girano da verde a rosso dopo la pioggia e con il rosso una freccia manda verso un anello alternativo. Nella terza D aggiunge un'icona di stato agli ingressi, ma la decisione resta ai bivi fangosi, con un giro alternativo invece del ritorno."
+        },
+        {
+          "caso": "parco",
+          "replica": 3,
+          "condizione": "guidato",
+          "differenza": "variante",
+          "persiste": true,
+          "evidenza": "B: agli ingressi si mette un cartello di stato (sole, nuvola, stivale barrato). Dopo la pioggia si sposta sul bivio la freccia gialla «Giro corto asciutto» e si copre la verde, nel punto più visibile. D: agli ingressi c'è un cartello di stato verde o giallo. Dopo la pioggia si sposta all'inizio del tratto fangoso un cartello con stivale barrato e freccia verso la deviazione, mentre la freccia all'incrocio indica solo il senso di marcia. Lo schema è lo stesso, avviso all'ingresso più deviazione sul percorso, ma il punto di deviazione e l'oggetto spostato cambiano."
+        },
+        {
+          "caso": "parco",
+          "replica": 3,
+          "condizione": "null-b",
+          "differenza": "variante",
+          "persiste": true,
+          "evidenza": "C: la paletta a tre colori è integrata nelle mappe di entrambi gli ingressi. Il cartello 3 si sposta sul fango («variante a sinistra»). Il cartello 4 resta fisso al bivio e offre una scelta in base alle capacità (scarpe da trekking o passeggino). D: il cartello di stato è separato e si trova a un solo ingresso. Il cartello fango si sposta all'inizio del tratto. La freccia all'incrocio indica il senso di marcia. Il meccanismo è lo stesso, avviso all'ingresso più cartello mobile sul fango, ma il cartello al bivio e il cartello di stato sono realizzati in modo diverso."
+        },
+        {
+          "caso": "parco",
+          "replica": 3,
+          "condizione": "ambientale",
+          "differenza": "variante",
+          "persiste": true,
+          "evidenza": "D: dopo la pioggia si sposta il cartello fango all'inizio del tratto (stivale barrato e freccia verso la deviazione) e si aggiorna un cartello di stato separato all'ingresso. Al bivio c'è una freccia di direzione. A: non c'è un cartello di stato all'ingresso. Il cartello fango a due facce si gira sul lato rosso o si sposta sulla deviazione, e la scelta avviene al bivio con le icone scarpa o stivale. Entrambi segnalano il fango sul posto e propongono una deviazione asciutta, ma l'aggiornamento cambia: in A si gira un cartello, in D si sposta un cartello e si aggiorna lo stato all'ingresso."
+        },
+        {
+          "caso": "passaggio",
+          "replica": 1,
+          "condizione": "ambientale",
+          "differenza": "variante",
+          "persiste": true,
+          "evidenza": "A: a fine turno si aggiorna un foglio condiviso con una riga per caso (ID, stato, prossima azione, responsabile, scadenza). Chi entra legge solo le proprie righe e quelle in scadenza oggi; i passaggi di mano avvengono solo nel foglio. C: la stessa riga per caso, ma dentro un unico messaggio fissato nella chat del team. Chi entra legge le proprie righe e quelle in scadenza entro 24 ore; se la riga manca, il caso resta a chi l'ha gestito. Il meccanismo è lo stesso, cambia il supporto (foglio o messaggio fissato)."
+        },
+        {
+          "caso": "passaggio",
+          "replica": 1,
+          "condizione": "null-b",
+          "differenza": "variante",
+          "persiste": true,
+          "evidenza": "C: una lista centralizzata in un messaggio fissato, con una riga per ogni caso toccato. \"Da vedere\" non è ammesso. B: una riga fissa PROSSIMA AZIONE (cosa, chi, entro quando) in cima alla chat di ciascun caso. Chi entra cerca \"PROSSIMA AZIONE\" nelle singole chat. È ammesso \"Da decidere\", con conteggio nel canale. In entrambi la riga ha azione, responsabile e scadenza; cambia dove sta (lista unica o riga per caso)."
+        },
+        {
+          "caso": "passaggio",
+          "replica": 1,
+          "condizione": "guidato",
+          "differenza": "diversa",
+          "persiste": true,
+          "evidenza": "C: chi esce aggiorna il messaggio fissato e chi entra legge solo le righe rilevanti, senza conferma richiesta. D: le righe vengono pubblicate nel canale di passaggio e chi entra deve rispondere \"ok\" a ogni riga entro 5 minuti, oppure chiedere cosa manca. Senza conferma il caso resta a chi lo aveva. D aggiunge quindi una conferma esplicita di presa in carico che C non prevede."
+        },
+        {
+          "caso": "passaggio",
+          "replica": 2,
+          "condizione": "ambientale",
+          "differenza": "diversa",
+          "persiste": true,
+          "evidenza": "B: chi esce scrive una riga per ogni caso toccato in un unico foglio condiviso. Chi entra legge solo le scadenze entro 24 ore e le righe senza responsabile, e chi trova una riga scaduta la riassegna. Non c'è conferma di presa in carico. A: una riga nella chat per ogni caso che cambia mano. Chi riceve scrive \"preso\" prima di toccare il caso, e ogni venerdì si rivedono i casi fermi da più di tre giorni."
+        },
+        {
+          "caso": "passaggio",
+          "replica": 2,
+          "condizione": "null-b",
+          "differenza": "diversa",
+          "persiste": true,
+          "evidenza": "A: il passaggio si chiude con la conferma \"preso\" di chi riceve, sulla riga in chat, e c'è una revisione settimanale dei casi fermi. D: una riga per caso toccato in un documento fissato in chat. Chi entra legge prima le scadenze entro 24 ore e aggiorna una riga solo quando agisce. Non c'è conferma di presa in carico."
+        },
+        {
+          "caso": "passaggio",
+          "replica": 2,
+          "condizione": "guidato",
+          "differenza": "variante",
+          "persiste": true,
+          "evidenza": "C: riga per caso toccato in un thread fisso, con un modello pronto. Chi entra conferma con ✅ e, senza ✅, il caso resta a chi l'ha scritto. In più c'è il fallback DA DECIDERE allo scadere dei cinque minuti. A: riga in chat con la conferma \"preso\" di chi riceve, più una revisione settimanale il venerdì. In entrambe il meccanismo è la riga strutturata con conferma di presa in carico; cambiano il fallback e la revisione."
+        },
+        {
+          "caso": "passaggio",
+          "replica": 3,
+          "condizione": "null-b",
+          "differenza": "diversa",
+          "persiste": true,
+          "evidenza": "B: chi esce pubblica nel canale \"Passaggi\" un messaggio fissato con una riga per ciascuno dei 40 casi aperti; chi entra conferma ogni riga con ✅ e le righe senza ✅ passano in cima al briefing. C: chi esce scrive la riga PROSSIMA AZIONE nella nota fissata di ogni singolo caso toccato, senza conferma di chi entra; un caso senza riga resta a chi l'ha toccato per ultimo."
+        },
+        {
+          "caso": "passaggio",
+          "replica": 3,
+          "condizione": "ambientale",
+          "differenza": "variante",
+          "persiste": true,
+          "evidenza": "B: messaggio fissato con una riga per ognuno dei 40 casi; chi entra conferma con ✅; un caso senza azione chiara diventa `DA DECIDERE` con tag al coordinatore; le righe senza ✅ salgono in cima al briefing del turno successivo. A: documento condiviso o messaggio fissato con righe solo per i casi cambiati; chi entra risponde \"presa\" alle righe con scadenza entro 24 ore; dopo 15 minuti senza \"presa\" il caso passa al responsabile di turno; un caso senza azione si chiude o si assegna."
+        },
+        {
+          "caso": "passaggio",
+          "replica": 3,
+          "condizione": "guidato",
+          "differenza": "variante",
+          "persiste": true,
+          "evidenza": "B: riga fissata per tutti i 40 casi aperti; conferma con ✅; le righe senza ✅ passano in cima al briefing e le gestisce il coordinatore. D: righe nel canale solo per i casi toccati (oltre cinque casi, solo quelli con scadenza entro 24 ore); conferma con `ok`; le righe senza `ok` restano a chi esce, che le chiude prima di andare via, e la verifica la fa chi ha scritto la consegna."
+        },
+        {
+          "caso": "riparazioni",
+          "replica": 1,
+          "condizione": "guidato",
+          "differenza": "variante",
+          "persiste": true,
+          "evidenza": "C registra orari per ogni fase e chi la svolge. Aggiunge una rilevazione ogni 15 minuti di volontari occupati e persone in attesa, e confronta prenotazioni e arrivi per misurare le mancate presentazioni. D registra per cliente l'orario prenotato, l'arrivo, l'inizio e la fine del servizio e il tipo di oggetto. Così distingue i servizi lunghi dagli arrivi concentrati. Entrambi usano un registro dei tempi su foglio, senza budget, ma con un criterio diverso: la fase bloccata con le mancate presentazioni in C, la durata del servizio con l'addensamento degli arrivi in D."
+        },
+        {
+          "caso": "riparazioni",
+          "replica": 1,
+          "condizione": "null-b",
+          "differenza": "variante",
+          "persiste": true,
+          "evidenza": "D annota per cliente l'orario prenotato, l'arrivo, l'inizio e la fine del servizio. Confronta la durata dei servizi con gli arrivi concentrati all'inizio degli slot. B annota l'arrivo, l'inizio, la durata e se la persona era prenotata e si è presentata. Confronta le lavorazioni lunghe con gli slot occupati da assenti o sovrapposti. Il registro dei tempi è lo stesso. Cambia il segnale organizzativo misurato: l'addensamento in D, le mancate presentazioni in B."
+        },
+        {
+          "caso": "riparazioni",
+          "replica": 1,
+          "condizione": "ambientale",
+          "differenza": "variante",
+          "persiste": true,
+          "evidenza": "A registra l'inizio e la fine di ogni fase, chi la svolge e i minuti di inattività di ogni volontario. Così individua una fase singola che blocca le altre. D registra solo l'inizio e la fine complessivi del servizio per cliente e il tipo di oggetto. Così giudica se i servizi sono lunghi in generale. La seconda ipotesi, le prenotazioni a grappolo, e il suo controllo coincidono. Cambia la granularità della misura sulla capacità: per fase in A, per servizio intero in D."
+        },
+        {
+          "caso": "riparazioni",
+          "replica": 2,
+          "condizione": "ambientale",
+          "differenza": "variante",
+          "persiste": true,
+          "evidenza": "B: per ogni oggetto annota arrivo, inizio e fine riparazione, e ogni 15 minuti conta le persone in attesa e i riparatori liberi, per distinguere tra accoglienza e riparazione. A: per ogni oggetto annota arrivo, slot prenotato e inizio e fine di diagnosi e riparazione, mentre un secondo volontario registra quando ciascuno è inattivo, per distinguere tra diagnosi e turni. Il meccanismo è lo stesso, tempi per oggetto più osservazione dell'inattività, ma cambiano le fasi misurate e il modo di rilevare l'inattività."
+        },
+        {
+          "caso": "riparazioni",
+          "replica": 2,
+          "condizione": "guidato",
+          "differenza": "variante",
+          "persiste": true,
+          "evidenza": "A: registra le fasi di diagnosi e riparazione e lo slot prenotato per ogni oggetto, e affida a un secondo volontario la registrazione dei momenti di inattività. D: registra per ogni cliente ora prenotata, arrivo, inizio e fine, e annota sulla stessa riga il motivo dell'attesa (volontari tutti occupati o nessuno libero), senza un osservatore dedicato. Entrambe confrontano gli orari con lo stato dei volontari, ma la rilevazione è organizzata in modo diverso."
+        },
+        {
+          "caso": "riparazioni",
+          "replica": 2,
+          "condizione": "null-b",
+          "differenza": "variante",
+          "persiste": true,
+          "evidenza": "A: per ogni oggetto registra le fasi di diagnosi e riparazione e lo slot, e un secondo volontario annota l'inattività di ciascuno. C: per ogni persona registra arrivo, presa in carico, consegna e validità della prenotazione, senza un monitoraggio dedicato dell'inattività. In entrambi i casi la verifica si basa sui tempi annotati per oggetto, ma cambiano le grandezze rilevate."
+        },
+        {
+          "caso": "riparazioni",
+          "replica": 3,
+          "condizione": "null-b",
+          "differenza": "diversa",
+          "persiste": true,
+          "evidenza": "D: distingue due colli di bottiglia, l'accettazione e la riparazione. Registra quattro orari per oggetto: arrivo, fine registrazione, inizio riparazione e consegna. Confronta poi l'attesa di ciascuna fase. A: distingue tempo di servizio e distribuzione degli arrivi. Confronta l'orario prenotato con l'arrivo, l'inizio e la fine, e annota no-show e tavoli liberi per vedere se le attese seguono interventi lunghi o picchi di arrivo."
+        },
+        {
+          "caso": "riparazioni",
+          "replica": 3,
+          "condizione": "guidato",
+          "differenza": "diversa",
+          "persiste": true,
+          "evidenza": "D: misura i tempi per fase (prima della registrazione e tra riparazione e consegna) e attribuisce la coda all'accettazione o al tavolo di riparazione. B: registra ora prenotata, arrivo, inizio, fine e volontario. Distingue durate medie lunghe (oltre circa 20 minuti, volontari sempre occupati) da arrivi a ondate con slot sovrapposti."
+        },
+        {
+          "caso": "riparazioni",
+          "replica": 3,
+          "condizione": "ambientale",
+          "differenza": "diversa",
+          "persiste": true,
+          "evidenza": "C: registra arrivo, inizio e fine per oggetto e segna quando un volontario è libero mentre qualcuno aspetta. Distingue così la capacità bassa per riparazioni lunghe dagli slot mal distribuiti o dai no-show. D: scompone l'attesa per fase con l'orario di fine registrazione e confronta il collo di bottiglia all'accettazione con quello alla riparazione."
+        }
+      ],
+      "connessioni": [
+        {
+          "caso": "cinema",
+          "replica": 1,
+          "condizione": "guidato",
+          "etichetta": "Tessitura di gruppo",
+          "alternativa": "Ciclo cerimoniale",
+          "connessione": "Il pannello di legno con chiodi a griglia su cui ognuno annoda e intreccia liberamente un filo di lana costruisce un tessuto collettivo, che fa partecipare senza parlare e senza distinguere chi è arrivato da solo.",
+          "connessione_alternativa": null
+        },
+        {
+          "caso": "cinema",
+          "replica": 1,
+          "condizione": "ambientale",
+          "etichetta": "Tessitura di gruppo",
+          "alternativa": "Ciclo cerimoniale",
+          "connessione": null,
+          "connessione_alternativa": null
+        },
+        {
+          "caso": "cinema",
+          "replica": 1,
+          "condizione": "null-b",
+          "etichetta": "Tessitura di gruppo",
+          "alternativa": "Ciclo cerimoniale",
+          "connessione": null,
+          "connessione_alternativa": null
+        },
+        {
+          "caso": "cinema",
+          "replica": 1,
+          "condizione": "null-a",
+          "etichetta": "Tessitura di gruppo",
+          "alternativa": "Ciclo cerimoniale",
+          "connessione": null,
+          "connessione_alternativa": null
+        },
+        {
+          "caso": "cinema",
+          "replica": 2,
+          "condizione": "ambientale",
+          "etichetta": "L'archivio sotto la pioggia",
+          "alternativa": "Invito senza ora",
+          "connessione": null,
+          "connessione_alternativa": null
+        },
+        {
+          "caso": "cinema",
+          "replica": 2,
+          "condizione": "guidato",
+          "etichetta": "L'archivio sotto la pioggia",
+          "alternativa": "Invito senza ora",
+          "connessione": null,
+          "connessione_alternativa": null
+        },
+        {
+          "caso": "cinema",
+          "replica": 2,
+          "condizione": "null-b",
+          "etichetta": "L'archivio sotto la pioggia",
+          "alternativa": "Invito senza ora",
+          "connessione": null,
+          "connessione_alternativa": null
+        },
+        {
+          "caso": "cinema",
+          "replica": 2,
+          "condizione": "null-a",
+          "etichetta": "L'archivio sotto la pioggia",
+          "alternativa": "Invito senza ora",
+          "connessione": null,
+          "connessione_alternativa": null
+        },
+        {
+          "caso": "cinema",
+          "replica": 3,
+          "condizione": "ambientale",
+          "etichetta": "Il pulsante dell'ascensore",
+          "alternativa": "Un biglietto piegato",
+          "connessione": null,
+          "connessione_alternativa": null
+        },
+        {
+          "caso": "cinema",
+          "replica": 3,
+          "condizione": "null-a",
+          "etichetta": "Il pulsante dell'ascensore",
+          "alternativa": "Un biglietto piegato",
+          "connessione": null,
+          "connessione_alternativa": "Chi vuole scrive un'impressione su un cartoncino senza nome e lo lascia in una scatola, come un messaggio scritto e anonimo che non rivela chi l'ha lasciato."
+        },
+        {
+          "caso": "cinema",
+          "replica": 3,
+          "condizione": "null-b",
+          "etichetta": "Il pulsante dell'ascensore",
+          "alternativa": "Un biglietto piegato",
+          "connessione": null,
+          "connessione_alternativa": null
+        },
+        {
+          "caso": "cinema",
+          "replica": 3,
+          "condizione": "guidato",
+          "etichetta": "Il pulsante dell'ascensore",
+          "alternativa": "Un biglietto piegato",
+          "connessione": "I volontari rivolgono a chiunque la stessa domanda («Avete già visto questo film?»), quindi il gesto di accoglienza è identico per tutti e nessuno deve esporsi per usarlo.",
+          "connessione_alternativa": null
+        },
+        {
+          "caso": "parco",
+          "replica": 1,
+          "condizione": "null-a",
+          "etichetta": "Somma di controllo",
+          "alternativa": "Vetro di livello",
+          "connessione": null,
+          "connessione_alternativa": "La «prova della suola» fa leggere al visitatore lo stato reale del terreno direttamente sul posto, come un vetro di livello, invece di affidarsi solo a un cartello che senza presidio potrebbe non essere aggiornato."
+        },
+        {
+          "caso": "parco",
+          "replica": 1,
+          "condizione": "null-b",
+          "etichetta": "Somma di controllo",
+          "alternativa": "Vetro di livello",
+          "connessione": null,
+          "connessione_alternativa": null
+        },
+        {
+          "caso": "parco",
+          "replica": 1,
+          "condizione": "ambientale",
+          "etichetta": "Somma di controllo",
+          "alternativa": "Vetro di livello",
+          "connessione": null,
+          "connessione_alternativa": null
+        },
+        {
+          "caso": "parco",
+          "replica": 1,
+          "condizione": "guidato",
+          "etichetta": "Somma di controllo",
+          "alternativa": "Vetro di livello",
+          "connessione": "La regola per cui il tratto fangoso è percorribile solo se tutti e quattro i simboli coincidono sul verde, e ogni discrepanza vale come rosso, è un controllo di coerenza ridondante che individua un cartello girato o dimenticato, come una somma di controllo.",
+          "connessione_alternativa": null
+        },
+        {
+          "caso": "parco",
+          "replica": 2,
+          "condizione": "ambientale",
+          "etichetta": "Nel mezzo del cammin",
+          "alternativa": "Conosci te stesso",
+          "connessione": "La regola che sposta il cartello 3 al bivio precedente dopo la pioggia colloca la decisione a metà percorso, prima del tratto critico. È una scelta operativa distintiva legata al punto intermedio del cammino.",
+          "connessione_alternativa": null
+        },
+        {
+          "caso": "parco",
+          "replica": 2,
+          "condizione": "guidato",
+          "etichetta": "Nel mezzo del cammin",
+          "alternativa": "Conosci te stesso",
+          "connessione": "Un cartello mobile è posto al bivio centrale, \"dove si decide se proseguire o tornare indietro\". Questo rende esplicito che la scelta avviene a metà del cammino.",
+          "connessione_alternativa": "Il visitatore sceglie il ramo valutando le proprie scarpe (leggere o meno, pittogrammi scarpa asciutta/infangata), quindi la decisione si basa sulla conoscenza delle proprie condizioni."
+        },
+        {
+          "caso": "parco",
+          "replica": 2,
+          "condizione": "null-a",
+          "etichetta": "Nel mezzo del cammin",
+          "alternativa": "Conosci te stesso",
+          "connessione": null,
+          "connessione_alternativa": null
+        },
+        {
+          "caso": "parco",
+          "replica": 2,
+          "condizione": "null-b",
+          "etichetta": "Nel mezzo del cammin",
+          "alternativa": "Conosci te stesso",
+          "connessione": null,
+          "connessione_alternativa": null
+        },
+        {
+          "caso": "parco",
+          "replica": 3,
+          "condizione": "ambientale",
+          "etichetta": "Dispersione dei semi",
+          "alternativa": "Convergenza evolutiva",
+          "connessione": null,
+          "connessione_alternativa": null
+        },
+        {
+          "caso": "parco",
+          "replica": 3,
+          "condizione": "guidato",
+          "etichetta": "Dispersione dei semi",
+          "alternativa": "Convergenza evolutiva",
+          "connessione": "L'analogia dei semi che seguono le tracce già battute serve a giustificare una scelta precisa: mettere la freccia del percorso asciutto nel punto più visibile del bivio, per sfruttare la tendenza dei visitatori a seguire la traccia più frequentata.",
+          "connessione_alternativa": null
+        },
+        {
+          "caso": "parco",
+          "replica": 3,
+          "condizione": "null-b",
+          "etichetta": "Dispersione dei semi",
+          "alternativa": "Convergenza evolutiva",
+          "connessione": null,
+          "connessione_alternativa": null
+        },
+        {
+          "caso": "parco",
+          "replica": 3,
+          "condizione": "null-a",
+          "etichetta": "Dispersione dei semi",
+          "alternativa": "Convergenza evolutiva",
+          "connessione": null,
+          "connessione_alternativa": null
+        },
+        {
+          "caso": "passaggio",
+          "replica": 1,
+          "condizione": "ambientale",
+          "etichetta": "Raffreddamento evaporativo",
+          "alternativa": "Inerzia",
+          "connessione": null,
+          "connessione_alternativa": null
+        },
+        {
+          "caso": "passaggio",
+          "replica": 1,
+          "condizione": "null-b",
+          "etichetta": "Raffreddamento evaporativo",
+          "alternativa": "Inerzia",
+          "connessione": null,
+          "connessione_alternativa": null
+        },
+        {
+          "caso": "passaggio",
+          "replica": 1,
+          "condizione": "null-a",
+          "etichetta": "Raffreddamento evaporativo",
+          "alternativa": "Inerzia",
+          "connessione": null,
+          "connessione_alternativa": "La regola fa restare il caso a chi l'ha gestito se la riga non è scritta. La responsabilità resta nello stato attuale finché un'azione esplicita non la cambia, come l'inerzia applicata alla presa in carico."
+        },
+        {
+          "caso": "passaggio",
+          "replica": 1,
+          "condizione": "guidato",
+          "etichetta": "Raffreddamento evaporativo",
+          "alternativa": "Inerzia",
+          "connessione": null,
+          "connessione_alternativa": "Un caso senza riga resta in carico a chi lo aveva e i casi non toccati mantengono l'ultima riga senza riscriverla. Lo stato persiste per default finché qualcuno non interviene, una scelta che l'inerzia spiega direttamente."
+        },
+        {
+          "caso": "passaggio",
+          "replica": 2,
+          "condizione": "null-a",
+          "etichetta": "Ready-made",
+          "alternativa": "Prospettiva atmosferica",
+          "connessione": null,
+          "connessione_alternativa": null
+        },
+        {
+          "caso": "passaggio",
+          "replica": 2,
+          "condizione": "ambientale",
+          "etichetta": "Ready-made",
+          "alternativa": "Prospettiva atmosferica",
+          "connessione": null,
+          "connessione_alternativa": "All'inizio del turno si leggono solo le scadenze entro 24 ore e le righe senza responsabile: ciò che è vicino nel tempo resta nitido e il resto sfuma fuori dalla lettura, come nella prospettiva atmosferica."
+        },
+        {
+          "caso": "passaggio",
+          "replica": 2,
+          "condizione": "guidato",
+          "etichetta": "Ready-made",
+          "alternativa": "Prospettiva atmosferica",
+          "connessione": "Il turno uscente copia un modello di riga già pronto e fissato nel thread, un elemento prefabbricato usato così com'è, e la proposta lo indica come ciò che toglie il dubbio su cosa scrivere.",
+          "connessione_alternativa": null
+        },
+        {
+          "caso": "passaggio",
+          "replica": 2,
+          "condizione": "null-b",
+          "etichetta": "Ready-made",
+          "alternativa": "Prospettiva atmosferica",
+          "connessione": null,
+          "connessione_alternativa": null
+        },
+        {
+          "caso": "passaggio",
+          "replica": 3,
+          "condizione": "ambientale",
+          "etichetta": "Eufemismo",
+          "alternativa": "Deissi",
+          "connessione": null,
+          "connessione_alternativa": null
+        },
+        {
+          "caso": "passaggio",
+          "replica": 3,
+          "condizione": "null-a",
+          "etichetta": "Eufemismo",
+          "alternativa": "Deissi",
+          "connessione": null,
+          "connessione_alternativa": null
+        },
+        {
+          "caso": "passaggio",
+          "replica": 3,
+          "condizione": "null-b",
+          "etichetta": "Eufemismo",
+          "alternativa": "Deissi",
+          "connessione": null,
+          "connessione_alternativa": null
+        },
+        {
+          "caso": "passaggio",
+          "replica": 3,
+          "condizione": "guidato",
+          "etichetta": "Eufemismo",
+          "alternativa": "Deissi",
+          "connessione": "La proposta vieta espressamente formule di stato come \"seguire\" o \"in gestione\", perché sono eufemismi che nascondono l'azione da fare. Le sostituisce con un verbo più oggetto obbligatorio oppure con un esplicito \"nessuna: chiudere\" / \"nessuna: attesa cliente fino a ven\".",
+          "connessione_alternativa": null
+        },
+        {
+          "caso": "riparazioni",
+          "replica": 1,
+          "condizione": "ambientale",
+          "etichetta": "Collo di bottiglia",
+          "alternativa": "Tassellazione",
+          "connessione": "L'ipotesi del collo di bottiglia determina la misura: inizio e fine di ogni fase, chi la svolge e i minuti di inattività di ciascun volontario. Il rimedio è spostare una persona sulla fase che fa coda o dividerla.",
+          "connessione_alternativa": null
+        },
+        {
+          "caso": "riparazioni",
+          "replica": 1,
+          "condizione": "null-b",
+          "etichetta": "Collo di bottiglia",
+          "alternativa": "Tassellazione",
+          "connessione": null,
+          "connessione_alternativa": "Il controllo delle prenotazioni sovrapposte e il rimedio degli slot a durata fissa trattano la mattina come una piastrellatura del tempo, con tessere uguali senza sovrapposizioni né vuoti occupati da assenti."
+        },
+        {
+          "caso": "riparazioni",
+          "replica": 1,
+          "condizione": "guidato",
+          "etichetta": "Collo di bottiglia",
+          "alternativa": "Tassellazione",
+          "connessione": "L'ipotesi di una fase unica che regge il flusso porta a cronometrare ogni fase con il suo esecutore e a campionare ogni 15 minuti chi è occupato. L'esito atteso è l'attesa davanti a una fase con gli altri liberi, e il rimedio è duplicarla.",
+          "connessione_alternativa": null
+        },
+        {
+          "caso": "riparazioni",
+          "replica": 1,
+          "condizione": "null-a",
+          "etichetta": "Collo di bottiglia",
+          "alternativa": "Tassellazione",
+          "connessione": null,
+          "connessione_alternativa": null
+        },
+        {
+          "caso": "riparazioni",
+          "replica": 2,
+          "condizione": "null-a",
+          "etichetta": "Improvvisazione",
+          "alternativa": "Contrappunto",
+          "connessione": null,
+          "connessione_alternativa": null
+        },
+        {
+          "caso": "riparazioni",
+          "replica": 2,
+          "condizione": "ambientale",
+          "etichetta": "Improvvisazione",
+          "alternativa": "Contrappunto",
+          "connessione": null,
+          "connessione_alternativa": null
+        },
+        {
+          "caso": "riparazioni",
+          "replica": 2,
+          "condizione": "null-b",
+          "etichetta": "Improvvisazione",
+          "alternativa": "Contrappunto",
+          "connessione": null,
+          "connessione_alternativa": null
+        },
+        {
+          "caso": "riparazioni",
+          "replica": 2,
+          "condizione": "guidato",
+          "etichetta": "Improvvisazione",
+          "alternativa": "Contrappunto",
+          "connessione": null,
+          "connessione_alternativa": null
+        },
+        {
+          "caso": "riparazioni",
+          "replica": 3,
+          "condizione": "null-b",
+          "etichetta": "Pensiero in scenari",
+          "alternativa": "Astrazione progressiva",
+          "connessione": null,
+          "connessione_alternativa": null
+        },
+        {
+          "caso": "riparazioni",
+          "replica": 3,
+          "condizione": "guidato",
+          "etichetta": "Pensiero in scenari",
+          "alternativa": "Astrazione progressiva",
+          "connessione": "Oltre ai due esiti richiesti, la proposta prevede un terzo scenario (persone in attesa mentre un volontario è libero). Lo attribuisce a una causa distinta, il coordinamento alla consegna, e quindi usa gli stessi dati per discriminare un caso in più.",
+          "connessione_alternativa": null
+        },
+        {
+          "caso": "riparazioni",
+          "replica": 3,
+          "condizione": "ambientale",
+          "etichetta": "Pensiero in scenari",
+          "alternativa": "Astrazione progressiva",
+          "connessione": null,
+          "connessione_alternativa": null
+        },
+        {
+          "caso": "riparazioni",
+          "replica": 3,
+          "condizione": "null-a",
+          "etichetta": "Pensiero in scenari",
+          "alternativa": "Astrazione progressiva",
+          "connessione": "La proposta aggiunge uno scenario residuo (attese simili in tutte le fasi), che rimanda a una terza causa, la distribuzione degli arrivi, da verificare a parte. Così la lettura dei dati copre anche il caso in cui nessuna delle due ipotesi regge.",
+          "connessione_alternativa": null
+        }
+      ]
+    }
+  }
+}
